@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 
 import { deleteVehicle } from "../services/storageService";
+import { useAuth } from "../context/AuthContext";
 
 import {
   ArrowLeft,
@@ -18,7 +19,11 @@ function VehicleDetails({ vehicles }) {
 
   const navigate = useNavigate();
 
-  const { id } = useParams();
+const { user } = useAuth();
+
+const isAdmin = user?.role === "admin";
+
+const { id } = useParams();
 
   const [showDeleteModal, setShowDeleteModal] =
     useState(false);
@@ -104,28 +109,31 @@ const handleDelete = () => {
         </div>
 
 
-        <div className="details-actions">
+        {isAdmin && (
+  <div className="details-actions">
 
-          <button
-  className="edit-button"
-  onClick={() =>
-    navigate(`/edit-vehicle/${vehicle.id}`)
-  }
->
-  <Pencil size={17} />
-  Edit
-</button>
+    <button
+      className="edit-button"
+      onClick={() =>
+        navigate(`/edit-vehicle/${vehicle.id}`)
+      }
+    >
+      <Pencil size={17} />
+      Edit
+    </button>
 
+    <button
+      className="delete-button"
+      onClick={() =>
+        setShowDeleteModal(true)
+      }
+    >
+      <Trash2 size={17} />
+      Delete
+    </button>
 
-          <button
-  className="delete-button"
-  onClick={() => setShowDeleteModal(true)}
->
-  <Trash2 size={17} />
-  Delete
-</button>
-
-        </div>
+  </div>
+)}
 
       </div>
 

@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { useAuth } from "../context/AuthContext";
 
 import {
   Search,
@@ -23,6 +24,9 @@ import {
 function Vehicles({ vehicles }) {
 
   const navigate = useNavigate();
+  const { user } = useAuth();
+
+const isAdmin = user?.role === "admin";
 
 
   // =========================================================
@@ -399,56 +403,70 @@ const matchesDateTo =
               EXPORT CSV
           =============================================== */}
 
-          <button
-  className="export-button"
-  onClick={() =>
-    exportVehiclesToCSV(vehicles)
-  }
->
-  <Download size={17} />
+          {isAdmin && (
 
-  Export CSV
-</button>
+  <button
+    className="export-button"
+    onClick={() =>
+      exportVehiclesToCSV(vehicles)
+    }
+  >
+
+    <Download size={17} />
+
+    Export CSV
+
+  </button>
+
+)}
 
 
           {/* ===============================================
               IMPORT CSV
           =============================================== */}
 
-          <label className="import-button">
+          {isAdmin && (
 
-            <Upload size={17} />
+  <label className="import-button">
 
-            Import CSV
+    <Upload size={17} />
 
-            <input
-              type="file"
-              accept=".csv"
-              hidden
-              onChange={handleImportCSV}
-            />
+    Import CSV
 
-          </label>
+    <input
+      type="file"
+      accept=".csv"
+      hidden
+      onChange={handleImportCSV}
+    />
+
+  </label>
+
+)}
 
 
           {/* ===============================================
               ADD VEHICLE
           =============================================== */}
 
-          <button
-            className="add-vehicle-button"
-            onClick={() =>
-              navigate(
-                "/add-vehicle"
-              )
-            }
-          >
+          {isAdmin && (
 
-            <Plus size={17} />
+  <button
+    className="add-vehicle-button"
+    onClick={() =>
+      navigate(
+        "/add-vehicle"
+      )
+    }
+  >
 
-            Add Vehicle
+    <Plus size={17} />
 
-          </button>
+    Add Vehicle
+
+  </button>
+
+)}
 
         </div>
 

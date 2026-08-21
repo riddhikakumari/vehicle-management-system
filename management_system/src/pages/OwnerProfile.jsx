@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 import { useNavigate, useParams } from "react-router-dom";
+import { useAuth } from "../context/AuthContext";
 
 import {
   ArrowLeft,
@@ -16,6 +17,9 @@ import {
 function OwnerProfile({ vehicles }) {
 
   const navigate = useNavigate();
+  const { user } = useAuth();
+
+const isAdmin = user?.role === "admin";
 
   const { owner } = useParams();
 
@@ -319,24 +323,26 @@ function OwnerProfile({ vehicles }) {
       {ownerVehicles.length} Vehicles
     </span>
 
-    <button
-      className="add-owner-vehicle-button"
-      onClick={() =>
-        navigate("/add-vehicle", {
-          state: {
-            ownerName: ownerInfo.ownerName,
-            phone: ownerInfo.phone,
-            address: ownerInfo.address
-          }
-        })
-      }
-    >
+    {isAdmin && (
+  <button
+    className="add-owner-vehicle-button"
+    onClick={() =>
+      navigate("/add-vehicle", {
+        state: {
+          ownerName: ownerInfo.ownerName,
+          phone: ownerInfo.phone,
+          address: ownerInfo.address
+        }
+      })
+    }
+  >
 
-      <Plus size={16} />
+    <Plus size={16} />
 
-      Add Vehicle
+    Add Vehicle
 
-    </button>
+  </button>
+)}
 
   </div>
 
@@ -492,22 +498,24 @@ function OwnerProfile({ vehicles }) {
 
                         {/* EDIT */}
 
-                        <button
-                          className="edit-small-button"
-                          onClick={() =>
-                            navigate(
-                              `/edit-vehicle/${vehicle.id}`
-                            )
-                          }
-                        >
+                        {isAdmin && (
+  <button
+    className="edit-small-button"
+    onClick={() =>
+      navigate(
+        `/edit-vehicle/${vehicle.id}`
+      )
+    }
+  >
 
-                          <Pencil
-                            size={15}
-                          />
+    <Pencil
+      size={15}
+    />
 
-                          Edit
+    Edit
 
-                        </button>
+  </button>
+)}
 
                       </div>
 

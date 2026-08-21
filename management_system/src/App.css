@@ -42,6 +42,18 @@
   transition: 0.2s;
 }
 
+.sidebar-menu .sidebar-logout {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+}
+
 .sidebar-menu a:hover {
   background: #1f2937;
   color: white;
@@ -3105,4 +3117,40 @@ textarea {
     min-height: 40px;
   }
 
+}
+/* =========================================================
+   SIDEBAR LOGOUT
+========================================================= */
+
+.sidebar-logout {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: transparent;
+  border: none;
+
+  color: inherit;
+
+  padding: 12px 16px;
+
+  font-family: inherit;
+  font-size: inherit;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+
+.sidebar-logout:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+
+.sidebar-logout svg {
+  flex-shrink: 0;
 }
