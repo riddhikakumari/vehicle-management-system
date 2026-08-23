@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+
 import {
   Car,
   Search,
@@ -9,12 +10,17 @@ import {
 
 import { useAuth } from "../context/AuthContext";
 
+
 function UserDashboard({ vehicles }) {
 
   const navigate = useNavigate();
 
   const { user, logout } = useAuth();
 
+
+  // =========================================================
+  // LOGOUT
+  // =========================================================
 
   const handleLogout = () => {
 
@@ -25,11 +31,18 @@ function UserDashboard({ vehicles }) {
   };
 
 
+  // =========================================================
+  // UI
+  // =========================================================
+
   return (
 
     <div className="dashboard">
 
-      {/* HEADER */}
+
+      {/* =====================================================
+          HEADER
+      ===================================================== */}
 
       <div className="page-header dashboard-header">
 
@@ -46,6 +59,8 @@ function UserDashboard({ vehicles }) {
         </div>
 
 
+        {/* LOGOUT */}
+
         <button
           className="dashboard-secondary-button"
           onClick={handleLogout}
@@ -60,9 +75,15 @@ function UserDashboard({ vehicles }) {
       </div>
 
 
-      {/* STATISTICS */}
+
+      {/* =====================================================
+          STATISTICS
+      ===================================================== */}
 
       <div className="stats-grid">
+
+
+        {/* TOTAL VEHICLES */}
 
         <div className="stat-card">
 
@@ -82,6 +103,9 @@ function UserDashboard({ vehicles }) {
 
         </div>
 
+
+
+        {/* ACCOUNT TYPE */}
 
         <div className="stat-card">
 
@@ -104,7 +128,10 @@ function UserDashboard({ vehicles }) {
       </div>
 
 
-      {/* INFORMATION CARD */}
+
+      {/* =====================================================
+          VEHICLE INFORMATION
+      ===================================================== */}
 
       <div className="dashboard-card">
 
@@ -124,6 +151,9 @@ function UserDashboard({ vehicles }) {
 
         </div>
 
+
+
+        {/* SEARCH VEHICLES */}
 
         <div className="dashboard-quick-actions">
 
@@ -151,141 +181,16 @@ function UserDashboard({ vehicles }) {
 
           </button>
 
-
         </div>
 
       </div>
 
-
-      {/* RECENT VEHICLES */}
-
-      <div className="dashboard-card">
-
-        <div className="dashboard-card-header">
-
-          <div>
-
-            <h2>
-              Recently Registered Vehicles
-            </h2>
-
-            <p>
-              Latest vehicle records
-            </p>
-
-          </div>
-
-        </div>
-
-
-        <div className="recent-vehicles-table">
-
-          {vehicles.length > 0 ? (
-
-            <table>
-
-              <thead>
-
-                <tr>
-
-                  <th>
-                    Owner
-                  </th>
-
-                  <th>
-                    Vehicle Number
-                  </th>
-
-                  <th>
-                    Type
-                  </th>
-
-                  <th>
-                    Status
-                  </th>
-
-                  <th>
-                    Action
-                  </th>
-
-                </tr>
-
-              </thead>
-
-
-              <tbody>
-
-                {vehicles
-                  .slice(0, 5)
-                  .map((vehicle) => (
-
-                    <tr
-                      key={vehicle.id}
-                    >
-
-                      <td>
-                        {vehicle.ownerName}
-                      </td>
-
-                      <td className="vehicle-number">
-                        {vehicle.vehicleNumber}
-                      </td>
-
-                      <td>
-                        {vehicle.vehicleType}
-                      </td>
-
-                      <td>
-
-                        <span
-                          className={`status ${vehicle.status.toLowerCase()}`}
-                        >
-                          {vehicle.status}
-                        </span>
-
-                      </td>
-
-                      <td>
-
-                        <button
-                          className="view-button"
-                          onClick={() =>
-                            navigate(
-                              `/vehicle/${vehicle.id}`
-                            )
-                          }
-                        >
-                          View
-                        </button>
-
-                      </td>
-
-                    </tr>
-
-                  ))}
-
-              </tbody>
-
-            </table>
-
-          ) : (
-
-            <div className="dashboard-empty">
-
-              No vehicle records available.
-
-            </div>
-
-          )}
-
-        </div>
-
-      </div>
 
     </div>
 
   );
 
 }
+
 
 export default UserDashboard;

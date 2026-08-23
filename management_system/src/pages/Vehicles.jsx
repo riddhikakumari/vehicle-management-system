@@ -11,13 +11,13 @@ import {
   Upload
 } from "lucide-react";
 
- import {
-   exportVehiclesToCSV,
-   importVehiclesFromCSV
- } from "../utils/csvUtils";
+import {
+  exportVehiclesToCSV,
+  importVehiclesFromCSV
+} from "../utils/csvUtils";
 
- import {
-   saveVehicles
+import {
+  saveVehicles
 } from "../services/vehicleService";
 
 
@@ -26,22 +26,21 @@ function Vehicles({ vehicles }) {
   const navigate = useNavigate();
   const { user } = useAuth();
 
-const isAdmin = user?.role === "admin";
+  const isAdmin = user?.role === "admin";
 
 
   // =========================================================
   // STATE
   // =========================================================
 
-const [search, setSearch] = useState("");
-const [vehicleType, setVehicleType] = useState("All");
-const [status, setStatus] = useState("All");
+  const [search, setSearch] = useState("");
+  const [vehicleType, setVehicleType] = useState("All");
+  const [status, setStatus] = useState("All");
 
-const [dateFrom, setDateFrom] = useState("");
-const [dateTo, setDateTo] = useState("");
+  const [dateFrom, setDateFrom] = useState("");
+  const [dateTo, setDateTo] = useState("");
 
-const [currentPage, setCurrentPage] = useState(1);
-
+  const [currentPage, setCurrentPage] = useState(1);
 
   const recordsPerPage = 20;
 
@@ -51,6 +50,20 @@ const [currentPage, setCurrentPage] = useState(1);
   // =========================================================
 
   const filteredVehicles = useMemo(() => {
+
+    /*
+      ADMIN:
+      Admin can see all vehicles normally.
+
+      USER:
+      User must type at least 4 characters before
+      vehicle records are displayed.
+    */
+
+    if (!isAdmin && search.trim().length < 4) {
+      return [];
+    }
+
 
     return vehicles.filter((vehicle) => {
 
@@ -65,17 +78,11 @@ const [currentPage, setCurrentPage] = useState(1);
       const searchableFields = [
 
         vehicle.ownerName,
-
         vehicle.phone,
-
         vehicle.vehicleNumber,
-
         vehicle.vehicleType,
-
         vehicle.address,
-
         vehicle.registrationDate,
-
         vehicle.status
 
       ];
@@ -109,38 +116,44 @@ const [currentPage, setCurrentPage] = useState(1);
         status === "All" ||
         vehicle.status === status;
 
+
+      // =====================================================
       // DATE FILTER
+      // =====================================================
 
-const registrationDate =
-  vehicle.registrationDate || "";
+      const registrationDate =
+        vehicle.registrationDate || "";
 
-const matchesDateFrom =
-  !dateFrom ||
-  registrationDate >= dateFrom;
 
-const matchesDateTo =
-  !dateTo ||
-  registrationDate <= dateTo;
+      const matchesDateFrom =
+        !dateFrom ||
+        registrationDate >= dateFrom;
+
+
+      const matchesDateTo =
+        !dateTo ||
+        registrationDate <= dateTo;
 
 
       return (
-  matchesSearch &&
-  matchesType &&
-  matchesStatus &&
-  matchesDateFrom &&
-  matchesDateTo
-);
+        matchesSearch &&
+        matchesType &&
+        matchesStatus &&
+        matchesDateFrom &&
+        matchesDateTo
+      );
 
     });
 
   }, [
-  vehicles,
-  search,
-  vehicleType,
-  status,
-  dateFrom,
-  dateTo
-]);
+    vehicles,
+    search,
+    vehicleType,
+    status,
+    dateFrom,
+    dateTo,
+    isAdmin
+  ]);
 
 
   // =========================================================
@@ -148,14 +161,12 @@ const matchesDateTo =
   // =========================================================
 
   const totalPages = Math.ceil(
-    filteredVehicles.length /
-    recordsPerPage
+    filteredVehicles.length / recordsPerPage
   );
 
 
   const startIndex =
-    (currentPage - 1) *
-    recordsPerPage;
+    (currentPage - 1) * recordsPerPage;
 
 
   const currentVehicles =
@@ -188,9 +199,7 @@ const matchesDateTo =
       page < 1 ||
       page > totalPages
     ) {
-
       return;
-
     }
 
     setCurrentPage(page);
@@ -241,17 +250,11 @@ const matchesDateTo =
 
 
     if (!file) {
-
       return;
-
     }
 
 
     try {
-
-      // =====================================================
-      // IMPORT AND VALIDATE CSV
-      // =====================================================
 
       const result =
         await importVehiclesFromCSV(
@@ -274,7 +277,6 @@ const matchesDateTo =
           `Skipped: ${result.skipped}`
         );
 
-
         event.target.value = "";
 
         return;
@@ -287,11 +289,8 @@ const matchesDateTo =
       // =====================================================
 
       const updatedVehicles = [
-
         ...vehicles,
-
         ...result.imported
-
       ];
 
 
@@ -320,25 +319,15 @@ const matchesDateTo =
 
       alert(
         `Import successful!\n\n` +
-
         `Imported: ${result.imported.length}\n` +
-
         `Skipped: ${result.skipped}\n\n` +
-
         `The page will now refresh.`
       );
 
 
-      // =====================================================
-      // REFRESH APPLICATION
-      // This allows App.jsx to reload the
-      // newly saved LocalStorage data.
-      // =====================================================
-
       window.location.reload();
 
     }
-
 
     catch (error) {
 
@@ -355,13 +344,18 @@ const matchesDateTo =
     }
 
 
-    // =======================================================
-    // RESET FILE INPUT
-    // =======================================================
-
     event.target.value = "";
 
   };
+
+
+  // =========================================================
+  // USER SEARCH MESSAGE
+  // =========================================================
+
+  const userNeedsSearch =
+    !isAdmin &&
+    search.trim().length < 4;
 
 
   // =========================================================
@@ -386,92 +380,81 @@ const matchesDateTo =
           </h1>
 
           <p>
-            Manage all registered vehicles
+            {isAdmin
+              ? "Manage all registered vehicles"
+              : "Search vehicles by entering at least 4 characters"
+            }
           </p>
 
         </div>
 
 
         {/* =================================================
-            DATA ACTIONS
+            ADMIN DATA ACTIONS
         ================================================= */}
 
         <div className="vehicle-data-actions">
 
-
-          {/* ===============================================
-              EXPORT CSV
-          =============================================== */}
-
           {isAdmin && (
 
-  <button
-    className="export-button"
-    onClick={() =>
-      exportVehiclesToCSV(vehicles)
-    }
-  >
+            <>
 
-    <Download size={17} />
+              {/* EXPORT */}
 
-    Export CSV
+              <button
+                className="export-button"
+                onClick={() =>
+                  exportVehiclesToCSV(vehicles)
+                }
+              >
 
-  </button>
+                <Download size={17} />
 
-)}
+                Export CSV
 
-
-          {/* ===============================================
-              IMPORT CSV
-          =============================================== */}
-
-          {isAdmin && (
-
-  <label className="import-button">
-
-    <Upload size={17} />
-
-    Import CSV
-
-    <input
-      type="file"
-      accept=".csv"
-      hidden
-      onChange={handleImportCSV}
-    />
-
-  </label>
-
-)}
+              </button>
 
 
-          {/* ===============================================
-              ADD VEHICLE
-          =============================================== */}
+              {/* IMPORT */}
 
-          {isAdmin && (
+              <label className="import-button">
 
-  <button
-    className="add-vehicle-button"
-    onClick={() =>
-      navigate(
-        "/add-vehicle"
-      )
-    }
-  >
+                <Upload size={17} />
 
-    <Plus size={17} />
+                Import CSV
 
-    Add Vehicle
+                <input
+                  type="file"
+                  accept=".csv"
+                  hidden
+                  onChange={handleImportCSV}
+                />
 
-  </button>
+              </label>
 
-)}
+
+              {/* ADD VEHICLE */}
+
+              <button
+                className="add-vehicle-button"
+                onClick={() =>
+                  navigate("/add-vehicle")
+                }
+              >
+
+                <Plus size={17} />
+
+                Add Vehicle
+
+              </button>
+
+            </>
+
+          )}
 
         </div>
 
       </div>
-
 
 
       {/* =====================================================
@@ -481,9 +464,7 @@ const matchesDateTo =
       <div className="vehicle-controls">
 
 
-        {/* ===================================================
-            SEARCH
-        =================================================== */}
+        {/* SEARCH */}
 
         <div className="search-box">
 
@@ -491,7 +472,11 @@ const matchesDateTo =
 
           <input
             type="text"
-            placeholder="Search by name, phone, vehicle number, address..."
+            placeholder={
+              isAdmin
+                ? "Search by name, phone, vehicle number, address..."
+                : "Enter at least 4 characters to search..."
+            }
             value={search}
             onChange={handleSearch}
           />
@@ -501,9 +486,7 @@ const matchesDateTo =
 
             <button
               className="clear-search"
-              onClick={
-                clearSearch
-              }
+              onClick={clearSearch}
             >
 
               ×
@@ -515,10 +498,7 @@ const matchesDateTo =
         </div>
 
 
-
-        {/* ===================================================
-            VEHICLE TYPE
-        =================================================== */}
+        {/* VEHICLE TYPE */}
 
         <select
           value={vehicleType}
@@ -568,10 +548,7 @@ const matchesDateTo =
         </select>
 
 
-
-        {/* ===================================================
-            STATUS
-        =================================================== */}
+        {/* STATUS */}
 
         <select
           value={status}
@@ -600,59 +577,92 @@ const matchesDateTo =
 
         </select>
 
+
         {/* DATE FROM */}
 
-<input
-  type="date"
-  value={dateFrom}
-  onChange={(e) => {
+        <input
+          type="date"
+          value={dateFrom}
+          onChange={(e) => {
 
-    setDateFrom(e.target.value);
+            setDateFrom(e.target.value);
 
-    setCurrentPage(1);
+            setCurrentPage(1);
 
-  }}
-/>
+          }}
+        />
 
 
-{/* DATE TO */}
+        {/* DATE TO */}
 
-<input
-  type="date"
-  value={dateTo}
-  onChange={(e) => {
+        <input
+          type="date"
+          value={dateTo}
+          onChange={(e) => {
 
-    setDateTo(e.target.value);
+            setDateTo(e.target.value);
 
-    setCurrentPage(1);
+            setCurrentPage(1);
 
-  }}
-/>
+          }}
+        />
 
-<button
-  className="reset-filters-button"
-  onClick={() => {
 
-    setSearch("");
-    setVehicleType("All");
-    setStatus("All");
-    setDateFrom("");
-    setDateTo("");
-    setCurrentPage(1);
+        {/* RESET */}
 
-  }}
->
-  Reset Filters
-</button>
+        <button
+          className="reset-filters-button"
+          onClick={() => {
+
+            setSearch("");
+            setVehicleType("All");
+            setStatus("All");
+            setDateFrom("");
+            setDateTo("");
+            setCurrentPage(1);
+
+          }}
+        >
+
+          Reset Filters
+
+        </button>
+
       </div>
 
+
+      {/* =====================================================
+          USER MINIMUM SEARCH MESSAGE
+      ===================================================== */}
+
+      {userNeedsSearch && (
+
+        <div className="search-result-summary">
+
+          <div>
+
+            <h3>
+              Search Required
+            </h3>
+
+            <p>
+              Please enter at least{" "}
+              <strong>4 characters</strong>{" "}
+              to view vehicle records.
+            </p>
+
+          </div>
+
+        </div>
+
+      )}
 
 
       {/* =====================================================
           SEARCH RESULT SUMMARY
       ===================================================== */}
 
-      {search.trim() && (
+      {!userNeedsSearch && search.trim() && (
 
         <div className="search-result-summary">
 
@@ -692,7 +702,6 @@ const matchesDateTo =
       )}
 
 
-
       {/* =====================================================
           TABLE
       ===================================================== */}
@@ -701,59 +710,32 @@ const matchesDateTo =
 
         <table>
 
-
-          {/* =================================================
-              TABLE HEADER
-          ================================================= */}
-
           <thead>
 
             <tr>
 
-              <th>
-                #
-              </th>
+              <th>#</th>
 
-              <th>
-                Owner
-              </th>
+              <th>Owner</th>
 
-              <th>
-                Phone
-              </th>
+              <th>Phone</th>
 
-              <th>
-                Vehicle Number
-              </th>
+              <th>Vehicle Number</th>
 
-              <th>
-                Type
-              </th>
+              <th>Type</th>
 
-              <th>
-                Registration Date
-              </th>
+              <th>Registration Date</th>
 
-              <th>
-                Status
-              </th>
+              <th>Status</th>
 
-              <th>
-                Action
-              </th>
+              <th>Action</th>
 
             </tr>
 
           </thead>
 
 
-
-          {/* =================================================
-              TABLE BODY
-          ================================================= */}
-
           <tbody>
-
 
             {currentVehicles.length > 0 ? (
 
@@ -764,23 +746,10 @@ const matchesDateTo =
                     key={vehicle.id}
                   >
 
-
-                    {/* =======================================
-                        NUMBER
-                    ======================================= */}
-
                     <td>
-
-                      {startIndex +
-                        index +
-                        1}
-
+                      {startIndex + index + 1}
                     </td>
 
-
-                    {/* =======================================
-                        OWNER
-                    ======================================= */}
 
                     <td>
 
@@ -802,20 +771,10 @@ const matchesDateTo =
                     </td>
 
 
-                    {/* =======================================
-                        PHONE
-                    ======================================= */}
-
                     <td>
-
                       {vehicle.phone}
-
                     </td>
 
-
-                    {/* =======================================
-                        VEHICLE NUMBER
-                    ======================================= */}
 
                     <td className="vehicle-number">
 
@@ -824,31 +783,15 @@ const matchesDateTo =
                     </td>
 
 
-                    {/* =======================================
-                        TYPE
-                    ======================================= */}
-
                     <td>
-
                       {vehicle.vehicleType}
-
                     </td>
 
-
-                    {/* =======================================
-                        REGISTRATION DATE
-                    ======================================= */}
 
                     <td>
-
                       {vehicle.registrationDate}
-
                     </td>
 
-
-                    {/* =======================================
-                        STATUS
-                    ======================================= */}
 
                     <td>
 
@@ -866,10 +809,6 @@ const matchesDateTo =
 
                     </td>
 
-
-                    {/* =======================================
-                        VIEW
-                    ======================================= */}
 
                     <td>
 
@@ -891,15 +830,9 @@ const matchesDateTo =
                   </tr>
 
                 )
-
               )
 
             ) : (
-
-
-              /* =============================================
-                 NO RESULTS
-              ============================================= */
 
               <tr>
 
@@ -910,67 +843,62 @@ const matchesDateTo =
 
                   <div className="no-results-content">
 
+                    {!userNeedsSearch && (
 
-                    <div className="no-results-icon">
+                      <>
 
-                      🔍
+                        <div className="no-results-icon">
+                          🔍
+                        </div>
 
-                    </div>
+                        <h3>
+                          No vehicles found
+                        </h3>
 
+                        <p>
+                          We couldn't find any
+                          vehicle matching your
+                          search.
+                        </p>
 
-                    <h3>
+                        <div className="search-suggestions">
 
-                      No vehicles found
+                          <span>
+                            Try searching by:
+                          </span>
 
-                    </h3>
+                          <span>
+                            Owner name
+                          </span>
 
+                          <span>
+                            Phone number
+                          </span>
 
-                    <p>
+                          <span>
+                            Vehicle number
+                          </span>
 
-                      We couldn't find any
-                      vehicle matching your
-                      search.
+                          <span>
+                            Address
+                          </span>
 
-                    </p>
+                        </div>
 
+                        {search && (
 
-                    <div className="search-suggestions">
+                          <button
+                            className="clear-results-button"
+                            onClick={clearSearch}
+                          >
 
-                      <span>
-                        Try searching by:
-                      </span>
+                            Clear Search
 
-                      <span>
-                        Owner name
-                      </span>
+                          </button>
 
-                      <span>
-                        Phone number
-                      </span>
+                        )}
 
-                      <span>
-                        Vehicle number
-                      </span>
-
-                      <span>
-                        Address
-                      </span>
-
-                    </div>
-
-
-                    {search && (
-
-                      <button
-                        className="clear-results-button"
-                        onClick={
-                          clearSearch
-                        }
-                      >
-
-                        Clear Search
-
-                      </button>
+                      </>
 
                     )}
 
@@ -989,119 +917,105 @@ const matchesDateTo =
       </div>
 
 
-
       {/* =====================================================
           PAGINATION
       ===================================================== */}
 
-      <div className="pagination">
+      {!userNeedsSearch && (
+
+        <div className="pagination">
+
+          <p>
+
+            Showing{" "}
+
+            {filteredVehicles.length === 0
+              ? 0
+              : startIndex + 1}
+
+            {" "}–{" "}
+
+            {Math.min(
+              startIndex + recordsPerPage,
+              filteredVehicles.length
+            )}
+
+            {" "}of{" "}
+
+            {filteredVehicles.length}
+
+          </p>
 
 
-        {/* ===================================================
-            RECORD COUNT
-        =================================================== */}
-
-        <p>
-
-          Showing{" "}
-
-          {filteredVehicles.length === 0
-            ? 0
-            : startIndex + 1}
-
-          {" "}–{" "}
-
-          {Math.min(
-            startIndex +
-              recordsPerPage,
-            filteredVehicles.length
-          )}
-
-          {" "}of{" "}
-
-          {filteredVehicles.length}
-
-        </p>
+          <div className="pagination-buttons">
 
 
+            {/* PREVIOUS */}
 
-        {/* ===================================================
-            PAGINATION BUTTONS
-        =================================================== */}
+            <button
+              onClick={() =>
+                changePage(
+                  currentPage - 1
+                )
+              }
+              disabled={
+                currentPage === 1
+              }
+            >
 
-        <div className="pagination-buttons">
+              <ChevronLeft size={18} />
+
+            </button>
 
 
-          {/* PREVIOUS */}
+            {/* PAGE NUMBERS */}
 
-          <button
-            onClick={() =>
-              changePage(
-                currentPage - 1
+            {pageNumbers.map(
+              (page) => (
+
+                <button
+                  key={page}
+                  className={
+                    page === currentPage
+                      ? "active-page"
+                      : ""
+                  }
+                  onClick={() =>
+                    changePage(page)
+                  }
+                >
+
+                  {page}
+
+                </button>
+
               )
-            }
-            disabled={
-              currentPage === 1
-            }
-          >
-
-            <ChevronLeft
-              size={18}
-            />
-
-          </button>
+            )}
 
 
+            {/* NEXT */}
 
-          {/* PAGE NUMBERS */}
+            <button
+              onClick={() =>
+                changePage(
+                  currentPage + 1
+                )
+              }
+              disabled={
+                currentPage === totalPages ||
+                totalPages === 0
+              }
+            >
 
-          {pageNumbers.map(
-            (page) => (
+              <ChevronRight size={18} />
 
-              <button
-                key={page}
-                className={
-                  page === currentPage
-                    ? "active-page"
-                    : ""
-                }
-                onClick={() =>
-                  changePage(page)
-                }
-              >
+            </button>
 
-                {page}
-
-              </button>
-
-            )
-          )}
-
-
-
-          {/* NEXT */}
-
-          <button
-            onClick={() =>
-              changePage(
-                currentPage + 1
-              )
-            }
-            disabled={
-              currentPage === totalPages ||
-              totalPages === 0
-            }
-          >
-
-            <ChevronRight
-              size={18}
-            />
-
-          </button>
+          </div>
 
         </div>
 
-      </div>
+      )}
 
     </div>
 
