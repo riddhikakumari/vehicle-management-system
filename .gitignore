@@ -1,0 +1,18 @@
+# Frontend
+management_system/node_modules/
+management_system/dist/
+
+# Backend
+backend/node_modules/
+backend/.env
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

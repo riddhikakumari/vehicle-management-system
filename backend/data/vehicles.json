@@ -1,0 +1,6022 @@
+[
+  {
+    "id": 2,
+    "ownerName": "Riddhika Kumari",
+    "phone": "9876543219",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB20CD5678",
+    "address": "Garia, Kolkata, West Bengal",
+    "registrationDate": "2026-02-10",
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "ownerName": "Riddhika Kumari",
+    "phone": "9876543210",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB06EF9012",
+    "address": "Garia, Kolkata, West Bengal",
+    "registrationDate": "2026-03-05",
+    "status": "Active"
+  },
+  {
+    "id": 4,
+    "ownerName": "Puja Mitra",
+    "phone": "9289792807",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB65OB4213",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2023-01-21",
+    "status": "Active"
+  },
+  {
+    "id": 5,
+    "ownerName": "Ishani Bose",
+    "phone": "9796688188",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB05ZL7064",
+    "address": "Behala, Durgapur, West Bengal",
+    "registrationDate": "2023-08-22",
+    "status": "Inactive"
+  },
+  {
+    "id": 6,
+    "ownerName": "Raj Ganguly",
+    "phone": "9939239596",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB69ZS9183",
+    "address": "Rajarhat, Kharagpur, West Bengal",
+    "registrationDate": "2022-03-11",
+    "status": "Active"
+  },
+  {
+    "id": 7,
+    "ownerName": "Tanya Barman",
+    "phone": "9943338166",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB06RV8886",
+    "address": "New Town, Serampore, West Bengal",
+    "registrationDate": "2026-05-18",
+    "status": "Inactive"
+  },
+  {
+    "id": 8,
+    "ownerName": "Debashis Bose",
+    "phone": "9985516225",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB02GZ4124",
+    "address": "Behala, Kolkata, West Bengal",
+    "registrationDate": "2023-10-23",
+    "status": "Active"
+  },
+  {
+    "id": 9,
+    "ownerName": "Sayan Ganguly",
+    "phone": "9105603167",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB31BE7494",
+    "address": "Garia, Kharagpur, West Bengal",
+    "registrationDate": "2022-07-10",
+    "status": "Active"
+  },
+  {
+    "id": 10,
+    "ownerName": "Akash Saha",
+    "phone": "9958596156",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB04ZH1495",
+    "address": "Park Street, Durgapur, West Bengal",
+    "registrationDate": "2022-01-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 11,
+    "ownerName": "Puja Mandal",
+    "phone": "9164761927",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB16MI3824",
+    "address": "Rajarhat, Durgapur, West Bengal",
+    "registrationDate": "2022-12-14",
+    "status": "Active"
+  },
+  {
+    "id": 12,
+    "ownerName": "Piyali Dutta",
+    "phone": "9953209101",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB01CF1641",
+    "address": "New Town, Asansol, West Bengal",
+    "registrationDate": "2024-09-12",
+    "status": "Inactive"
+  },
+  {
+    "id": 13,
+    "ownerName": "Aniket Sarkar",
+    "phone": "9774793730",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB60EN8772",
+    "address": "Garia, Howrah, West Bengal",
+    "registrationDate": "2026-01-02",
+    "status": "Active"
+  },
+  {
+    "id": 14,
+    "ownerName": "Raj Sarkar",
+    "phone": "9591240375",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB52NJ4757",
+    "address": "Lake Town, Bardhaman, West Bengal",
+    "registrationDate": "2022-05-11",
+    "status": "Active"
+  },
+  {
+    "id": 15,
+    "ownerName": "Shreya Kumari",
+    "phone": "9002491002",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB90UQ1642",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2025-09-03",
+    "status": "Active"
+  },
+  {
+    "id": 16,
+    "ownerName": "Akash Chatterjee",
+    "phone": "9527129506",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB97YG5954",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2023-12-09",
+    "status": "Active"
+  },
+  {
+    "id": 17,
+    "ownerName": "Aman Kumari",
+    "phone": "9944653967",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB36YN6485",
+    "address": "Garia, Bardhaman, West Bengal",
+    "registrationDate": "2026-06-02",
+    "status": "Active"
+  },
+  {
+    "id": 18,
+    "ownerName": "Amit Das",
+    "phone": "9319463775",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB86NN2027",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2022-12-08",
+    "status": "Active"
+  },
+  {
+    "id": 19,
+    "ownerName": "Sneha Bose",
+    "phone": "9165221072",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB12OC5878",
+    "address": "Behala, Kharagpur, West Bengal",
+    "registrationDate": "2024-12-05",
+    "status": "Active"
+  },
+  {
+    "id": 20,
+    "ownerName": "Swati Sen",
+    "phone": "9187413035",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB55QI7766",
+    "address": "Park Street, Siliguri, West Bengal",
+    "registrationDate": "2026-04-28",
+    "status": "Active"
+  },
+  {
+    "id": 21,
+    "ownerName": "Swati Bose",
+    "phone": "9418091234",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB74EZ4871",
+    "address": "Jadavpur, Asansol, West Bengal",
+    "registrationDate": "2023-12-29",
+    "status": "Active"
+  },
+  {
+    "id": 22,
+    "ownerName": "Amit Chatterjee",
+    "phone": "9070636861",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB87HK2131",
+    "address": "Baguiati, Howrah, West Bengal",
+    "registrationDate": "2022-05-27",
+    "status": "Active"
+  },
+  {
+    "id": 23,
+    "ownerName": "Sayan Kumari",
+    "phone": "9574820013",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB37GY6076",
+    "address": "Tollygunge, Kharagpur, West Bengal",
+    "registrationDate": "2024-11-04",
+    "status": "Active"
+  },
+  {
+    "id": 24,
+    "ownerName": "Akash Saha",
+    "phone": "9728750984",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB64BH2716",
+    "address": "New Town, Barrackpore, West Bengal",
+    "registrationDate": "2022-07-17",
+    "status": "Active"
+  },
+  {
+    "id": 25,
+    "ownerName": "Raj Ganguly",
+    "phone": "9939239596",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB97LF6698",
+    "address": "Rajarhat, Kharagpur, West Bengal",
+    "registrationDate": "2023-08-03",
+    "status": "Inactive"
+  },
+  {
+    "id": 26,
+    "ownerName": "Priya Paul",
+    "phone": "9771080882",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB49IZ6893",
+    "address": "Rajarhat, Durgapur, West Bengal",
+    "registrationDate": "2024-03-30",
+    "status": "Active"
+  },
+  {
+    "id": 27,
+    "ownerName": "Soham Mukherjee",
+    "phone": "9880937134",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB62CI1578",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2022-09-24",
+    "status": "Active"
+  },
+  {
+    "id": 28,
+    "ownerName": "Abhishek Saha",
+    "phone": "9409841440",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB06CD7763",
+    "address": "Behala, Kharagpur, West Bengal",
+    "registrationDate": "2025-04-02",
+    "status": "Active"
+  },
+  {
+    "id": 29,
+    "ownerName": "Riddhika Sarkar",
+    "phone": "9258990490",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB51NO2232",
+    "address": "Kasba, Salt Lake, West Bengal",
+    "registrationDate": "2022-09-29",
+    "status": "Active"
+  },
+  {
+    "id": 30,
+    "ownerName": "Debashis Bose",
+    "phone": "9961634220",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB44WI9553",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2025-01-20",
+    "status": "Active"
+  },
+  {
+    "id": 31,
+    "ownerName": "Aniket Kumari",
+    "phone": "9447339020",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB29UJ4211",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2024-10-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 32,
+    "ownerName": "Rohit Sen",
+    "phone": "9369748874",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB07OP4901",
+    "address": "Kasba, Asansol, West Bengal",
+    "registrationDate": "2025-01-22",
+    "status": "Active"
+  },
+  {
+    "id": 33,
+    "ownerName": "Aman Kumari",
+    "phone": "9944653967",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB85VM1858",
+    "address": "Garia, Bardhaman, West Bengal",
+    "registrationDate": "2024-05-27",
+    "status": "Active"
+  },
+  {
+    "id": 34,
+    "ownerName": "Aditya Kumari",
+    "phone": "9339429803",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB19TJ2998",
+    "address": "Tollygunge, Kharagpur, West Bengal",
+    "registrationDate": "2025-07-17",
+    "status": "Active"
+  },
+  {
+    "id": 35,
+    "ownerName": "Shreya Mandal",
+    "phone": "9677633591",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB45UW8115",
+    "address": "Rajarhat, Barrackpore, West Bengal",
+    "registrationDate": "2026-07-06",
+    "status": "Active"
+  },
+  {
+    "id": 36,
+    "ownerName": "Aditya Datta",
+    "phone": "9711603503",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB88IM5570",
+    "address": "Park Street, Barrackpore, West Bengal",
+    "registrationDate": "2024-05-05",
+    "status": "Inactive"
+  },
+  {
+    "id": 37,
+    "ownerName": "Soham Roy",
+    "phone": "9056733609",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB09UX9937",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2025-01-03",
+    "status": "Inactive"
+  },
+  {
+    "id": 38,
+    "ownerName": "Ananya Paul",
+    "phone": "9934612651",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB08GB5347",
+    "address": "Garia, Kolkata, West Bengal",
+    "registrationDate": "2026-04-22",
+    "status": "Active"
+  },
+  {
+    "id": 39,
+    "ownerName": "Ishani Bose",
+    "phone": "9796688188",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB50IP5532",
+    "address": "Behala, Durgapur, West Bengal",
+    "registrationDate": "2025-02-03",
+    "status": "Active"
+  },
+  {
+    "id": 40,
+    "ownerName": "Vivek Banerjee",
+    "phone": "9669584867",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB26TT2579",
+    "address": "Rajarhat, Barrackpore, West Bengal",
+    "registrationDate": "2025-10-25",
+    "status": "Active"
+  },
+  {
+    "id": 41,
+    "ownerName": "Nisha Datta",
+    "phone": "9650714392",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB65WF7614",
+    "address": "Shyambazar, Salt Lake, West Bengal",
+    "registrationDate": "2023-08-02",
+    "status": "Active"
+  },
+  {
+    "id": 42,
+    "ownerName": "Moumita Banerjee",
+    "phone": "9033052212",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB33UI3016",
+    "address": "Rajarhat, Howrah, West Bengal",
+    "registrationDate": "2025-03-30",
+    "status": "Active"
+  },
+  {
+    "id": 43,
+    "ownerName": "Ananya Roy",
+    "phone": "9869435532",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB12UI4234",
+    "address": "New Town, Salt Lake, West Bengal",
+    "registrationDate": "2022-09-19",
+    "status": "Active"
+  },
+  {
+    "id": 44,
+    "ownerName": "Debashis Sen",
+    "phone": "9437181602",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB67UQ5702",
+    "address": "Park Street, Asansol, West Bengal",
+    "registrationDate": "2022-12-02",
+    "status": "Active"
+  },
+  {
+    "id": 45,
+    "ownerName": "Siddharth Bose",
+    "phone": "9909563971",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB64FJ9727",
+    "address": "Park Street, Bardhaman, West Bengal",
+    "registrationDate": "2022-12-12",
+    "status": "Active"
+  },
+  {
+    "id": 46,
+    "ownerName": "Raj Ganguly",
+    "phone": "9939239596",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB95YP9428",
+    "address": "Rajarhat, Kharagpur, West Bengal",
+    "registrationDate": "2023-12-06",
+    "status": "Active"
+  },
+  {
+    "id": 47,
+    "ownerName": "Abhishek Roy",
+    "phone": "9836764830",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB40MY4877",
+    "address": "Garia, Kolkata, West Bengal",
+    "registrationDate": "2026-02-21",
+    "status": "Active"
+  },
+  {
+    "id": 48,
+    "ownerName": "Kritika Dutta",
+    "phone": "9400286256",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB62TC3664",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2024-06-18",
+    "status": "Active"
+  },
+  {
+    "id": 49,
+    "ownerName": "Moumita Saha",
+    "phone": "9947874483",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB73WQ2690",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2022-01-30",
+    "status": "Active"
+  },
+  {
+    "id": 50,
+    "ownerName": "Rohit Das",
+    "phone": "9913033612",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB32EZ6302",
+    "address": "New Town, Salt Lake, West Bengal",
+    "registrationDate": "2022-03-02",
+    "status": "Active"
+  },
+  {
+    "id": 51,
+    "ownerName": "Vivek Banerjee",
+    "phone": "9669584867",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB66YU7628",
+    "address": "Rajarhat, Barrackpore, West Bengal",
+    "registrationDate": "2022-10-30",
+    "status": "Active"
+  },
+  {
+    "id": 52,
+    "ownerName": "Soham Barman",
+    "phone": "9388751432",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB89WH6768",
+    "address": "Rajarhat, Salt Lake, West Bengal",
+    "registrationDate": "2024-04-03",
+    "status": "Inactive"
+  },
+  {
+    "id": 53,
+    "ownerName": "Aniket Sarkar",
+    "phone": "9774793730",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB47NI2513",
+    "address": "Garia, Howrah, West Bengal",
+    "registrationDate": "2024-09-10",
+    "status": "Inactive"
+  },
+  {
+    "id": 54,
+    "ownerName": "Swati Bose",
+    "phone": "9418091234",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB53LD3340",
+    "address": "Jadavpur, Asansol, West Bengal",
+    "registrationDate": "2025-03-22",
+    "status": "Active"
+  },
+  {
+    "id": 55,
+    "ownerName": "Puja Banerjee",
+    "phone": "9923898380",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB33ZN4034",
+    "address": "Kasba, Kharagpur, West Bengal",
+    "registrationDate": "2024-02-12",
+    "status": "Active"
+  },
+  {
+    "id": 56,
+    "ownerName": "Moumita Saha",
+    "phone": "9676504527",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB51CI4409",
+    "address": "Kasba, Serampore, West Bengal",
+    "registrationDate": "2022-03-13",
+    "status": "Active"
+  },
+  {
+    "id": 57,
+    "ownerName": "Puja Banerjee",
+    "phone": "9923898380",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB47PQ6967",
+    "address": "Kasba, Kharagpur, West Bengal",
+    "registrationDate": "2024-09-27",
+    "status": "Inactive"
+  },
+  {
+    "id": 58,
+    "ownerName": "Payel Sarkar",
+    "phone": "9448824332",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB03WE2121",
+    "address": "Behala, Bardhaman, West Bengal",
+    "registrationDate": "2023-12-11",
+    "status": "Active"
+  },
+  {
+    "id": 59,
+    "ownerName": "Nisha Banerjee",
+    "phone": "9558120610",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB22YF5378",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2023-08-01",
+    "status": "Active"
+  },
+  {
+    "id": 60,
+    "ownerName": "Vivek Paul",
+    "phone": "9029565575",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB22KD7383",
+    "address": "Park Street, Asansol, West Bengal",
+    "registrationDate": "2023-12-28",
+    "status": "Active"
+  },
+  {
+    "id": 61,
+    "ownerName": "Moumita Saha",
+    "phone": "9382104738",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB48NN1247",
+    "address": "Rajarhat, Kharagpur, West Bengal",
+    "registrationDate": "2026-08-02",
+    "status": "Active"
+  },
+  {
+    "id": 62,
+    "ownerName": "Tanya Barman",
+    "phone": "9943338166",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB19CL2331",
+    "address": "New Town, Serampore, West Bengal",
+    "registrationDate": "2024-11-23",
+    "status": "Active"
+  },
+  {
+    "id": 63,
+    "ownerName": "Rohit Sen",
+    "phone": "9143043403",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB71QB9815",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2023-12-17",
+    "status": "Inactive"
+  },
+  {
+    "id": 64,
+    "ownerName": "Riddhika Mukherjee",
+    "phone": "9614064201",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB57MT8113",
+    "address": "Jadavpur, Howrah, West Bengal",
+    "registrationDate": "2023-11-11",
+    "status": "Active"
+  },
+  {
+    "id": 65,
+    "ownerName": "Ishani Banerjee",
+    "phone": "9471378167",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB55RN6965",
+    "address": "New Town, Barrackpore, West Bengal",
+    "registrationDate": "2022-09-24",
+    "status": "Active"
+  },
+  {
+    "id": 66,
+    "ownerName": "Puja Bose",
+    "phone": "9721930068",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB70WJ9656",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2025-06-13",
+    "status": "Active"
+  },
+  {
+    "id": 67,
+    "ownerName": "Rahul Mitra",
+    "phone": "9995427796",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB75QU8284",
+    "address": "Park Street, Barrackpore, West Bengal",
+    "registrationDate": "2022-06-04",
+    "status": "Active"
+  },
+  {
+    "id": 68,
+    "ownerName": "Moumita Chatterjee",
+    "phone": "9883426793",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB81HO3862",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2025-08-24",
+    "status": "Inactive"
+  },
+  {
+    "id": 69,
+    "ownerName": "Raj Ghosh",
+    "phone": "9437198868",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB10AL8865",
+    "address": "Lake Town, Siliguri, West Bengal",
+    "registrationDate": "2024-03-12",
+    "status": "Inactive"
+  },
+  {
+    "id": 70,
+    "ownerName": "Vivek Chatterjee",
+    "phone": "9392970606",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB43PC5554",
+    "address": "Dum Dum, Asansol, West Bengal",
+    "registrationDate": "2025-11-30",
+    "status": "Active"
+  },
+  {
+    "id": 71,
+    "ownerName": "Payel Bose",
+    "phone": "9510599505",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB02BQ6945",
+    "address": "Park Street, Kolkata, West Bengal",
+    "registrationDate": "2025-06-07",
+    "status": "Active"
+  },
+  {
+    "id": 72,
+    "ownerName": "Soham Sarkar",
+    "phone": "9119572188",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB42BO9962",
+    "address": "Garia, Barrackpore, West Bengal",
+    "registrationDate": "2023-01-21",
+    "status": "Active"
+  },
+  {
+    "id": 73,
+    "ownerName": "Aman Das",
+    "phone": "9185087820",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB92SZ7390",
+    "address": "Baguiati, Asansol, West Bengal",
+    "registrationDate": "2023-07-10",
+    "status": "Inactive"
+  },
+  {
+    "id": 74,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9126241490",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB19ES1431",
+    "address": "Shyambazar, Bardhaman, West Bengal",
+    "registrationDate": "2024-11-10",
+    "status": "Active"
+  },
+  {
+    "id": 75,
+    "ownerName": "Puja Ganguly",
+    "phone": "9166895101",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB51OH6839",
+    "address": "Tollygunge, Bardhaman, West Bengal",
+    "registrationDate": "2024-09-03",
+    "status": "Active"
+  },
+  {
+    "id": 76,
+    "ownerName": "Priya Chatterjee",
+    "phone": "9812855091",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB77NW1859",
+    "address": "Baguiati, Serampore, West Bengal",
+    "registrationDate": "2024-02-02",
+    "status": "Active"
+  },
+  {
+    "id": 77,
+    "ownerName": "Ananya Saha",
+    "phone": "9908121206",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB13CE9101",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2025-10-01",
+    "status": "Inactive"
+  },
+  {
+    "id": 78,
+    "ownerName": "Soham Roy",
+    "phone": "9056733609",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB35VL4260",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2025-01-07",
+    "status": "Active"
+  },
+  {
+    "id": 79,
+    "ownerName": "Puja Ganguly",
+    "phone": "9166895101",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB22BQ3982",
+    "address": "Tollygunge, Bardhaman, West Bengal",
+    "registrationDate": "2024-11-01",
+    "status": "Active"
+  },
+  {
+    "id": 80,
+    "ownerName": "Piyali Mandal",
+    "phone": "9669008029",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB96UW8097",
+    "address": "Jadavpur, Asansol, West Bengal",
+    "registrationDate": "2025-04-12",
+    "status": "Active"
+  },
+  {
+    "id": 81,
+    "ownerName": "Soham Barman",
+    "phone": "9388751432",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB77HL2784",
+    "address": "Rajarhat, Salt Lake, West Bengal",
+    "registrationDate": "2024-04-27",
+    "status": "Inactive"
+  },
+  {
+    "id": 82,
+    "ownerName": "Sneha Mandal",
+    "phone": "9151785137",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB29KL8843",
+    "address": "Lake Town, Kolkata, West Bengal",
+    "registrationDate": "2025-10-04",
+    "status": "Active"
+  },
+  {
+    "id": 83,
+    "ownerName": "Arjun Saha",
+    "phone": "9240722866",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB09TH4154",
+    "address": "Lake Town, Durgapur, West Bengal",
+    "registrationDate": "2025-10-25",
+    "status": "Active"
+  },
+  {
+    "id": 84,
+    "ownerName": "Kritika Dutta",
+    "phone": "9400286256",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB24CA6144",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2026-02-10",
+    "status": "Active"
+  },
+  {
+    "id": 85,
+    "ownerName": "Shreya Sen",
+    "phone": "9883749288",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB25SJ9807",
+    "address": "Rajarhat, Kolkata, West Bengal",
+    "registrationDate": "2025-01-30",
+    "status": "Active"
+  },
+  {
+    "id": 86,
+    "ownerName": "Aniket Ganguly",
+    "phone": "9313331651",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB92EM3451",
+    "address": "Dum Dum, Bardhaman, West Bengal",
+    "registrationDate": "2026-05-26",
+    "status": "Active"
+  },
+  {
+    "id": 87,
+    "ownerName": "Moumita Saha",
+    "phone": "9947874483",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB57CQ7223",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2022-08-12",
+    "status": "Active"
+  },
+  {
+    "id": 88,
+    "ownerName": "Amit Mukherjee",
+    "phone": "9116961665",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB29ZV5745",
+    "address": "New Town, Asansol, West Bengal",
+    "registrationDate": "2022-08-17",
+    "status": "Active"
+  },
+  {
+    "id": 89,
+    "ownerName": "Moumita Mitra",
+    "phone": "9939451255",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB80LC7729",
+    "address": "Baguiati, Salt Lake, West Bengal",
+    "registrationDate": "2024-01-04",
+    "status": "Inactive"
+  },
+  {
+    "id": 90,
+    "ownerName": "Raj Ghosh",
+    "phone": "9437198868",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB85BH6316",
+    "address": "Lake Town, Siliguri, West Bengal",
+    "registrationDate": "2024-12-29",
+    "status": "Active"
+  },
+  {
+    "id": 91,
+    "ownerName": "Vivek Chatterjee",
+    "phone": "9392970606",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB71AU7423",
+    "address": "Dum Dum, Asansol, West Bengal",
+    "registrationDate": "2025-07-07",
+    "status": "Active"
+  },
+  {
+    "id": 92,
+    "ownerName": "Aniket Chatterjee",
+    "phone": "9278025749",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB64SS2943",
+    "address": "Park Street, Durgapur, West Bengal",
+    "registrationDate": "2024-12-07",
+    "status": "Active"
+  },
+  {
+    "id": 93,
+    "ownerName": "Debashis Ganguly",
+    "phone": "9307456771",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB87FA2455",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2024-11-26",
+    "status": "Inactive"
+  },
+  {
+    "id": 94,
+    "ownerName": "Moumita Sarkar",
+    "phone": "9164165630",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB86OS4639",
+    "address": "Shyambazar, Barrackpore, West Bengal",
+    "registrationDate": "2024-04-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 95,
+    "ownerName": "Karan Paul",
+    "phone": "9157651281",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB41GL7970",
+    "address": "Dum Dum, Barrackpore, West Bengal",
+    "registrationDate": "2022-05-01",
+    "status": "Active"
+  },
+  {
+    "id": 96,
+    "ownerName": "Rohit Bose",
+    "phone": "9994006635",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB76WX5646",
+    "address": "Garia, Kharagpur, West Bengal",
+    "registrationDate": "2023-03-04",
+    "status": "Active"
+  },
+  {
+    "id": 97,
+    "ownerName": "Raj Ghosh",
+    "phone": "9102145813",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB44JY1408",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2026-03-07",
+    "status": "Active"
+  },
+  {
+    "id": 98,
+    "ownerName": "Rohit Sen",
+    "phone": "9143043403",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB74VO7219",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2025-05-05",
+    "status": "Active"
+  },
+  {
+    "id": 99,
+    "ownerName": "Aditya Mitra",
+    "phone": "9742707766",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB68QI1821",
+    "address": "Lake Town, Howrah, West Bengal",
+    "registrationDate": "2024-11-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 100,
+    "ownerName": "Soham Sarkar",
+    "phone": "9802204223",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB16TX6183",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2026-02-18",
+    "status": "Inactive"
+  },
+  {
+    "id": 101,
+    "ownerName": "Debashis Chatterjee",
+    "phone": "9380649779",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB63UY7250",
+    "address": "Kasba, Barrackpore, West Bengal",
+    "registrationDate": "2025-02-21",
+    "status": "Active"
+  },
+  {
+    "id": 102,
+    "ownerName": "Aniket Ganguly",
+    "phone": "9313331651",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB77WL4397",
+    "address": "Dum Dum, Bardhaman, West Bengal",
+    "registrationDate": "2026-01-12",
+    "status": "Active"
+  },
+  {
+    "id": 103,
+    "ownerName": "Aditya Sarkar",
+    "phone": "9951733696",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB20DZ6361",
+    "address": "Park Street, Asansol, West Bengal",
+    "registrationDate": "2025-03-20",
+    "status": "Active"
+  },
+  {
+    "id": 104,
+    "ownerName": "Rohit Bose",
+    "phone": "9994006635",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB25XG7805",
+    "address": "Garia, Kharagpur, West Bengal",
+    "registrationDate": "2022-04-01",
+    "status": "Active"
+  },
+  {
+    "id": 105,
+    "ownerName": "Riddhika Kumari",
+    "phone": "9768725357",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB43AK3536",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2023-06-08",
+    "status": "Active"
+  },
+  {
+    "id": 106,
+    "ownerName": "Shreya Dutta",
+    "phone": "9298361072",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB28FV6009",
+    "address": "Park Street, Bardhaman, West Bengal",
+    "registrationDate": "2023-11-08",
+    "status": "Active"
+  },
+  {
+    "id": 107,
+    "ownerName": "Debashis Bose",
+    "phone": "9659642219",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB79GX3748",
+    "address": "New Town, Serampore, West Bengal",
+    "registrationDate": "2025-05-24",
+    "status": "Active"
+  },
+  {
+    "id": 108,
+    "ownerName": "Tanya Paul",
+    "phone": "9220280977",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB78LE2976",
+    "address": "Dum Dum, Bardhaman, West Bengal",
+    "registrationDate": "2026-07-14",
+    "status": "Inactive"
+  },
+  {
+    "id": 109,
+    "ownerName": "Rohit Sen",
+    "phone": "9227969619",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB96XE9678",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2024-08-08",
+    "status": "Active"
+  },
+  {
+    "id": 110,
+    "ownerName": "Vivek Saha",
+    "phone": "9235632328",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB32TP9312",
+    "address": "Jadavpur, Asansol, West Bengal",
+    "registrationDate": "2025-07-08",
+    "status": "Active"
+  },
+  {
+    "id": 111,
+    "ownerName": "Nisha Mandal",
+    "phone": "9321555867",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB35PZ6320",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2023-03-14",
+    "status": "Active"
+  },
+  {
+    "id": 112,
+    "ownerName": "Tanya Paul",
+    "phone": "9220280977",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB20WA7693",
+    "address": "Dum Dum, Bardhaman, West Bengal",
+    "registrationDate": "2025-01-30",
+    "status": "Active"
+  },
+  {
+    "id": 113,
+    "ownerName": "Nisha Dutta",
+    "phone": "9995637338",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB07UY4001",
+    "address": "Lake Town, Kolkata, West Bengal",
+    "registrationDate": "2025-06-15",
+    "status": "Active"
+  },
+  {
+    "id": 114,
+    "ownerName": "Piyali Ghosh",
+    "phone": "9358021884",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB77XZ2157",
+    "address": "Lake Town, Salt Lake, West Bengal",
+    "registrationDate": "2024-11-11",
+    "status": "Active"
+  },
+  {
+    "id": 115,
+    "ownerName": "Aditya Kumari",
+    "phone": "9339429803",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB35YA4098",
+    "address": "Tollygunge, Kharagpur, West Bengal",
+    "registrationDate": "2025-07-13",
+    "status": "Inactive"
+  },
+  {
+    "id": 116,
+    "ownerName": "Akash Saha",
+    "phone": "9728750984",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB12DN1390",
+    "address": "New Town, Barrackpore, West Bengal",
+    "registrationDate": "2025-11-28",
+    "status": "Active"
+  },
+  {
+    "id": 117,
+    "ownerName": "Raj Sarkar",
+    "phone": "9591240375",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB82JI2594",
+    "address": "Lake Town, Bardhaman, West Bengal",
+    "registrationDate": "2023-03-05",
+    "status": "Active"
+  },
+  {
+    "id": 118,
+    "ownerName": "Sayan Das",
+    "phone": "9854009009",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB65NF8692",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2025-05-11",
+    "status": "Active"
+  },
+  {
+    "id": 119,
+    "ownerName": "Arjun Mandal",
+    "phone": "9778536055",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB93UR7039",
+    "address": "New Town, Bardhaman, West Bengal",
+    "registrationDate": "2025-07-21",
+    "status": "Active"
+  },
+  {
+    "id": 120,
+    "ownerName": "Debashis Bose",
+    "phone": "9075559682",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB38QH7408",
+    "address": "Lake Town, Salt Lake, West Bengal",
+    "registrationDate": "2026-01-24",
+    "status": "Inactive"
+  },
+  {
+    "id": 121,
+    "ownerName": "Shreya Paul",
+    "phone": "9126011575",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB60NM4571",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2024-05-09",
+    "status": "Active"
+  },
+  {
+    "id": 122,
+    "ownerName": "Debashis Sarkar",
+    "phone": "9134164518",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB32OD9354",
+    "address": "Tollygunge, Serampore, West Bengal",
+    "registrationDate": "2024-02-14",
+    "status": "Inactive"
+  },
+  {
+    "id": 123,
+    "ownerName": "Karan Paul",
+    "phone": "9157651281",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB18MZ6442",
+    "address": "Dum Dum, Barrackpore, West Bengal",
+    "registrationDate": "2022-06-17",
+    "status": "Active"
+  },
+  {
+    "id": 124,
+    "ownerName": "Soham Sarkar",
+    "phone": "9802204223",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB84EQ4185",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2023-10-11",
+    "status": "Active"
+  },
+  {
+    "id": 125,
+    "ownerName": "Riddhika Das",
+    "phone": "9448183601",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB18RB9939",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2024-11-09",
+    "status": "Inactive"
+  },
+  {
+    "id": 126,
+    "ownerName": "Tanya Paul",
+    "phone": "9686872958",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB91IT1145",
+    "address": "Jadavpur, Kolkata, West Bengal",
+    "registrationDate": "2025-03-12",
+    "status": "Active"
+  },
+  {
+    "id": 127,
+    "ownerName": "Rohit Chatterjee",
+    "phone": "9463693341",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB12TA4298",
+    "address": "Baguiati, Serampore, West Bengal",
+    "registrationDate": "2022-09-19",
+    "status": "Active"
+  },
+  {
+    "id": 128,
+    "ownerName": "Rohan Mukherjee",
+    "phone": "9929047321",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB83HO9619",
+    "address": "Park Street, Salt Lake, West Bengal",
+    "registrationDate": "2025-07-22",
+    "status": "Active"
+  },
+  {
+    "id": 129,
+    "ownerName": "Payel Paul",
+    "phone": "9673664276",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB30BC6078",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2024-01-06",
+    "status": "Active"
+  },
+  {
+    "id": 130,
+    "ownerName": "Aditya Chatterjee",
+    "phone": "9448072331",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB39LO2026",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2025-12-29",
+    "status": "Active"
+  },
+  {
+    "id": 131,
+    "ownerName": "Siddharth Saha",
+    "phone": "9751772313",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB26WW2830",
+    "address": "Baguiati, Asansol, West Bengal",
+    "registrationDate": "2022-08-07",
+    "status": "Inactive"
+  },
+  {
+    "id": 132,
+    "ownerName": "Nisha Saha",
+    "phone": "9307686945",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB57JS9358",
+    "address": "Jadavpur, Kharagpur, West Bengal",
+    "registrationDate": "2024-02-05",
+    "status": "Active"
+  },
+  {
+    "id": 133,
+    "ownerName": "Abhishek Saha",
+    "phone": "9409841440",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB54LW8936",
+    "address": "Behala, Kharagpur, West Bengal",
+    "registrationDate": "2024-07-26",
+    "status": "Active"
+  },
+  {
+    "id": 134,
+    "ownerName": "Raj Datta",
+    "phone": "9898297780",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB24OX4724",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2025-03-13",
+    "status": "Active"
+  },
+  {
+    "id": 135,
+    "ownerName": "Debashis Barman",
+    "phone": "9095986039",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB21KU2480",
+    "address": "Tollygunge, Serampore, West Bengal",
+    "registrationDate": "2022-12-22",
+    "status": "Active"
+  },
+  {
+    "id": 136,
+    "ownerName": "Sneha Das",
+    "phone": "9177102153",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB19WU6061",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2023-10-05",
+    "status": "Active"
+  },
+  {
+    "id": 137,
+    "ownerName": "Riddhika Kumari",
+    "phone": "9768725357",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB19RV1065",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2026-01-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 138,
+    "ownerName": "Sayan Kumari",
+    "phone": "9962508965",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB12ZQ3892",
+    "address": "Jadavpur, Serampore, West Bengal",
+    "registrationDate": "2026-08-06",
+    "status": "Active"
+  },
+  {
+    "id": 139,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9126241490",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB72IB3068",
+    "address": "Shyambazar, Bardhaman, West Bengal",
+    "registrationDate": "2025-10-28",
+    "status": "Active"
+  },
+  {
+    "id": 140,
+    "ownerName": "Sneha Mandal",
+    "phone": "9359580072",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB39AF3765",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2022-07-18",
+    "status": "Inactive"
+  },
+  {
+    "id": 141,
+    "ownerName": "Shreya Paul",
+    "phone": "9126011575",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB27VZ3332",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2023-06-10",
+    "status": "Active"
+  },
+  {
+    "id": 142,
+    "ownerName": "Tanya Das",
+    "phone": "9194829957",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB25PE7220",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2023-04-01",
+    "status": "Active"
+  },
+  {
+    "id": 143,
+    "ownerName": "Siddharth Sen",
+    "phone": "9496203691",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB07LP4754",
+    "address": "Garia, Siliguri, West Bengal",
+    "registrationDate": "2024-11-27",
+    "status": "Active"
+  },
+  {
+    "id": 144,
+    "ownerName": "Rohit Das",
+    "phone": "9927536839",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB73HD3330",
+    "address": "Tollygunge, Asansol, West Bengal",
+    "registrationDate": "2024-04-19",
+    "status": "Active"
+  },
+  {
+    "id": 145,
+    "ownerName": "Payel Roy",
+    "phone": "9905523530",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB76BP4066",
+    "address": "Garia, Siliguri, West Bengal",
+    "registrationDate": "2023-06-22",
+    "status": "Active"
+  },
+  {
+    "id": 146,
+    "ownerName": "Raj Datta",
+    "phone": "9898297780",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB80ZP8746",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2024-04-01",
+    "status": "Active"
+  },
+  {
+    "id": 147,
+    "ownerName": "Soham Sarkar",
+    "phone": "9119572188",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB31GJ2209",
+    "address": "Garia, Barrackpore, West Bengal",
+    "registrationDate": "2022-09-05",
+    "status": "Inactive"
+  },
+  {
+    "id": 148,
+    "ownerName": "Puja Barman",
+    "phone": "9224836332",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB50PP1708",
+    "address": "Jadavpur, Durgapur, West Bengal",
+    "registrationDate": "2025-05-25",
+    "status": "Active"
+  },
+  {
+    "id": 149,
+    "ownerName": "Payel Paul",
+    "phone": "9673664276",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB75WO3636",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2024-06-25",
+    "status": "Active"
+  },
+  {
+    "id": 150,
+    "ownerName": "Piyali Kumari",
+    "phone": "9959022196",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB13PX1021",
+    "address": "Kasba, Durgapur, West Bengal",
+    "registrationDate": "2025-12-09",
+    "status": "Inactive"
+  },
+  {
+    "id": 151,
+    "ownerName": "Ananya Saha",
+    "phone": "9908121206",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB26TA2428",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2024-01-07",
+    "status": "Inactive"
+  },
+  {
+    "id": 152,
+    "ownerName": "Sourav Datta",
+    "phone": "9939567080",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB23NA2906",
+    "address": "Kasba, Salt Lake, West Bengal",
+    "registrationDate": "2026-05-13",
+    "status": "Active"
+  },
+  {
+    "id": 153,
+    "ownerName": "Siddharth Bose",
+    "phone": "9100439483",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB05GW1568",
+    "address": "Behala, Durgapur, West Bengal",
+    "registrationDate": "2022-02-23",
+    "status": "Active"
+  },
+  {
+    "id": 154,
+    "ownerName": "Amit Kumari",
+    "phone": "9453234280",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB94RT5902",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2025-02-07",
+    "status": "Active"
+  },
+  {
+    "id": 155,
+    "ownerName": "Payel Bose",
+    "phone": "9012618196",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB73KY6008",
+    "address": "Lake Town, Bardhaman, West Bengal",
+    "registrationDate": "2024-11-19",
+    "status": "Active"
+  },
+  {
+    "id": 156,
+    "ownerName": "Amit Chatterjee",
+    "phone": "9070636861",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB37VE8124",
+    "address": "Baguiati, Howrah, West Bengal",
+    "registrationDate": "2026-06-11",
+    "status": "Active"
+  },
+  {
+    "id": 157,
+    "ownerName": "Rohit Chatterjee",
+    "phone": "9463693341",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB75TY5246",
+    "address": "Baguiati, Serampore, West Bengal",
+    "registrationDate": "2026-04-03",
+    "status": "Active"
+  },
+  {
+    "id": 158,
+    "ownerName": "Aniket Mukherjee",
+    "phone": "9562923336",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB09KX4406",
+    "address": "Rajarhat, Bardhaman, West Bengal",
+    "registrationDate": "2025-04-04",
+    "status": "Active"
+  },
+  {
+    "id": 159,
+    "ownerName": "Neha Saha",
+    "phone": "9494092501",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB12FV4977",
+    "address": "Shyambazar, Siliguri, West Bengal",
+    "registrationDate": "2024-07-13",
+    "status": "Active"
+  },
+  {
+    "id": 160,
+    "ownerName": "Moumita Kumari",
+    "phone": "9320644983",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB95TB1048",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2023-02-15",
+    "status": "Active"
+  },
+  {
+    "id": 161,
+    "ownerName": "Riddhika Bose",
+    "phone": "9680884207",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB58QX8012",
+    "address": "Garia, Serampore, West Bengal",
+    "registrationDate": "2026-05-27",
+    "status": "Inactive"
+  },
+  {
+    "id": 162,
+    "ownerName": "Swati Ganguly",
+    "phone": "9191589712",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB12TM3183",
+    "address": "Shyambazar, Kharagpur, West Bengal",
+    "registrationDate": "2024-11-24",
+    "status": "Active"
+  },
+  {
+    "id": 163,
+    "ownerName": "Amit Das",
+    "phone": "9319463775",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB39SZ3419",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2025-06-14",
+    "status": "Inactive"
+  },
+  {
+    "id": 164,
+    "ownerName": "Debashis Ganguly",
+    "phone": "9307456771",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB71AC1964",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2023-08-01",
+    "status": "Active"
+  },
+  {
+    "id": 165,
+    "ownerName": "Moumita Kumari",
+    "phone": "9320644983",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB14SL9080",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2025-08-08",
+    "status": "Inactive"
+  },
+  {
+    "id": 166,
+    "ownerName": "Sayan Ganguly",
+    "phone": "9105603167",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB92DV9640",
+    "address": "Garia, Kharagpur, West Bengal",
+    "registrationDate": "2022-03-23",
+    "status": "Active"
+  },
+  {
+    "id": 167,
+    "ownerName": "Neha Saha",
+    "phone": "9494092501",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB67BP4083",
+    "address": "Shyambazar, Siliguri, West Bengal",
+    "registrationDate": "2023-03-16",
+    "status": "Active"
+  },
+  {
+    "id": 168,
+    "ownerName": "Piyali Kumari",
+    "phone": "9670477925",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB41JM1616",
+    "address": "Garia, Serampore, West Bengal",
+    "registrationDate": "2024-04-16",
+    "status": "Active"
+  },
+  {
+    "id": 169,
+    "ownerName": "Sneha Ghosh",
+    "phone": "9592189168",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB54LS7013",
+    "address": "Dum Dum, Howrah, West Bengal",
+    "registrationDate": "2024-03-21",
+    "status": "Active"
+  },
+  {
+    "id": 170,
+    "ownerName": "Rahul Sen",
+    "phone": "9148390163",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB28EK4660",
+    "address": "Baguiati, Salt Lake, West Bengal",
+    "registrationDate": "2025-04-10",
+    "status": "Active"
+  },
+  {
+    "id": 171,
+    "ownerName": "Puja Paul",
+    "phone": "9746829389",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB38DI8691",
+    "address": "Dum Dum, Durgapur, West Bengal",
+    "registrationDate": "2025-10-01",
+    "status": "Active"
+  },
+  {
+    "id": 172,
+    "ownerName": "Neha Mandal",
+    "phone": "9867611195",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB11BY1594",
+    "address": "Shyambazar, Asansol, West Bengal",
+    "registrationDate": "2023-04-08",
+    "status": "Active"
+  },
+  {
+    "id": 173,
+    "ownerName": "Vivek Chatterjee",
+    "phone": "9392970606",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB38NI9597",
+    "address": "Dum Dum, Asansol, West Bengal",
+    "registrationDate": "2022-06-04",
+    "status": "Active"
+  },
+  {
+    "id": 174,
+    "ownerName": "Amit Mukherjee",
+    "phone": "9116961665",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB18SQ8765",
+    "address": "New Town, Asansol, West Bengal",
+    "registrationDate": "2024-08-08",
+    "status": "Active"
+  },
+  {
+    "id": 175,
+    "ownerName": "Rohit Chatterjee",
+    "phone": "9617403615",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB89KP5879",
+    "address": "Garia, Siliguri, West Bengal",
+    "registrationDate": "2022-09-04",
+    "status": "Active"
+  },
+  {
+    "id": 176,
+    "ownerName": "Priya Paul",
+    "phone": "9098734057",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB47CM4042",
+    "address": "Tollygunge, Kharagpur, West Bengal",
+    "registrationDate": "2022-06-08",
+    "status": "Inactive"
+  },
+  {
+    "id": 177,
+    "ownerName": "Rahul Mitra",
+    "phone": "9995427796",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB63DW9450",
+    "address": "Park Street, Barrackpore, West Bengal",
+    "registrationDate": "2026-05-26",
+    "status": "Active"
+  },
+  {
+    "id": 178,
+    "ownerName": "Priya Paul",
+    "phone": "9771080882",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB20BH4035",
+    "address": "Rajarhat, Durgapur, West Bengal",
+    "registrationDate": "2022-01-04",
+    "status": "Active"
+  },
+  {
+    "id": 179,
+    "ownerName": "Payel Paul",
+    "phone": "9673664276",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB91VT9948",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2023-11-01",
+    "status": "Active"
+  },
+  {
+    "id": 180,
+    "ownerName": "Akash Mitra",
+    "phone": "9355940471",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB60LM4664",
+    "address": "Jadavpur, Bardhaman, West Bengal",
+    "registrationDate": "2022-04-12",
+    "status": "Active"
+  },
+  {
+    "id": 181,
+    "ownerName": "Puja Mitra",
+    "phone": "9289792807",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB30ZC7499",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2023-08-02",
+    "status": "Active"
+  },
+  {
+    "id": 182,
+    "ownerName": "Aditya Datta",
+    "phone": "9711603503",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB68LF5884",
+    "address": "Park Street, Barrackpore, West Bengal",
+    "registrationDate": "2024-12-02",
+    "status": "Inactive"
+  },
+  {
+    "id": 183,
+    "ownerName": "Ananya Saha",
+    "phone": "9908121206",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB99YK2785",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2025-03-04",
+    "status": "Active"
+  },
+  {
+    "id": 184,
+    "ownerName": "Swati Ganguly",
+    "phone": "9137559231",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB53XD9075",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2024-12-04",
+    "status": "Active"
+  },
+  {
+    "id": 185,
+    "ownerName": "Payel Mitra",
+    "phone": "9733755363",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB04QA8070",
+    "address": "Rajarhat, Asansol, West Bengal",
+    "registrationDate": "2023-06-18",
+    "status": "Active"
+  },
+  {
+    "id": 186,
+    "ownerName": "Swati Sen",
+    "phone": "9187413035",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB97AR3891",
+    "address": "Park Street, Siliguri, West Bengal",
+    "registrationDate": "2025-06-05",
+    "status": "Active"
+  },
+  {
+    "id": 187,
+    "ownerName": "Priya Ghosh",
+    "phone": "9122571769",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB88HG6768",
+    "address": "Tollygunge, Barrackpore, West Bengal",
+    "registrationDate": "2023-10-09",
+    "status": "Active"
+  },
+  {
+    "id": 188,
+    "ownerName": "Sourav Mukherjee",
+    "phone": "9325963693",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB04GL4517",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2022-06-11",
+    "status": "Active"
+  },
+  {
+    "id": 189,
+    "ownerName": "Rohan Das",
+    "phone": "9954976491",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB86ZM9919",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2025-11-27",
+    "status": "Active"
+  },
+  {
+    "id": 190,
+    "ownerName": "Sayan Kumari",
+    "phone": "9574820013",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB96EJ8831",
+    "address": "Tollygunge, Kharagpur, West Bengal",
+    "registrationDate": "2023-04-26",
+    "status": "Active"
+  },
+  {
+    "id": 191,
+    "ownerName": "Ananya Das",
+    "phone": "9223755744",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB02WE7405",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2024-01-17",
+    "status": "Inactive"
+  },
+  {
+    "id": 192,
+    "ownerName": "Priya Roy",
+    "phone": "9342966150",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB52QM6833",
+    "address": "Shyambazar, Kolkata, West Bengal",
+    "registrationDate": "2024-11-17",
+    "status": "Inactive"
+  },
+  {
+    "id": 193,
+    "ownerName": "Puja Mandal",
+    "phone": "9408228928",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB17BJ1558",
+    "address": "Dum Dum, Bardhaman, West Bengal",
+    "registrationDate": "2023-06-17",
+    "status": "Active"
+  },
+  {
+    "id": 194,
+    "ownerName": "Debashis Barman",
+    "phone": "9696520649",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB47MB3538",
+    "address": "Rajarhat, Siliguri, West Bengal",
+    "registrationDate": "2025-12-04",
+    "status": "Inactive"
+  },
+  {
+    "id": 195,
+    "ownerName": "Swati Ganguly",
+    "phone": "9137559231",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB25KA2033",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2024-12-20",
+    "status": "Active"
+  },
+  {
+    "id": 196,
+    "ownerName": "Sneha Mandal",
+    "phone": "9964414073",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB74IX1878",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2023-08-31",
+    "status": "Active"
+  },
+  {
+    "id": 197,
+    "ownerName": "Aman Bose",
+    "phone": "9886602689",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB74DP6876",
+    "address": "Kasba, Durgapur, West Bengal",
+    "registrationDate": "2023-06-24",
+    "status": "Active"
+  },
+  {
+    "id": 198,
+    "ownerName": "Riddhika Kumari",
+    "phone": "9768725357",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB05DN2242",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2025-01-18",
+    "status": "Inactive"
+  },
+  {
+    "id": 199,
+    "ownerName": "Payel Barman",
+    "phone": "9052348093",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB76CK8212",
+    "address": "Lake Town, Howrah, West Bengal",
+    "registrationDate": "2023-05-19",
+    "status": "Inactive"
+  },
+  {
+    "id": 200,
+    "ownerName": "Priya Ghosh",
+    "phone": "9122571769",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB81VW5087",
+    "address": "Tollygunge, Barrackpore, West Bengal",
+    "registrationDate": "2026-06-06",
+    "status": "Active"
+  },
+  {
+    "id": 201,
+    "ownerName": "Nisha Chatterjee",
+    "phone": "9582261719",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB70OW9270",
+    "address": "Park Street, Bardhaman, West Bengal",
+    "registrationDate": "2022-11-19",
+    "status": "Active"
+  },
+  {
+    "id": 202,
+    "ownerName": "Tanya Barman",
+    "phone": "9176327341",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB11AQ2990",
+    "address": "Behala, Asansol, West Bengal",
+    "registrationDate": "2026-04-03",
+    "status": "Active"
+  },
+  {
+    "id": 203,
+    "ownerName": "Moumita Saha",
+    "phone": "9947874483",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB05YP4977",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2025-02-12",
+    "status": "Active"
+  },
+  {
+    "id": 204,
+    "ownerName": "Neha Sen",
+    "phone": "9774161527",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB32MR8709",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2024-01-25",
+    "status": "Inactive"
+  },
+  {
+    "id": 205,
+    "ownerName": "Aniket Ganguly",
+    "phone": "9313331651",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB63YO9783",
+    "address": "Dum Dum, Bardhaman, West Bengal",
+    "registrationDate": "2025-07-10",
+    "status": "Active"
+  },
+  {
+    "id": 206,
+    "ownerName": "Ishani Mandal",
+    "phone": "9117715013",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB95TH4534",
+    "address": "Lake Town, Barrackpore, West Bengal",
+    "registrationDate": "2022-06-15",
+    "status": "Active"
+  },
+  {
+    "id": 207,
+    "ownerName": "Moumita Chatterjee",
+    "phone": "9883426793",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB37HK5761",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2023-06-03",
+    "status": "Active"
+  },
+  {
+    "id": 208,
+    "ownerName": "Nisha Saha",
+    "phone": "9307686945",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB04CK6532",
+    "address": "Jadavpur, Kharagpur, West Bengal",
+    "registrationDate": "2023-10-09",
+    "status": "Inactive"
+  },
+  {
+    "id": 209,
+    "ownerName": "Riddhika Kumari",
+    "phone": "9768725357",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB62WC5881",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2022-03-16",
+    "status": "Active"
+  },
+  {
+    "id": 210,
+    "ownerName": "Soham Sarkar",
+    "phone": "9802204223",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB25US6441",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2025-08-11",
+    "status": "Active"
+  },
+  {
+    "id": 211,
+    "ownerName": "Tanya Barman",
+    "phone": "9674017728",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB22WG2452",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2023-10-08",
+    "status": "Active"
+  },
+  {
+    "id": 212,
+    "ownerName": "Subhajit Paul",
+    "phone": "9492274961",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB41CB1317",
+    "address": "Park Street, Asansol, West Bengal",
+    "registrationDate": "2025-11-18",
+    "status": "Active"
+  },
+  {
+    "id": 213,
+    "ownerName": "Moumita Mitra",
+    "phone": "9939451255",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB04OZ9409",
+    "address": "Baguiati, Salt Lake, West Bengal",
+    "registrationDate": "2026-05-17",
+    "status": "Inactive"
+  },
+  {
+    "id": 214,
+    "ownerName": "Raj Mitra",
+    "phone": "9350470927",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB28HE4383",
+    "address": "Kasba, Serampore, West Bengal",
+    "registrationDate": "2022-12-21",
+    "status": "Active"
+  },
+  {
+    "id": 215,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9875479904",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB31VO9150",
+    "address": "New Town, Salt Lake, West Bengal",
+    "registrationDate": "2022-01-07",
+    "status": "Active"
+  },
+  {
+    "id": 216,
+    "ownerName": "Rohan Barman",
+    "phone": "9471369071",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB18PB6426",
+    "address": "Rajarhat, Kharagpur, West Bengal",
+    "registrationDate": "2023-11-05",
+    "status": "Active"
+  },
+  {
+    "id": 217,
+    "ownerName": "Sneha Banerjee",
+    "phone": "9115089567",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB26FN7654",
+    "address": "Kasba, Howrah, West Bengal",
+    "registrationDate": "2023-05-31",
+    "status": "Active"
+  },
+  {
+    "id": 218,
+    "ownerName": "Sourav Das",
+    "phone": "9269169032",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB62OM1772",
+    "address": "Shyambazar, Durgapur, West Bengal",
+    "registrationDate": "2026-07-10",
+    "status": "Active"
+  },
+  {
+    "id": 219,
+    "ownerName": "Ananya Sarkar",
+    "phone": "9907115735",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB51KV8046",
+    "address": "Rajarhat, Durgapur, West Bengal",
+    "registrationDate": "2024-02-23",
+    "status": "Active"
+  },
+  {
+    "id": 220,
+    "ownerName": "Nisha Chatterjee",
+    "phone": "9582261719",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB95CD3325",
+    "address": "Park Street, Bardhaman, West Bengal",
+    "registrationDate": "2026-05-22",
+    "status": "Active"
+  },
+  {
+    "id": 221,
+    "ownerName": "Soham Barman",
+    "phone": "9388751432",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB36YI9785",
+    "address": "Rajarhat, Salt Lake, West Bengal",
+    "registrationDate": "2024-04-08",
+    "status": "Inactive"
+  },
+  {
+    "id": 222,
+    "ownerName": "Riya Banerjee",
+    "phone": "9097027537",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB64ZX3128",
+    "address": "Jadavpur, Barrackpore, West Bengal",
+    "registrationDate": "2024-10-07",
+    "status": "Active"
+  },
+  {
+    "id": 223,
+    "ownerName": "Payel Barman",
+    "phone": "9990013115",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB39IJ9983",
+    "address": "Shyambazar, Kharagpur, West Bengal",
+    "registrationDate": "2022-09-01",
+    "status": "Active"
+  },
+  {
+    "id": 224,
+    "ownerName": "Aniket Sarkar",
+    "phone": "9774793730",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB61QX5171",
+    "address": "Garia, Howrah, West Bengal",
+    "registrationDate": "2022-10-09",
+    "status": "Active"
+  },
+  {
+    "id": 225,
+    "ownerName": "Rohan Sarkar",
+    "phone": "9669983952",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB27BT9999",
+    "address": "Dum Dum, Siliguri, West Bengal",
+    "registrationDate": "2022-07-21",
+    "status": "Active"
+  },
+  {
+    "id": 226,
+    "ownerName": "Shreya Mukherjee",
+    "phone": "9084479923",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB45KA1991",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2023-07-15",
+    "status": "Active"
+  },
+  {
+    "id": 227,
+    "ownerName": "Debashis Ganguly",
+    "phone": "9307456771",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB79NX1167",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2022-05-26",
+    "status": "Active"
+  },
+  {
+    "id": 228,
+    "ownerName": "Neha Roy",
+    "phone": "9060628353",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB22IU1212",
+    "address": "Behala, Salt Lake, West Bengal",
+    "registrationDate": "2022-01-28",
+    "status": "Inactive"
+  },
+  {
+    "id": 229,
+    "ownerName": "Akash Chatterjee",
+    "phone": "9527129506",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB98EM1243",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2025-08-09",
+    "status": "Active"
+  },
+  {
+    "id": 230,
+    "ownerName": "Nisha Saha",
+    "phone": "9260179836",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB87UP9842",
+    "address": "Rajarhat, Barrackpore, West Bengal",
+    "registrationDate": "2026-07-18",
+    "status": "Inactive"
+  },
+  {
+    "id": 231,
+    "ownerName": "Riya Roy",
+    "phone": "9904014891",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB84QV1188",
+    "address": "Kasba, Howrah, West Bengal",
+    "registrationDate": "2026-03-13",
+    "status": "Active"
+  },
+  {
+    "id": 232,
+    "ownerName": "Subhajit Mukherjee",
+    "phone": "9022538779",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB15ZZ5472",
+    "address": "Tollygunge, Durgapur, West Bengal",
+    "registrationDate": "2025-12-13",
+    "status": "Active"
+  },
+  {
+    "id": 233,
+    "ownerName": "Ananya Datta",
+    "phone": "9975145256",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB96PC2817",
+    "address": "Baguiati, Bardhaman, West Bengal",
+    "registrationDate": "2025-02-19",
+    "status": "Active"
+  },
+  {
+    "id": 234,
+    "ownerName": "Shreya Kumari",
+    "phone": "9002491002",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB35FC2932",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2023-01-11",
+    "status": "Active"
+  },
+  {
+    "id": 235,
+    "ownerName": "Rohan Sarkar",
+    "phone": "9669983952",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB80BN4043",
+    "address": "Dum Dum, Siliguri, West Bengal",
+    "registrationDate": "2022-12-26",
+    "status": "Active"
+  },
+  {
+    "id": 236,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9126241490",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB61NL4716",
+    "address": "Shyambazar, Bardhaman, West Bengal",
+    "registrationDate": "2026-04-06",
+    "status": "Active"
+  },
+  {
+    "id": 237,
+    "ownerName": "Riddhika Sarkar",
+    "phone": "9258990490",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB32BC3361",
+    "address": "Kasba, Salt Lake, West Bengal",
+    "registrationDate": "2023-06-01",
+    "status": "Active"
+  },
+  {
+    "id": 238,
+    "ownerName": "Aniket Banerjee",
+    "phone": "9025797753",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB98AC2688",
+    "address": "Jadavpur, Siliguri, West Bengal",
+    "registrationDate": "2023-03-01",
+    "status": "Active"
+  },
+  {
+    "id": 239,
+    "ownerName": "Shreya Bose",
+    "phone": "9583378208",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB76NO1186",
+    "address": "Tollygunge, Durgapur, West Bengal",
+    "registrationDate": "2023-02-12",
+    "status": "Active"
+  },
+  {
+    "id": 240,
+    "ownerName": "Puja Bose",
+    "phone": "9721930068",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB82CI9256",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2022-06-01",
+    "status": "Active"
+  },
+  {
+    "id": 241,
+    "ownerName": "Abhishek Dutta",
+    "phone": "9196416381",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB88ZI6146",
+    "address": "New Town, Kharagpur, West Bengal",
+    "registrationDate": "2025-02-03",
+    "status": "Active"
+  },
+  {
+    "id": 242,
+    "ownerName": "Piyali Kumari",
+    "phone": "9959022196",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB12YZ8784",
+    "address": "Kasba, Durgapur, West Bengal",
+    "registrationDate": "2024-01-31",
+    "status": "Active"
+  },
+  {
+    "id": 243,
+    "ownerName": "Shreya Barman",
+    "phone": "9028025259",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB60ZM6015",
+    "address": "Shyambazar, Durgapur, West Bengal",
+    "registrationDate": "2024-07-11",
+    "status": "Active"
+  },
+  {
+    "id": 244,
+    "ownerName": "Shreya Barman",
+    "phone": "9028025259",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB02BZ2280",
+    "address": "Shyambazar, Durgapur, West Bengal",
+    "registrationDate": "2023-09-17",
+    "status": "Active"
+  },
+  {
+    "id": 245,
+    "ownerName": "Sneha Banerjee",
+    "phone": "9723887094",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB24TA4728",
+    "address": "Rajarhat, Salt Lake, West Bengal",
+    "registrationDate": "2025-10-03",
+    "status": "Active"
+  },
+  {
+    "id": 246,
+    "ownerName": "Rohit Chatterjee",
+    "phone": "9463693341",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB13QG2962",
+    "address": "Baguiati, Serampore, West Bengal",
+    "registrationDate": "2022-08-04",
+    "status": "Active"
+  },
+  {
+    "id": 247,
+    "ownerName": "Karan Sarkar",
+    "phone": "9476881967",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB60CD6386",
+    "address": "Behala, Bardhaman, West Bengal",
+    "registrationDate": "2023-11-30",
+    "status": "Active"
+  },
+  {
+    "id": 248,
+    "ownerName": "Swati Sarkar",
+    "phone": "9684401521",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB90UG8240",
+    "address": "Tollygunge, Kolkata, West Bengal",
+    "registrationDate": "2024-01-28",
+    "status": "Inactive"
+  },
+  {
+    "id": 249,
+    "ownerName": "Rohan Bose",
+    "phone": "9813742475",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB90BP5182",
+    "address": "Rajarhat, Kharagpur, West Bengal",
+    "registrationDate": "2022-05-12",
+    "status": "Active"
+  },
+  {
+    "id": 250,
+    "ownerName": "Rahul Ganguly",
+    "phone": "9535553851",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB85DA8002",
+    "address": "Dum Dum, Kolkata, West Bengal",
+    "registrationDate": "2023-11-23",
+    "status": "Active"
+  },
+  {
+    "id": 251,
+    "ownerName": "Arjun Roy",
+    "phone": "9766453827",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB75QX7434",
+    "address": "Shyambazar, Durgapur, West Bengal",
+    "registrationDate": "2026-07-07",
+    "status": "Active"
+  },
+  {
+    "id": 252,
+    "ownerName": "Piyali Kumari",
+    "phone": "9959022196",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB42FD2533",
+    "address": "Kasba, Durgapur, West Bengal",
+    "registrationDate": "2026-02-22",
+    "status": "Active"
+  },
+  {
+    "id": 253,
+    "ownerName": "Aditya Datta",
+    "phone": "9711603503",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB28HE6683",
+    "address": "Park Street, Barrackpore, West Bengal",
+    "registrationDate": "2025-01-07",
+    "status": "Active"
+  },
+  {
+    "id": 254,
+    "ownerName": "Payel Barman",
+    "phone": "9990013115",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB73XX8011",
+    "address": "Shyambazar, Kharagpur, West Bengal",
+    "registrationDate": "2025-02-22",
+    "status": "Active"
+  },
+  {
+    "id": 255,
+    "ownerName": "Debashis Bose",
+    "phone": "9659642219",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB06OV3694",
+    "address": "New Town, Serampore, West Bengal",
+    "registrationDate": "2023-03-18",
+    "status": "Active"
+  },
+  {
+    "id": 256,
+    "ownerName": "Swati Ganguly",
+    "phone": "9191589712",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB55JG7312",
+    "address": "Shyambazar, Kharagpur, West Bengal",
+    "registrationDate": "2025-05-01",
+    "status": "Active"
+  },
+  {
+    "id": 257,
+    "ownerName": "Rohit Sen",
+    "phone": "9227969619",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB54CZ5851",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2024-08-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 258,
+    "ownerName": "Sneha Das",
+    "phone": "9177102153",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB21QS8902",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2023-04-07",
+    "status": "Active"
+  },
+  {
+    "id": 259,
+    "ownerName": "Sourav Das",
+    "phone": "9269169032",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB08SX8678",
+    "address": "Shyambazar, Durgapur, West Bengal",
+    "registrationDate": "2022-11-18",
+    "status": "Active"
+  },
+  {
+    "id": 260,
+    "ownerName": "Subhajit Mukherjee",
+    "phone": "9022538779",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB36KX6966",
+    "address": "Tollygunge, Durgapur, West Bengal",
+    "registrationDate": "2025-10-14",
+    "status": "Inactive"
+  },
+  {
+    "id": 261,
+    "ownerName": "Riya Mandal",
+    "phone": "9456625972",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB38UE4657",
+    "address": "Rajarhat, Bardhaman, West Bengal",
+    "registrationDate": "2024-06-03",
+    "status": "Active"
+  },
+  {
+    "id": 262,
+    "ownerName": "Piyali Kumari",
+    "phone": "9670477925",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB15HH4437",
+    "address": "Garia, Serampore, West Bengal",
+    "registrationDate": "2024-05-17",
+    "status": "Active"
+  },
+  {
+    "id": 263,
+    "ownerName": "Puja Roy",
+    "phone": "9978415986",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB11UO3554",
+    "address": "Lake Town, Bardhaman, West Bengal",
+    "registrationDate": "2023-08-15",
+    "status": "Active"
+  },
+  {
+    "id": 264,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9417512930",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB47MS8161",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2023-05-12",
+    "status": "Active"
+  },
+  {
+    "id": 265,
+    "ownerName": "Debashis Chatterjee",
+    "phone": "9380649779",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB62OF4782",
+    "address": "Kasba, Barrackpore, West Bengal",
+    "registrationDate": "2025-06-15",
+    "status": "Active"
+  },
+  {
+    "id": 266,
+    "ownerName": "Debashis Bose",
+    "phone": "9659642219",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB41HQ5151",
+    "address": "New Town, Serampore, West Bengal",
+    "registrationDate": "2023-11-13",
+    "status": "Active"
+  },
+  {
+    "id": 267,
+    "ownerName": "Sourav Dutta",
+    "phone": "9711698301",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB78PY9156",
+    "address": "Kasba, Serampore, West Bengal",
+    "registrationDate": "2022-08-24",
+    "status": "Active"
+  },
+  {
+    "id": 268,
+    "ownerName": "Rohit Das",
+    "phone": "9913033612",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB88SL4764",
+    "address": "New Town, Salt Lake, West Bengal",
+    "registrationDate": "2026-02-23",
+    "status": "Active"
+  },
+  {
+    "id": 269,
+    "ownerName": "Neha Sen",
+    "phone": "9774161527",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB36DB4391",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2022-04-06",
+    "status": "Active"
+  },
+  {
+    "id": 270,
+    "ownerName": "Tanya Barman",
+    "phone": "9943338166",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB34GX2820",
+    "address": "New Town, Serampore, West Bengal",
+    "registrationDate": "2026-01-31",
+    "status": "Inactive"
+  },
+  {
+    "id": 271,
+    "ownerName": "Soham Ganguly",
+    "phone": "9168915074",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB49VR6717",
+    "address": "Garia, Barrackpore, West Bengal",
+    "registrationDate": "2024-04-19",
+    "status": "Inactive"
+  },
+  {
+    "id": 272,
+    "ownerName": "Kritika Kumari",
+    "phone": "9176864041",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB69JY9978",
+    "address": "Rajarhat, Kolkata, West Bengal",
+    "registrationDate": "2024-02-20",
+    "status": "Active"
+  },
+  {
+    "id": 273,
+    "ownerName": "Piyali Barman",
+    "phone": "9303584730",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB83AK1140",
+    "address": "Park Street, Siliguri, West Bengal",
+    "registrationDate": "2023-05-02",
+    "status": "Active"
+  },
+  {
+    "id": 274,
+    "ownerName": "Nisha Saha",
+    "phone": "9307686945",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB71PF9176",
+    "address": "Jadavpur, Kharagpur, West Bengal",
+    "registrationDate": "2023-10-31",
+    "status": "Active"
+  },
+  {
+    "id": 275,
+    "ownerName": "Riddhika Mitra",
+    "phone": "9535733563",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB36PK1671",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2026-08-07",
+    "status": "Active"
+  },
+  {
+    "id": 276,
+    "ownerName": "Ananya Saha",
+    "phone": "9908121206",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB72DZ1789",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2023-04-25",
+    "status": "Active"
+  },
+  {
+    "id": 277,
+    "ownerName": "Aman Mitra",
+    "phone": "9396650062",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB08SH8357",
+    "address": "Tollygunge, Barrackpore, West Bengal",
+    "registrationDate": "2023-04-30",
+    "status": "Active"
+  },
+  {
+    "id": 278,
+    "ownerName": "Moumita Kumari",
+    "phone": "9320644983",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB07ZZ2692",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2025-12-25",
+    "status": "Active"
+  },
+  {
+    "id": 279,
+    "ownerName": "Sneha Mandal",
+    "phone": "9359580072",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB92JP4735",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2024-03-16",
+    "status": "Inactive"
+  },
+  {
+    "id": 280,
+    "ownerName": "Raj Roy",
+    "phone": "9446906315",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB69VO1297",
+    "address": "Kasba, Howrah, West Bengal",
+    "registrationDate": "2023-05-10",
+    "status": "Active"
+  },
+  {
+    "id": 281,
+    "ownerName": "Swati Ganguly",
+    "phone": "9191589712",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB49BU2655",
+    "address": "Shyambazar, Kharagpur, West Bengal",
+    "registrationDate": "2024-12-22",
+    "status": "Active"
+  },
+  {
+    "id": 282,
+    "ownerName": "Payel Mandal",
+    "phone": "9404574241",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB21ZF8271",
+    "address": "Tollygunge, Serampore, West Bengal",
+    "registrationDate": "2023-08-20",
+    "status": "Inactive"
+  },
+  {
+    "id": 283,
+    "ownerName": "Akash Chatterjee",
+    "phone": "9002535511",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB87GQ1783",
+    "address": "Kasba, Siliguri, West Bengal",
+    "registrationDate": "2025-09-17",
+    "status": "Active"
+  },
+  {
+    "id": 284,
+    "ownerName": "Priya Mitra",
+    "phone": "9410679652",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB40GB2465",
+    "address": "Dum Dum, Kolkata, West Bengal",
+    "registrationDate": "2024-06-09",
+    "status": "Inactive"
+  },
+  {
+    "id": 285,
+    "ownerName": "Swati Ganguly",
+    "phone": "9191589712",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB80TO8063",
+    "address": "Shyambazar, Kharagpur, West Bengal",
+    "registrationDate": "2022-07-24",
+    "status": "Active"
+  },
+  {
+    "id": 286,
+    "ownerName": "Sneha Mandal",
+    "phone": "9151785137",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB77PM6704",
+    "address": "Lake Town, Kolkata, West Bengal",
+    "registrationDate": "2026-04-21",
+    "status": "Active"
+  },
+  {
+    "id": 287,
+    "ownerName": "Sneha Saha",
+    "phone": "9577289909",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB69QV3838",
+    "address": "Dum Dum, Howrah, West Bengal",
+    "registrationDate": "2024-06-16",
+    "status": "Inactive"
+  },
+  {
+    "id": 288,
+    "ownerName": "Amit Das",
+    "phone": "9319463775",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB05FK7585",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2024-10-28",
+    "status": "Active"
+  },
+  {
+    "id": 289,
+    "ownerName": "Aman Kumari",
+    "phone": "9944653967",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB73JW1936",
+    "address": "Garia, Bardhaman, West Bengal",
+    "registrationDate": "2023-07-21",
+    "status": "Active"
+  },
+  {
+    "id": 290,
+    "ownerName": "Subhajit Paul",
+    "phone": "9492274961",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB09KH5181",
+    "address": "Park Street, Asansol, West Bengal",
+    "registrationDate": "2026-01-14",
+    "status": "Active"
+  },
+  {
+    "id": 291,
+    "ownerName": "Tanya Das",
+    "phone": "9194829957",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB85PR6420",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2025-02-22",
+    "status": "Inactive"
+  },
+  {
+    "id": 292,
+    "ownerName": "Debashis Bose",
+    "phone": "9961634220",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB91SG5659",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2024-08-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 293,
+    "ownerName": "Riddhika Kumari",
+    "phone": "9768725357",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB72LH3984",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2024-02-22",
+    "status": "Active"
+  },
+  {
+    "id": 294,
+    "ownerName": "Payel Mandal",
+    "phone": "9404574241",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB75ZK5198",
+    "address": "Tollygunge, Serampore, West Bengal",
+    "registrationDate": "2024-12-22",
+    "status": "Inactive"
+  },
+  {
+    "id": 295,
+    "ownerName": "Neha Mandal",
+    "phone": "9867611195",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB42YE7855",
+    "address": "Shyambazar, Asansol, West Bengal",
+    "registrationDate": "2026-02-03",
+    "status": "Active"
+  },
+  {
+    "id": 296,
+    "ownerName": "Vivek Saha",
+    "phone": "9235632328",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB76VT1965",
+    "address": "Jadavpur, Asansol, West Bengal",
+    "registrationDate": "2024-07-30",
+    "status": "Active"
+  },
+  {
+    "id": 297,
+    "ownerName": "Sneha Mandal",
+    "phone": "9964414073",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB86TC7228",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2025-11-30",
+    "status": "Active"
+  },
+  {
+    "id": 298,
+    "ownerName": "Raj Datta",
+    "phone": "9898297780",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB16AS9747",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2024-09-24",
+    "status": "Inactive"
+  },
+  {
+    "id": 299,
+    "ownerName": "Rohan Das",
+    "phone": "9954976491",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB96AD6599",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2026-05-22",
+    "status": "Active"
+  },
+  {
+    "id": 300,
+    "ownerName": "Aditya Chatterjee",
+    "phone": "9448072331",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB52NJ3647",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2022-09-06",
+    "status": "Active"
+  },
+  {
+    "id": 301,
+    "ownerName": "Sneha Das",
+    "phone": "9177102153",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB49XP7373",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2022-06-22",
+    "status": "Inactive"
+  },
+  {
+    "id": 302,
+    "ownerName": "Neha Roy",
+    "phone": "9060628353",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB98LV1777",
+    "address": "Behala, Salt Lake, West Bengal",
+    "registrationDate": "2024-04-30",
+    "status": "Active"
+  },
+  {
+    "id": 303,
+    "ownerName": "Priya Chatterjee",
+    "phone": "9812855091",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB18ZS7482",
+    "address": "Baguiati, Serampore, West Bengal",
+    "registrationDate": "2022-12-25",
+    "status": "Active"
+  },
+  {
+    "id": 304,
+    "ownerName": "Tanya Mandal",
+    "phone": "9155507840",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB29DM2504",
+    "address": "Baguiati, Barrackpore, West Bengal",
+    "registrationDate": "2024-10-23",
+    "status": "Active"
+  },
+  {
+    "id": 305,
+    "ownerName": "Aditya Mitra",
+    "phone": "9742707766",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB54NL3942",
+    "address": "Lake Town, Howrah, West Bengal",
+    "registrationDate": "2025-11-16",
+    "status": "Active"
+  },
+  {
+    "id": 306,
+    "ownerName": "Puja Mitra",
+    "phone": "9289792807",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB51WJ3308",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2025-12-07",
+    "status": "Active"
+  },
+  {
+    "id": 307,
+    "ownerName": "Swati Ganguly",
+    "phone": "9137559231",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB85TL9500",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2024-05-09",
+    "status": "Active"
+  },
+  {
+    "id": 308,
+    "ownerName": "Rohan Bose",
+    "phone": "9328104028",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB79VE3237",
+    "address": "Baguiati, Howrah, West Bengal",
+    "registrationDate": "2025-05-25",
+    "status": "Active"
+  },
+  {
+    "id": 309,
+    "ownerName": "Priya Roy",
+    "phone": "9342966150",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB35NE7564",
+    "address": "Shyambazar, Kolkata, West Bengal",
+    "registrationDate": "2025-12-01",
+    "status": "Active"
+  },
+  {
+    "id": 310,
+    "ownerName": "Debashis Sen",
+    "phone": "9437181602",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB64TL7903",
+    "address": "Park Street, Asansol, West Bengal",
+    "registrationDate": "2022-12-17",
+    "status": "Inactive"
+  },
+  {
+    "id": 311,
+    "ownerName": "Soham Mukherjee",
+    "phone": "9880937134",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB80JP7875",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2024-06-27",
+    "status": "Active"
+  },
+  {
+    "id": 312,
+    "ownerName": "Sneha Datta",
+    "phone": "9232708591",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB77OO1031",
+    "address": "Shyambazar, Serampore, West Bengal",
+    "registrationDate": "2022-06-16",
+    "status": "Active"
+  },
+  {
+    "id": 313,
+    "ownerName": "Payel Roy",
+    "phone": "9905523530",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB14RQ6528",
+    "address": "Garia, Siliguri, West Bengal",
+    "registrationDate": "2022-09-05",
+    "status": "Active"
+  },
+  {
+    "id": 314,
+    "ownerName": "Akash Saha",
+    "phone": "9728750984",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB14NP7709",
+    "address": "New Town, Barrackpore, West Bengal",
+    "registrationDate": "2025-12-22",
+    "status": "Active"
+  },
+  {
+    "id": 315,
+    "ownerName": "Debashis Bose",
+    "phone": "9659642219",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB61WR3442",
+    "address": "New Town, Serampore, West Bengal",
+    "registrationDate": "2023-12-24",
+    "status": "Active"
+  },
+  {
+    "id": 316,
+    "ownerName": "Arjun Saha",
+    "phone": "9257291918",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB12CX3406",
+    "address": "Behala, Serampore, West Bengal",
+    "registrationDate": "2025-05-24",
+    "status": "Active"
+  },
+  {
+    "id": 317,
+    "ownerName": "Soham Sarkar",
+    "phone": "9802204223",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB93KI3561",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2024-04-02",
+    "status": "Active"
+  },
+  {
+    "id": 318,
+    "ownerName": "Rohit Das",
+    "phone": "9913033612",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB66HU7365",
+    "address": "New Town, Salt Lake, West Bengal",
+    "registrationDate": "2025-08-16",
+    "status": "Active"
+  },
+  {
+    "id": 319,
+    "ownerName": "Payel Paul",
+    "phone": "9673664276",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB30FW9403",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2022-10-29",
+    "status": "Active"
+  },
+  {
+    "id": 320,
+    "ownerName": "Raj Datta",
+    "phone": "9898297780",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB87MI7521",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2026-06-20",
+    "status": "Inactive"
+  },
+  {
+    "id": 321,
+    "ownerName": "Sneha Das",
+    "phone": "9177102153",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB37PE7547",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2024-11-18",
+    "status": "Active"
+  },
+  {
+    "id": 322,
+    "ownerName": "Puja Mitra",
+    "phone": "9289792807",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB33CD3696",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2025-02-10",
+    "status": "Active"
+  },
+  {
+    "id": 323,
+    "ownerName": "Aniket Chatterjee",
+    "phone": "9278025749",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB95DP3982",
+    "address": "Park Street, Durgapur, West Bengal",
+    "registrationDate": "2025-12-30",
+    "status": "Inactive"
+  },
+  {
+    "id": 324,
+    "ownerName": "Ishani Roy",
+    "phone": "9962046408",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB33KH4400",
+    "address": "Baguiati, Kharagpur, West Bengal",
+    "registrationDate": "2026-02-22",
+    "status": "Inactive"
+  },
+  {
+    "id": 325,
+    "ownerName": "Debashis Sarkar",
+    "phone": "9134164518",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB98TF4165",
+    "address": "Tollygunge, Serampore, West Bengal",
+    "registrationDate": "2025-10-14",
+    "status": "Active"
+  },
+  {
+    "id": 326,
+    "ownerName": "Puja Bose",
+    "phone": "9721930068",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB71TM8472",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2025-02-22",
+    "status": "Active"
+  },
+  {
+    "id": 327,
+    "ownerName": "Sayan Kumari",
+    "phone": "9962508965",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB66QH4596",
+    "address": "Jadavpur, Serampore, West Bengal",
+    "registrationDate": "2024-09-01",
+    "status": "Active"
+  },
+  {
+    "id": 328,
+    "ownerName": "Akash Saha",
+    "phone": "9958596156",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB11JI5365",
+    "address": "Park Street, Durgapur, West Bengal",
+    "registrationDate": "2026-06-04",
+    "status": "Inactive"
+  },
+  {
+    "id": 329,
+    "ownerName": "Ishani Roy",
+    "phone": "9962046408",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB61WZ4388",
+    "address": "Baguiati, Kharagpur, West Bengal",
+    "registrationDate": "2023-01-03",
+    "status": "Active"
+  },
+  {
+    "id": 330,
+    "ownerName": "Riya Banerjee",
+    "phone": "9097027537",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB43EK2037",
+    "address": "Jadavpur, Barrackpore, West Bengal",
+    "registrationDate": "2025-10-09",
+    "status": "Active"
+  },
+  {
+    "id": 331,
+    "ownerName": "Ishani Bose",
+    "phone": "9796688188",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB30ED3948",
+    "address": "Behala, Durgapur, West Bengal",
+    "registrationDate": "2023-01-29",
+    "status": "Active"
+  },
+  {
+    "id": 332,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9126241490",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB68AR9467",
+    "address": "Shyambazar, Bardhaman, West Bengal",
+    "registrationDate": "2025-10-29",
+    "status": "Active"
+  },
+  {
+    "id": 333,
+    "ownerName": "Moumita Sarkar",
+    "phone": "9151494518",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB55MF4689",
+    "address": "Lake Town, Serampore, West Bengal",
+    "registrationDate": "2022-03-15",
+    "status": "Active"
+  },
+  {
+    "id": 334,
+    "ownerName": "Priya Mandal",
+    "phone": "9366916167",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB49IA2027",
+    "address": "Dum Dum, Kolkata, West Bengal",
+    "registrationDate": "2025-02-10",
+    "status": "Active"
+  },
+  {
+    "id": 335,
+    "ownerName": "Nisha Saha",
+    "phone": "9260179836",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB24IR5379",
+    "address": "Rajarhat, Barrackpore, West Bengal",
+    "registrationDate": "2025-12-09",
+    "status": "Active"
+  },
+  {
+    "id": 336,
+    "ownerName": "Swati Ghosh",
+    "phone": "9561951781",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB14GJ7310",
+    "address": "Tollygunge, Asansol, West Bengal",
+    "registrationDate": "2026-03-19",
+    "status": "Inactive"
+  },
+  {
+    "id": 337,
+    "ownerName": "Debashis Mukherjee",
+    "phone": "9776961868",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB64DJ8746",
+    "address": "Shyambazar, Salt Lake, West Bengal",
+    "registrationDate": "2022-01-02",
+    "status": "Active"
+  },
+  {
+    "id": 338,
+    "ownerName": "Aniket Banerjee",
+    "phone": "9025797753",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB37AA6257",
+    "address": "Jadavpur, Siliguri, West Bengal",
+    "registrationDate": "2022-11-16",
+    "status": "Active"
+  },
+  {
+    "id": 339,
+    "ownerName": "Shreya Dutta",
+    "phone": "9298361072",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB61HL5557",
+    "address": "Park Street, Bardhaman, West Bengal",
+    "registrationDate": "2024-01-07",
+    "status": "Inactive"
+  },
+  {
+    "id": 340,
+    "ownerName": "Rohan Barman",
+    "phone": "9471369071",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB22TA7718",
+    "address": "Rajarhat, Kharagpur, West Bengal",
+    "registrationDate": "2022-04-16",
+    "status": "Inactive"
+  },
+  {
+    "id": 341,
+    "ownerName": "Sneha Mandal",
+    "phone": "9359580072",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB14BL5748",
+    "address": "Kasba, Kolkata, West Bengal",
+    "registrationDate": "2022-06-10",
+    "status": "Active"
+  },
+  {
+    "id": 342,
+    "ownerName": "Soham Mukherjee",
+    "phone": "9880937134",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB98CU1975",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2022-10-19",
+    "status": "Active"
+  },
+  {
+    "id": 343,
+    "ownerName": "Raj Ghosh",
+    "phone": "9437198868",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB21PM6502",
+    "address": "Lake Town, Siliguri, West Bengal",
+    "registrationDate": "2026-04-22",
+    "status": "Active"
+  },
+  {
+    "id": 344,
+    "ownerName": "Moumita Saha",
+    "phone": "9947874483",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB05DM2277",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2025-05-03",
+    "status": "Active"
+  },
+  {
+    "id": 345,
+    "ownerName": "Shreya Das",
+    "phone": "9336851788",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB29UG9396",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2022-04-10",
+    "status": "Inactive"
+  },
+  {
+    "id": 346,
+    "ownerName": "Riya Roy",
+    "phone": "9904014891",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB42QU4702",
+    "address": "Kasba, Howrah, West Bengal",
+    "registrationDate": "2024-03-15",
+    "status": "Active"
+  },
+  {
+    "id": 347,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9417512930",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB48KW2392",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2024-10-05",
+    "status": "Active"
+  },
+  {
+    "id": 348,
+    "ownerName": "Puja Paul",
+    "phone": "9746829389",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB10YU4571",
+    "address": "Dum Dum, Durgapur, West Bengal",
+    "registrationDate": "2023-10-23",
+    "status": "Inactive"
+  },
+  {
+    "id": 349,
+    "ownerName": "Nisha Mandal",
+    "phone": "9118611162",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB38HX1631",
+    "address": "Kasba, Bardhaman, West Bengal",
+    "registrationDate": "2026-02-20",
+    "status": "Active"
+  },
+  {
+    "id": 350,
+    "ownerName": "Sayan Kumari",
+    "phone": "9962508965",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB98TJ4566",
+    "address": "Jadavpur, Serampore, West Bengal",
+    "registrationDate": "2025-10-24",
+    "status": "Active"
+  },
+  {
+    "id": 351,
+    "ownerName": "Rohan Bose",
+    "phone": "9328104028",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB60YY8321",
+    "address": "Baguiati, Howrah, West Bengal",
+    "registrationDate": "2023-08-04",
+    "status": "Active"
+  },
+  {
+    "id": 352,
+    "ownerName": "Moumita Saha",
+    "phone": "9947874483",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB67NI6168",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2023-10-12",
+    "status": "Active"
+  },
+  {
+    "id": 353,
+    "ownerName": "Abhishek Roy",
+    "phone": "9836764830",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB40AF6780",
+    "address": "Garia, Kolkata, West Bengal",
+    "registrationDate": "2025-10-22",
+    "status": "Inactive"
+  },
+  {
+    "id": 354,
+    "ownerName": "Debashis Bose",
+    "phone": "9961634220",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB04GR9839",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2026-06-06",
+    "status": "Inactive"
+  },
+  {
+    "id": 355,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9875479904",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB24MC8790",
+    "address": "New Town, Salt Lake, West Bengal",
+    "registrationDate": "2023-03-28",
+    "status": "Active"
+  },
+  {
+    "id": 356,
+    "ownerName": "Ananya Paul",
+    "phone": "9934612651",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB68PS8464",
+    "address": "Garia, Kolkata, West Bengal",
+    "registrationDate": "2022-01-03",
+    "status": "Active"
+  },
+  {
+    "id": 357,
+    "ownerName": "Akash Mandal",
+    "phone": "9988344402",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB77XK2593",
+    "address": "Behala, Kharagpur, West Bengal",
+    "registrationDate": "2022-07-19",
+    "status": "Inactive"
+  },
+  {
+    "id": 358,
+    "ownerName": "Sneha Mandal",
+    "phone": "9964414073",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB49IR4350",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2022-03-21",
+    "status": "Active"
+  },
+  {
+    "id": 359,
+    "ownerName": "Aniket Ganguly",
+    "phone": "9313331651",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB60VU1714",
+    "address": "Dum Dum, Bardhaman, West Bengal",
+    "registrationDate": "2025-05-02",
+    "status": "Active"
+  },
+  {
+    "id": 360,
+    "ownerName": "Kritika Dutta",
+    "phone": "9400286256",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB38AI8527",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2022-09-11",
+    "status": "Active"
+  },
+  {
+    "id": 361,
+    "ownerName": "Raj Roy",
+    "phone": "9446906315",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB38SJ9015",
+    "address": "Kasba, Howrah, West Bengal",
+    "registrationDate": "2022-10-04",
+    "status": "Active"
+  },
+  {
+    "id": 362,
+    "ownerName": "Moumita Sarkar",
+    "phone": "9151494518",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB20OL1364",
+    "address": "Lake Town, Serampore, West Bengal",
+    "registrationDate": "2023-06-01",
+    "status": "Inactive"
+  },
+  {
+    "id": 363,
+    "ownerName": "Rahul Mitra",
+    "phone": "9995427796",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB77AH1818",
+    "address": "Park Street, Barrackpore, West Bengal",
+    "registrationDate": "2023-04-06",
+    "status": "Active"
+  },
+  {
+    "id": 364,
+    "ownerName": "Swati Ganguly",
+    "phone": "9191589712",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB15UK1412",
+    "address": "Shyambazar, Kharagpur, West Bengal",
+    "registrationDate": "2026-08-14",
+    "status": "Active"
+  },
+  {
+    "id": 365,
+    "ownerName": "Tanya Das",
+    "phone": "9194829957",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB62AE1081",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2025-10-06",
+    "status": "Active"
+  },
+  {
+    "id": 366,
+    "ownerName": "Moumita Saha",
+    "phone": "9947874483",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB63DD4036",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2022-06-30",
+    "status": "Active"
+  },
+  {
+    "id": 367,
+    "ownerName": "Arjun Barman",
+    "phone": "9762127724",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB15EV3137",
+    "address": "Garia, Kharagpur, West Bengal",
+    "registrationDate": "2024-10-12",
+    "status": "Active"
+  },
+  {
+    "id": 368,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9126241490",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB61DI2356",
+    "address": "Shyambazar, Bardhaman, West Bengal",
+    "registrationDate": "2026-08-06",
+    "status": "Active"
+  },
+  {
+    "id": 369,
+    "ownerName": "Nisha Mandal",
+    "phone": "9118611162",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB75CE7461",
+    "address": "Kasba, Bardhaman, West Bengal",
+    "registrationDate": "2024-06-23",
+    "status": "Active"
+  },
+  {
+    "id": 370,
+    "ownerName": "Kritika Dutta",
+    "phone": "9400286256",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB76YN7690",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2024-05-10",
+    "status": "Active"
+  },
+  {
+    "id": 371,
+    "ownerName": "Swati Sarkar",
+    "phone": "9980714807",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB73TG1731",
+    "address": "Rajarhat, Durgapur, West Bengal",
+    "registrationDate": "2025-12-26",
+    "status": "Inactive"
+  },
+  {
+    "id": 372,
+    "ownerName": "Priya Chatterjee",
+    "phone": "9812855091",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB08WX9939",
+    "address": "Baguiati, Serampore, West Bengal",
+    "registrationDate": "2024-12-15",
+    "status": "Active"
+  },
+  {
+    "id": 373,
+    "ownerName": "Shreya Das",
+    "phone": "9336851788",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB36RS2477",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2026-06-10",
+    "status": "Inactive"
+  },
+  {
+    "id": 374,
+    "ownerName": "Ishani Barman",
+    "phone": "9204742550",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB19GG2009",
+    "address": "Behala, Siliguri, West Bengal",
+    "registrationDate": "2024-01-04",
+    "status": "Inactive"
+  },
+  {
+    "id": 375,
+    "ownerName": "Ananya Mandal",
+    "phone": "9799638144",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB77PR2317",
+    "address": "Tollygunge, Kharagpur, West Bengal",
+    "registrationDate": "2025-01-27",
+    "status": "Active"
+  },
+  {
+    "id": 376,
+    "ownerName": "Payel Mitra",
+    "phone": "9733755363",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB55YG2785",
+    "address": "Rajarhat, Asansol, West Bengal",
+    "registrationDate": "2026-04-11",
+    "status": "Active"
+  },
+  {
+    "id": 377,
+    "ownerName": "Piyali Dutta",
+    "phone": "9953209101",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB81VH5845",
+    "address": "New Town, Asansol, West Bengal",
+    "registrationDate": "2026-04-18",
+    "status": "Active"
+  },
+  {
+    "id": 378,
+    "ownerName": "Sneha Bose",
+    "phone": "9165221072",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB10RN9712",
+    "address": "Behala, Kharagpur, West Bengal",
+    "registrationDate": "2022-08-25",
+    "status": "Active"
+  },
+  {
+    "id": 379,
+    "ownerName": "Rohan Mukherjee",
+    "phone": "9929047321",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB57YH9235",
+    "address": "Park Street, Salt Lake, West Bengal",
+    "registrationDate": "2023-03-23",
+    "status": "Active"
+  },
+  {
+    "id": 380,
+    "ownerName": "Soham Roy",
+    "phone": "9056733609",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB44DK6633",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2022-06-16",
+    "status": "Active"
+  },
+  {
+    "id": 381,
+    "ownerName": "Payel Mandal",
+    "phone": "9404574241",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB98IL3495",
+    "address": "Tollygunge, Serampore, West Bengal",
+    "registrationDate": "2025-11-10",
+    "status": "Active"
+  },
+  {
+    "id": 382,
+    "ownerName": "Moumita Kumari",
+    "phone": "9320644983",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB03FY2423",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2023-07-29",
+    "status": "Active"
+  },
+  {
+    "id": 383,
+    "ownerName": "Soham Roy",
+    "phone": "9056733609",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB79EW5166",
+    "address": "Park Street, Kharagpur, West Bengal",
+    "registrationDate": "2022-07-13",
+    "status": "Active"
+  },
+  {
+    "id": 384,
+    "ownerName": "Karan Datta",
+    "phone": "9484429854",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB48OM4820",
+    "address": "Garia, Kolkata, West Bengal",
+    "registrationDate": "2025-12-23",
+    "status": "Active"
+  },
+  {
+    "id": 385,
+    "ownerName": "Debashis Chatterjee",
+    "phone": "9380649779",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB24EF8624",
+    "address": "Kasba, Barrackpore, West Bengal",
+    "registrationDate": "2026-05-23",
+    "status": "Active"
+  },
+  {
+    "id": 386,
+    "ownerName": "Ananya Paul",
+    "phone": "9934612651",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB40QM3013",
+    "address": "Garia, Kolkata, West Bengal",
+    "registrationDate": "2025-01-24",
+    "status": "Active"
+  },
+  {
+    "id": 387,
+    "ownerName": "Akash Sarkar",
+    "phone": "9263159760",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB81HO5090",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2024-12-02",
+    "status": "Inactive"
+  },
+  {
+    "id": 388,
+    "ownerName": "Payel Roy",
+    "phone": "9905523530",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB59MQ3874",
+    "address": "Garia, Siliguri, West Bengal",
+    "registrationDate": "2022-12-22",
+    "status": "Active"
+  },
+  {
+    "id": 389,
+    "ownerName": "Ananya Das",
+    "phone": "9223755744",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB47EE8249",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2022-11-02",
+    "status": "Active"
+  },
+  {
+    "id": 390,
+    "ownerName": "Swati Paul",
+    "phone": "9502550307",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB83CS7355",
+    "address": "Lake Town, Asansol, West Bengal",
+    "registrationDate": "2024-09-06",
+    "status": "Active"
+  },
+  {
+    "id": 391,
+    "ownerName": "Aditya Mitra",
+    "phone": "9742707766",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB70GC1799",
+    "address": "Lake Town, Howrah, West Bengal",
+    "registrationDate": "2024-10-16",
+    "status": "Active"
+  },
+  {
+    "id": 392,
+    "ownerName": "Aniket Kumari",
+    "phone": "9447339020",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB86GC8907",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2024-01-08",
+    "status": "Active"
+  },
+  {
+    "id": 393,
+    "ownerName": "Aman Mitra",
+    "phone": "9396650062",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB21NB3472",
+    "address": "Tollygunge, Barrackpore, West Bengal",
+    "registrationDate": "2023-12-25",
+    "status": "Active"
+  },
+  {
+    "id": 394,
+    "ownerName": "Piyali Datta",
+    "phone": "9137667387",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB06WN3558",
+    "address": "Garia, Salt Lake, West Bengal",
+    "registrationDate": "2026-01-01",
+    "status": "Inactive"
+  },
+  {
+    "id": 395,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9417512930",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB99RB8630",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2024-10-13",
+    "status": "Inactive"
+  },
+  {
+    "id": 396,
+    "ownerName": "Debashis Sarkar",
+    "phone": "9134164518",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB47WU2857",
+    "address": "Tollygunge, Serampore, West Bengal",
+    "registrationDate": "2026-06-16",
+    "status": "Active"
+  },
+  {
+    "id": 397,
+    "ownerName": "Riya Ganguly",
+    "phone": "9294746703",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB99KF6930",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2023-04-27",
+    "status": "Inactive"
+  },
+  {
+    "id": 398,
+    "ownerName": "Moumita Mitra",
+    "phone": "9939451255",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB71KJ5618",
+    "address": "Baguiati, Salt Lake, West Bengal",
+    "registrationDate": "2023-07-20",
+    "status": "Active"
+  },
+  {
+    "id": 399,
+    "ownerName": "Priya Roy",
+    "phone": "9342966150",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB87GS2035",
+    "address": "Shyambazar, Kolkata, West Bengal",
+    "registrationDate": "2026-07-03",
+    "status": "Active"
+  },
+  {
+    "id": 400,
+    "ownerName": "Karan Sarkar",
+    "phone": "9476881967",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB80XJ1621",
+    "address": "Behala, Bardhaman, West Bengal",
+    "registrationDate": "2026-04-17",
+    "status": "Inactive"
+  },
+  {
+    "id": 401,
+    "ownerName": "Vivek Banerjee",
+    "phone": "9669584867",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB98SM1197",
+    "address": "Rajarhat, Barrackpore, West Bengal",
+    "registrationDate": "2022-02-02",
+    "status": "Active"
+  },
+  {
+    "id": 402,
+    "ownerName": "Akash Chatterjee",
+    "phone": "9527129506",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB76TX6782",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2026-06-04",
+    "status": "Inactive"
+  },
+  {
+    "id": 403,
+    "ownerName": "Arjun Barman",
+    "phone": "9762127724",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB76NN5258",
+    "address": "Garia, Kharagpur, West Bengal",
+    "registrationDate": "2025-09-16",
+    "status": "Active"
+  },
+  {
+    "id": 404,
+    "ownerName": "Amit Roy",
+    "phone": "9978420417",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB10FT8347",
+    "address": "Tollygunge, Howrah, West Bengal",
+    "registrationDate": "2023-08-27",
+    "status": "Active"
+  },
+  {
+    "id": 405,
+    "ownerName": "Ishani Ganguly",
+    "phone": "9156062632",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB53QW2889",
+    "address": "Tollygunge, Salt Lake, West Bengal",
+    "registrationDate": "2026-05-31",
+    "status": "Inactive"
+  },
+  {
+    "id": 406,
+    "ownerName": "Raj Ghosh",
+    "phone": "9437198868",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB91QG9577",
+    "address": "Lake Town, Siliguri, West Bengal",
+    "registrationDate": "2025-05-06",
+    "status": "Active"
+  },
+  {
+    "id": 407,
+    "ownerName": "Siddharth Roy",
+    "phone": "9475172926",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB33UO4090",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2024-01-26",
+    "status": "Active"
+  },
+  {
+    "id": 408,
+    "ownerName": "Amit Chatterjee",
+    "phone": "9070636861",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB13KJ8161",
+    "address": "Baguiati, Howrah, West Bengal",
+    "registrationDate": "2023-03-09",
+    "status": "Inactive"
+  },
+  {
+    "id": 409,
+    "ownerName": "Moumita Saha",
+    "phone": "9947874483",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB82VD3411",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2022-11-25",
+    "status": "Active"
+  },
+  {
+    "id": 410,
+    "ownerName": "Riddhika Bose",
+    "phone": "9680884207",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB01RB4488",
+    "address": "Garia, Serampore, West Bengal",
+    "registrationDate": "2024-11-07",
+    "status": "Active"
+  },
+  {
+    "id": 411,
+    "ownerName": "Riya Banerjee",
+    "phone": "9097027537",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB07GM7331",
+    "address": "Jadavpur, Barrackpore, West Bengal",
+    "registrationDate": "2025-10-02",
+    "status": "Inactive"
+  },
+  {
+    "id": 412,
+    "ownerName": "Debashis Chatterjee",
+    "phone": "9380649779",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB11PO4857",
+    "address": "Kasba, Barrackpore, West Bengal",
+    "registrationDate": "2024-04-14",
+    "status": "Active"
+  },
+  {
+    "id": 413,
+    "ownerName": "Tanya Das",
+    "phone": "9613761631",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB48CL4154",
+    "address": "Baguiati, Howrah, West Bengal",
+    "registrationDate": "2026-08-13",
+    "status": "Active"
+  },
+  {
+    "id": 414,
+    "ownerName": "Aniket Mukherjee",
+    "phone": "9562923336",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB95AW6087",
+    "address": "Rajarhat, Bardhaman, West Bengal",
+    "registrationDate": "2023-11-10",
+    "status": "Active"
+  },
+  {
+    "id": 415,
+    "ownerName": "Aniket Datta",
+    "phone": "9177408057",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB24JI4070",
+    "address": "Dum Dum, Siliguri, West Bengal",
+    "registrationDate": "2023-08-01",
+    "status": "Inactive"
+  },
+  {
+    "id": 416,
+    "ownerName": "Riddhika Das",
+    "phone": "9448183601",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB86IC6151",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2023-03-18",
+    "status": "Active"
+  },
+  {
+    "id": 417,
+    "ownerName": "Subhajit Ganguly",
+    "phone": "9824423258",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB49CR2345",
+    "address": "Tollygunge, Kolkata, West Bengal",
+    "registrationDate": "2025-10-11",
+    "status": "Active"
+  },
+  {
+    "id": 418,
+    "ownerName": "Aniket Kumari",
+    "phone": "9447339020",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB83GJ2394",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2025-06-09",
+    "status": "Active"
+  },
+  {
+    "id": 419,
+    "ownerName": "Soham Ganguly",
+    "phone": "9489513060",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB61IY4568",
+    "address": "Shyambazar, Asansol, West Bengal",
+    "registrationDate": "2025-09-29",
+    "status": "Active"
+  },
+  {
+    "id": 420,
+    "ownerName": "Subhajit Kumari",
+    "phone": "9655828815",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB32CL2869",
+    "address": "Garia, Serampore, West Bengal",
+    "registrationDate": "2024-09-09",
+    "status": "Active"
+  },
+  {
+    "id": 421,
+    "ownerName": "Shreya Mitra",
+    "phone": "9945096521",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB52ZW2901",
+    "address": "Baguiati, Salt Lake, West Bengal",
+    "registrationDate": "2023-10-28",
+    "status": "Active"
+  },
+  {
+    "id": 422,
+    "ownerName": "Aditya Mitra",
+    "phone": "9742707766",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB55OK8221",
+    "address": "Lake Town, Howrah, West Bengal",
+    "registrationDate": "2026-04-15",
+    "status": "Active"
+  },
+  {
+    "id": 423,
+    "ownerName": "Rohit Chatterjee",
+    "phone": "9463693341",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB09HH8138",
+    "address": "Baguiati, Serampore, West Bengal",
+    "registrationDate": "2023-08-29",
+    "status": "Active"
+  },
+  {
+    "id": 424,
+    "ownerName": "Riya Roy",
+    "phone": "9904014891",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB70LW7627",
+    "address": "Kasba, Howrah, West Bengal",
+    "registrationDate": "2026-06-21",
+    "status": "Active"
+  },
+  {
+    "id": 425,
+    "ownerName": "Rohan Barman",
+    "phone": "9471369071",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB17CZ3552",
+    "address": "Rajarhat, Kharagpur, West Bengal",
+    "registrationDate": "2025-03-16",
+    "status": "Active"
+  },
+  {
+    "id": 426,
+    "ownerName": "Aditya Chatterjee",
+    "phone": "9448072331",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB09DM1967",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2022-06-27",
+    "status": "Active"
+  },
+  {
+    "id": 427,
+    "ownerName": "Aniket Chatterjee",
+    "phone": "9278025749",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB95JQ8172",
+    "address": "Park Street, Durgapur, West Bengal",
+    "registrationDate": "2026-01-01",
+    "status": "Active"
+  },
+  {
+    "id": 428,
+    "ownerName": "Amit Chatterjee",
+    "phone": "9649901023",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB40TM4422",
+    "address": "Lake Town, Asansol, West Bengal",
+    "registrationDate": "2023-03-25",
+    "status": "Active"
+  },
+  {
+    "id": 429,
+    "ownerName": "Nisha Datta",
+    "phone": "9650714392",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB53EA8896",
+    "address": "Shyambazar, Salt Lake, West Bengal",
+    "registrationDate": "2025-04-09",
+    "status": "Active"
+  },
+  {
+    "id": 430,
+    "ownerName": "Sourav Saha",
+    "phone": "9454905294",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB25TR6486",
+    "address": "Dum Dum, Howrah, West Bengal",
+    "registrationDate": "2023-08-21",
+    "status": "Active"
+  },
+  {
+    "id": 431,
+    "ownerName": "Abhishek Dutta",
+    "phone": "9196416381",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB29CB8415",
+    "address": "New Town, Kharagpur, West Bengal",
+    "registrationDate": "2024-12-06",
+    "status": "Active"
+  },
+  {
+    "id": 432,
+    "ownerName": "Moumita Chatterjee",
+    "phone": "9883426793",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB09UC9701",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2023-05-15",
+    "status": "Active"
+  },
+  {
+    "id": 433,
+    "ownerName": "Sneha Mandal",
+    "phone": "9151785137",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB67KV4164",
+    "address": "Lake Town, Kolkata, West Bengal",
+    "registrationDate": "2025-03-03",
+    "status": "Inactive"
+  },
+  {
+    "id": 434,
+    "ownerName": "Payel Mitra",
+    "phone": "9733755363",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB05AP5197",
+    "address": "Rajarhat, Asansol, West Bengal",
+    "registrationDate": "2023-12-22",
+    "status": "Active"
+  },
+  {
+    "id": 435,
+    "ownerName": "Payel Bose",
+    "phone": "9012618196",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB97EN9355",
+    "address": "Lake Town, Bardhaman, West Bengal",
+    "registrationDate": "2023-06-13",
+    "status": "Inactive"
+  },
+  {
+    "id": 436,
+    "ownerName": "Aman Bose",
+    "phone": "9886602689",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB94HM1662",
+    "address": "Kasba, Durgapur, West Bengal",
+    "registrationDate": "2024-05-08",
+    "status": "Active"
+  },
+  {
+    "id": 437,
+    "ownerName": "Nisha Mandal",
+    "phone": "9321555867",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB94OQ3084",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2022-01-30",
+    "status": "Active"
+  },
+  {
+    "id": 438,
+    "ownerName": "Soham Barman",
+    "phone": "9388751432",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB04IE6211",
+    "address": "Rajarhat, Salt Lake, West Bengal",
+    "registrationDate": "2024-04-18",
+    "status": "Active"
+  },
+  {
+    "id": 439,
+    "ownerName": "Raj Datta",
+    "phone": "9898297780",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB52IL8187",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2024-08-17",
+    "status": "Active"
+  },
+  {
+    "id": 440,
+    "ownerName": "Soham Barman",
+    "phone": "9388751432",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB99AZ6241",
+    "address": "Rajarhat, Salt Lake, West Bengal",
+    "registrationDate": "2024-01-01",
+    "status": "Active"
+  },
+  {
+    "id": 441,
+    "ownerName": "Raj Sarkar",
+    "phone": "9591240375",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB69AO8907",
+    "address": "Lake Town, Bardhaman, West Bengal",
+    "registrationDate": "2026-08-05",
+    "status": "Active"
+  },
+  {
+    "id": 442,
+    "ownerName": "Tanya Barman",
+    "phone": "9176327341",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB82UR6597",
+    "address": "Behala, Asansol, West Bengal",
+    "registrationDate": "2022-12-04",
+    "status": "Inactive"
+  },
+  {
+    "id": 443,
+    "ownerName": "Raj Ghosh",
+    "phone": "9437198868",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB10HU3001",
+    "address": "Lake Town, Siliguri, West Bengal",
+    "registrationDate": "2022-10-26",
+    "status": "Active"
+  },
+  {
+    "id": 444,
+    "ownerName": "Sayan Kumari",
+    "phone": "9574820013",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB58RL3002",
+    "address": "Tollygunge, Kharagpur, West Bengal",
+    "registrationDate": "2025-01-23",
+    "status": "Active"
+  },
+  {
+    "id": 445,
+    "ownerName": "Tanya Barman",
+    "phone": "9674017728",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB56TW5307",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2025-11-28",
+    "status": "Active"
+  },
+  {
+    "id": 446,
+    "ownerName": "Rohit Sen",
+    "phone": "9369748874",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB79UR7841",
+    "address": "Kasba, Asansol, West Bengal",
+    "registrationDate": "2022-03-30",
+    "status": "Active"
+  },
+  {
+    "id": 447,
+    "ownerName": "Karan Mandal",
+    "phone": "9634042744",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB25HX5688",
+    "address": "Kasba, Serampore, West Bengal",
+    "registrationDate": "2022-02-05",
+    "status": "Active"
+  },
+  {
+    "id": 448,
+    "ownerName": "Siddharth Barman",
+    "phone": "9639052315",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB62OR4165",
+    "address": "Tollygunge, Bardhaman, West Bengal",
+    "registrationDate": "2022-08-16",
+    "status": "Active"
+  },
+  {
+    "id": 449,
+    "ownerName": "Piyali Mandal",
+    "phone": "9669008029",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB37LQ2660",
+    "address": "Jadavpur, Asansol, West Bengal",
+    "registrationDate": "2023-03-25",
+    "status": "Inactive"
+  },
+  {
+    "id": 450,
+    "ownerName": "Nisha Saha",
+    "phone": "9307686945",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB02GL1927",
+    "address": "Jadavpur, Kharagpur, West Bengal",
+    "registrationDate": "2026-04-01",
+    "status": "Inactive"
+  },
+  {
+    "id": 451,
+    "ownerName": "Swati Paul",
+    "phone": "9502550307",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB94GI1498",
+    "address": "Lake Town, Asansol, West Bengal",
+    "registrationDate": "2022-01-06",
+    "status": "Inactive"
+  },
+  {
+    "id": 452,
+    "ownerName": "Rohit Sen",
+    "phone": "9227969619",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB20XN7940",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2025-06-16",
+    "status": "Inactive"
+  },
+  {
+    "id": 453,
+    "ownerName": "Aditya Datta",
+    "phone": "9644253681",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB86MB2773",
+    "address": "Lake Town, Siliguri, West Bengal",
+    "registrationDate": "2024-05-12",
+    "status": "Active"
+  },
+  {
+    "id": 454,
+    "ownerName": "Sourav Saha",
+    "phone": "9454905294",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB87PK5550",
+    "address": "Dum Dum, Howrah, West Bengal",
+    "registrationDate": "2026-04-08",
+    "status": "Active"
+  },
+  {
+    "id": 455,
+    "ownerName": "Tanya Das",
+    "phone": "9811152546",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB69PW6289",
+    "address": "Rajarhat, Barrackpore, West Bengal",
+    "registrationDate": "2026-06-26",
+    "status": "Active"
+  },
+  {
+    "id": 456,
+    "ownerName": "Moumita Banerjee",
+    "phone": "9033052212",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB40LO1678",
+    "address": "Rajarhat, Howrah, West Bengal",
+    "registrationDate": "2023-02-16",
+    "status": "Active"
+  },
+  {
+    "id": 457,
+    "ownerName": "Priya Ghosh",
+    "phone": "9122571769",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB36OZ1214",
+    "address": "Tollygunge, Barrackpore, West Bengal",
+    "registrationDate": "2026-02-06",
+    "status": "Active"
+  },
+  {
+    "id": 458,
+    "ownerName": "Riddhika Mukherjee",
+    "phone": "9614064201",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB21OM7520",
+    "address": "Jadavpur, Howrah, West Bengal",
+    "registrationDate": "2025-01-19",
+    "status": "Active"
+  },
+  {
+    "id": 459,
+    "ownerName": "Priya Mitra",
+    "phone": "9410679652",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB02OE6393",
+    "address": "Dum Dum, Kolkata, West Bengal",
+    "registrationDate": "2025-06-10",
+    "status": "Inactive"
+  },
+  {
+    "id": 460,
+    "ownerName": "Piyali Kumari",
+    "phone": "9959022196",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB79ZA3623",
+    "address": "Kasba, Durgapur, West Bengal",
+    "registrationDate": "2024-09-10",
+    "status": "Inactive"
+  },
+  {
+    "id": 461,
+    "ownerName": "Amit Chatterjee",
+    "phone": "9070636861",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB64PG3986",
+    "address": "Baguiati, Howrah, West Bengal",
+    "registrationDate": "2024-04-08",
+    "status": "Active"
+  },
+  {
+    "id": 462,
+    "ownerName": "Ananya Sarkar",
+    "phone": "9907115735",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB63PE6186",
+    "address": "Rajarhat, Durgapur, West Bengal",
+    "registrationDate": "2023-02-26",
+    "status": "Active"
+  },
+  {
+    "id": 463,
+    "ownerName": "Neha Sen",
+    "phone": "9774161527",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB58KZ1799",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2024-11-12",
+    "status": "Active"
+  },
+  {
+    "id": 464,
+    "ownerName": "Amit Mukherjee",
+    "phone": "9116961665",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB47ZB6880",
+    "address": "New Town, Asansol, West Bengal",
+    "registrationDate": "2024-06-30",
+    "status": "Active"
+  },
+  {
+    "id": 465,
+    "ownerName": "Ishani Mandal",
+    "phone": "9117715013",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB69PI5585",
+    "address": "Lake Town, Barrackpore, West Bengal",
+    "registrationDate": "2025-12-14",
+    "status": "Active"
+  },
+  {
+    "id": 466,
+    "ownerName": "Subhajit Roy",
+    "phone": "9558943316",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB58KN5624",
+    "address": "Kasba, Asansol, West Bengal",
+    "registrationDate": "2022-02-15",
+    "status": "Inactive"
+  },
+  {
+    "id": 467,
+    "ownerName": "Debashis Sarkar",
+    "phone": "9134164518",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB11KS5622",
+    "address": "Tollygunge, Serampore, West Bengal",
+    "registrationDate": "2024-06-02",
+    "status": "Active"
+  },
+  {
+    "id": 468,
+    "ownerName": "Kritika Kumari",
+    "phone": "9176864041",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB41CY3422",
+    "address": "Rajarhat, Kolkata, West Bengal",
+    "registrationDate": "2024-09-01",
+    "status": "Active"
+  },
+  {
+    "id": 469,
+    "ownerName": "Aniket Kumari",
+    "phone": "9447339020",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB06XI1669",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2023-02-15",
+    "status": "Active"
+  },
+  {
+    "id": 470,
+    "ownerName": "Rohit Sen",
+    "phone": "9227969619",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB77IN6316",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2022-12-03",
+    "status": "Active"
+  },
+  {
+    "id": 471,
+    "ownerName": "Rohan Banerjee",
+    "phone": "9566453729",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB70QS3938",
+    "address": "Baguiati, Kolkata, West Bengal",
+    "registrationDate": "2023-01-18",
+    "status": "Active"
+  },
+  {
+    "id": 472,
+    "ownerName": "Puja Ganguly",
+    "phone": "9166895101",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB60GF2830",
+    "address": "Tollygunge, Bardhaman, West Bengal",
+    "registrationDate": "2023-11-25",
+    "status": "Active"
+  },
+  {
+    "id": 473,
+    "ownerName": "Debashis Bose",
+    "phone": "9659642219",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB72TV6408",
+    "address": "New Town, Serampore, West Bengal",
+    "registrationDate": "2026-04-22",
+    "status": "Active"
+  },
+  {
+    "id": 474,
+    "ownerName": "Moumita Kumari",
+    "phone": "9320644983",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB90VE4688",
+    "address": "Baguiati, Siliguri, West Bengal",
+    "registrationDate": "2025-07-25",
+    "status": "Active"
+  },
+  {
+    "id": 475,
+    "ownerName": "Puja Paul",
+    "phone": "9746829389",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB10ZS9645",
+    "address": "Dum Dum, Durgapur, West Bengal",
+    "registrationDate": "2024-01-12",
+    "status": "Active"
+  },
+  {
+    "id": 476,
+    "ownerName": "Nisha Barman",
+    "phone": "9094826818",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB39RZ2840",
+    "address": "Kasba, Barrackpore, West Bengal",
+    "registrationDate": "2024-03-10",
+    "status": "Inactive"
+  },
+  {
+    "id": 477,
+    "ownerName": "Puja Roy",
+    "phone": "9978415986",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB51BM1824",
+    "address": "Lake Town, Bardhaman, West Bengal",
+    "registrationDate": "2022-10-30",
+    "status": "Active"
+  },
+  {
+    "id": 478,
+    "ownerName": "Kritika Mitra",
+    "phone": "9489925440",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB48EE2100",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2024-07-13",
+    "status": "Active"
+  },
+  {
+    "id": 479,
+    "ownerName": "Sneha Mandal",
+    "phone": "9151785137",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB80NK7841",
+    "address": "Lake Town, Kolkata, West Bengal",
+    "registrationDate": "2024-03-01",
+    "status": "Active"
+  },
+  {
+    "id": 480,
+    "ownerName": "Karan Mandal",
+    "phone": "9634042744",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB04YR6944",
+    "address": "Kasba, Serampore, West Bengal",
+    "registrationDate": "2026-05-02",
+    "status": "Active"
+  },
+  {
+    "id": 481,
+    "ownerName": "Arjun Saha",
+    "phone": "9240722866",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB53AP2923",
+    "address": "Lake Town, Durgapur, West Bengal",
+    "registrationDate": "2023-01-30",
+    "status": "Active"
+  },
+  {
+    "id": 482,
+    "ownerName": "Subhajit Mukherjee",
+    "phone": "9022538779",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB76WZ8223",
+    "address": "Tollygunge, Durgapur, West Bengal",
+    "registrationDate": "2024-12-18",
+    "status": "Active"
+  },
+  {
+    "id": 483,
+    "ownerName": "Siddharth Sen",
+    "phone": "9496203691",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB92HO2173",
+    "address": "Garia, Siliguri, West Bengal",
+    "registrationDate": "2025-11-06",
+    "status": "Inactive"
+  },
+  {
+    "id": 484,
+    "ownerName": "Rohan Bose",
+    "phone": "9328104028",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB05YX8540",
+    "address": "Baguiati, Howrah, West Bengal",
+    "registrationDate": "2026-03-17",
+    "status": "Active"
+  },
+  {
+    "id": 485,
+    "ownerName": "Sneha Mandal",
+    "phone": "9151785137",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB53MJ6282",
+    "address": "Lake Town, Kolkata, West Bengal",
+    "registrationDate": "2023-09-04",
+    "status": "Active"
+  },
+  {
+    "id": 486,
+    "ownerName": "Tanya Paul",
+    "phone": "9686872958",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB97VP9225",
+    "address": "Jadavpur, Kolkata, West Bengal",
+    "registrationDate": "2026-05-06",
+    "status": "Active"
+  },
+  {
+    "id": 487,
+    "ownerName": "Subhajit Roy",
+    "phone": "9558943316",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB02NW1208",
+    "address": "Kasba, Asansol, West Bengal",
+    "registrationDate": "2025-11-21",
+    "status": "Active"
+  },
+  {
+    "id": 488,
+    "ownerName": "Aman Mitra",
+    "phone": "9396650062",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB98NK3857",
+    "address": "Tollygunge, Barrackpore, West Bengal",
+    "registrationDate": "2025-12-08",
+    "status": "Active"
+  },
+  {
+    "id": 489,
+    "ownerName": "Riddhika Mitra",
+    "phone": "9535733563",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB28LO3975",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2026-07-16",
+    "status": "Active"
+  },
+  {
+    "id": 490,
+    "ownerName": "Aman Kumari",
+    "phone": "9944653967",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB31UB3602",
+    "address": "Garia, Bardhaman, West Bengal",
+    "registrationDate": "2025-02-13",
+    "status": "Inactive"
+  },
+  {
+    "id": 491,
+    "ownerName": "Swati Ganguly",
+    "phone": "9191589712",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB53QZ9925",
+    "address": "Shyambazar, Kharagpur, West Bengal",
+    "registrationDate": "2025-02-27",
+    "status": "Active"
+  },
+  {
+    "id": 492,
+    "ownerName": "Neha Mandal",
+    "phone": "9867611195",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB11QA9008",
+    "address": "Shyambazar, Asansol, West Bengal",
+    "registrationDate": "2022-01-19",
+    "status": "Inactive"
+  },
+  {
+    "id": 493,
+    "ownerName": "Sneha Saha",
+    "phone": "9577289909",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB90UV7669",
+    "address": "Dum Dum, Howrah, West Bengal",
+    "registrationDate": "2024-06-25",
+    "status": "Active"
+  },
+  {
+    "id": 494,
+    "ownerName": "Ishani Bose",
+    "phone": "9796688188",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB03QM7071",
+    "address": "Behala, Durgapur, West Bengal",
+    "registrationDate": "2025-06-11",
+    "status": "Active"
+  },
+  {
+    "id": 495,
+    "ownerName": "Payel Sarkar",
+    "phone": "9448824332",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB21RU4183",
+    "address": "Behala, Bardhaman, West Bengal",
+    "registrationDate": "2022-04-26",
+    "status": "Active"
+  },
+  {
+    "id": 496,
+    "ownerName": "Abhishek Chatterjee",
+    "phone": "9649737311",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB24EV3088",
+    "address": "Kasba, Kharagpur, West Bengal",
+    "registrationDate": "2023-03-07",
+    "status": "Active"
+  },
+  {
+    "id": 497,
+    "ownerName": "Rohit Sen",
+    "phone": "9227969619",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB12LZ3747",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2023-03-19",
+    "status": "Active"
+  },
+  {
+    "id": 498,
+    "ownerName": "Rohan Sarkar",
+    "phone": "9669983952",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB66CW1818",
+    "address": "Dum Dum, Siliguri, West Bengal",
+    "registrationDate": "2024-03-20",
+    "status": "Inactive"
+  },
+  {
+    "id": 499,
+    "ownerName": "Riya Ganguly",
+    "phone": "9294746703",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB18FH8851",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2022-04-24",
+    "status": "Inactive"
+  },
+  {
+    "id": 500,
+    "ownerName": "Rohan Ghosh",
+    "phone": "9500027816",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB60IZ8578",
+    "address": "Lake Town, Asansol, West Bengal",
+    "registrationDate": "2025-06-08",
+    "status": "Active"
+  },
+  {
+    "id": 501,
+    "ownerName": "Moumita Saha",
+    "phone": "9947874483",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB01LY7928",
+    "address": "Lake Town, Kharagpur, West Bengal",
+    "registrationDate": "2024-06-11",
+    "status": "Active"
+  },
+  {
+    "id": 502,
+    "ownerName": "Moumita Sarkar",
+    "phone": "9151494518",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB75DO5894",
+    "address": "Lake Town, Serampore, West Bengal",
+    "registrationDate": "2024-06-14",
+    "status": "Active"
+  },
+  {
+    "id": 503,
+    "ownerName": "Ananya Mandal",
+    "phone": "9023486571",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB54NW8474",
+    "address": "New Town, Siliguri, West Bengal",
+    "registrationDate": "2024-01-31",
+    "status": "Active"
+  },
+  {
+    "id": 504,
+    "ownerName": "Swati Sen",
+    "phone": "9187413035",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB75DX3194",
+    "address": "Park Street, Siliguri, West Bengal",
+    "registrationDate": "2022-11-18",
+    "status": "Inactive"
+  },
+  {
+    "id": 505,
+    "ownerName": "Nisha Datta",
+    "phone": "9650714392",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB90BU3141",
+    "address": "Shyambazar, Salt Lake, West Bengal",
+    "registrationDate": "2025-10-06",
+    "status": "Active"
+  },
+  {
+    "id": 506,
+    "ownerName": "Moumita Chatterjee",
+    "phone": "9883426793",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB38TA4219",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2022-01-06",
+    "status": "Active"
+  },
+  {
+    "id": 507,
+    "ownerName": "Sneha Saha",
+    "phone": "9577289909",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB16WH9095",
+    "address": "Dum Dum, Howrah, West Bengal",
+    "registrationDate": "2024-02-19",
+    "status": "Active"
+  },
+  {
+    "id": 508,
+    "ownerName": "Akash Saha",
+    "phone": "9728750984",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB54HN2186",
+    "address": "New Town, Barrackpore, West Bengal",
+    "registrationDate": "2025-12-10",
+    "status": "Active"
+  },
+  {
+    "id": 509,
+    "ownerName": "Piyali Mandal",
+    "phone": "9636922123",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB78BR6427",
+    "address": "Lake Town, Durgapur, West Bengal",
+    "registrationDate": "2025-04-22",
+    "status": "Active"
+  },
+  {
+    "id": 510,
+    "ownerName": "Shreya Paul",
+    "phone": "9126011575",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB87JB3450",
+    "address": "Rajarhat, Serampore, West Bengal",
+    "registrationDate": "2023-07-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 511,
+    "ownerName": "Aman Kumari",
+    "phone": "9944653967",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB71GI9292",
+    "address": "Garia, Bardhaman, West Bengal",
+    "registrationDate": "2023-04-22",
+    "status": "Active"
+  },
+  {
+    "id": 512,
+    "ownerName": "Amit Chatterjee",
+    "phone": "9070636861",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB77ZL8187",
+    "address": "Baguiati, Howrah, West Bengal",
+    "registrationDate": "2023-08-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 513,
+    "ownerName": "Aman Mitra",
+    "phone": "9396650062",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB18CU3758",
+    "address": "Tollygunge, Barrackpore, West Bengal",
+    "registrationDate": "2023-05-13",
+    "status": "Active"
+  },
+  {
+    "id": 514,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9875479904",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB55CG5784",
+    "address": "New Town, Salt Lake, West Bengal",
+    "registrationDate": "2022-03-22",
+    "status": "Active"
+  },
+  {
+    "id": 515,
+    "ownerName": "Payel Mitra",
+    "phone": "9733755363",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB35OR4119",
+    "address": "Rajarhat, Asansol, West Bengal",
+    "registrationDate": "2026-05-31",
+    "status": "Active"
+  },
+  {
+    "id": 516,
+    "ownerName": "Neha Mandal",
+    "phone": "9803711078",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB89UZ8284",
+    "address": "Rajarhat, Kolkata, West Bengal",
+    "registrationDate": "2025-03-12",
+    "status": "Active"
+  },
+  {
+    "id": 517,
+    "ownerName": "Aditya Datta",
+    "phone": "9711603503",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB45LA6724",
+    "address": "Park Street, Barrackpore, West Bengal",
+    "registrationDate": "2023-05-18",
+    "status": "Active"
+  },
+  {
+    "id": 518,
+    "ownerName": "Tanya Dutta",
+    "phone": "9936999033",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB16XW1020",
+    "address": "New Town, Bardhaman, West Bengal",
+    "registrationDate": "2023-06-27",
+    "status": "Active"
+  },
+  {
+    "id": 519,
+    "ownerName": "Arjun Saha",
+    "phone": "9257291918",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB43TX5225",
+    "address": "Behala, Serampore, West Bengal",
+    "registrationDate": "2024-08-30",
+    "status": "Active"
+  },
+  {
+    "id": 520,
+    "ownerName": "Shreya Das",
+    "phone": "9336851788",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB66VY4596",
+    "address": "Shyambazar, Howrah, West Bengal",
+    "registrationDate": "2025-02-19",
+    "status": "Active"
+  },
+  {
+    "id": 521,
+    "ownerName": "Sourav Das",
+    "phone": "9269169032",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB13UM3451",
+    "address": "Shyambazar, Durgapur, West Bengal",
+    "registrationDate": "2024-08-11",
+    "status": "Active"
+  },
+  {
+    "id": 522,
+    "ownerName": "Sayan Kumari",
+    "phone": "9574820013",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB61ND7554",
+    "address": "Tollygunge, Kharagpur, West Bengal",
+    "registrationDate": "2022-08-23",
+    "status": "Inactive"
+  },
+  {
+    "id": 523,
+    "ownerName": "Akash Saha",
+    "phone": "9728750984",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB18LO5391",
+    "address": "New Town, Barrackpore, West Bengal",
+    "registrationDate": "2022-09-24",
+    "status": "Inactive"
+  },
+  {
+    "id": 524,
+    "ownerName": "Rahul Mitra",
+    "phone": "9995427796",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB87WY6821",
+    "address": "Park Street, Barrackpore, West Bengal",
+    "registrationDate": "2022-07-23",
+    "status": "Active"
+  },
+  {
+    "id": 525,
+    "ownerName": "Neha Saha",
+    "phone": "9494092501",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB82AA3917",
+    "address": "Shyambazar, Siliguri, West Bengal",
+    "registrationDate": "2025-10-18",
+    "status": "Active"
+  },
+  {
+    "id": 526,
+    "ownerName": "Raj Ghosh",
+    "phone": "9102145813",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB58KA7919",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2024-02-19",
+    "status": "Inactive"
+  },
+  {
+    "id": 527,
+    "ownerName": "Riddhika Chatterjee",
+    "phone": "9875479904",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB14RW7458",
+    "address": "New Town, Salt Lake, West Bengal",
+    "registrationDate": "2024-06-29",
+    "status": "Active"
+  },
+  {
+    "id": 528,
+    "ownerName": "Rohan Banerjee",
+    "phone": "9566453729",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB76PG1643",
+    "address": "Baguiati, Kolkata, West Bengal",
+    "registrationDate": "2024-01-13",
+    "status": "Active"
+  },
+  {
+    "id": 529,
+    "ownerName": "Payel Barman",
+    "phone": "9052348093",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB19EZ1974",
+    "address": "Lake Town, Howrah, West Bengal",
+    "registrationDate": "2022-12-28",
+    "status": "Active"
+  },
+  {
+    "id": 530,
+    "ownerName": "Rahul Sen",
+    "phone": "9148390163",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB33CW6348",
+    "address": "Baguiati, Salt Lake, West Bengal",
+    "registrationDate": "2026-04-23",
+    "status": "Active"
+  },
+  {
+    "id": 531,
+    "ownerName": "Piyali Kumari",
+    "phone": "9959022196",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB66QV8520",
+    "address": "Kasba, Durgapur, West Bengal",
+    "registrationDate": "2023-01-27",
+    "status": "Active"
+  },
+  {
+    "id": 532,
+    "ownerName": "Shreya Mukherjee",
+    "phone": "9084479923",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB88PD8929",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2024-04-16",
+    "status": "Active"
+  },
+  {
+    "id": 533,
+    "ownerName": "Swati Banerjee",
+    "phone": "9180307419",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB77FM1993",
+    "address": "New Town, Kharagpur, West Bengal",
+    "registrationDate": "2026-02-09",
+    "status": "Active"
+  },
+  {
+    "id": 534,
+    "ownerName": "Debashis Chatterjee",
+    "phone": "9380649779",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB73WF4083",
+    "address": "Kasba, Barrackpore, West Bengal",
+    "registrationDate": "2024-10-05",
+    "status": "Active"
+  },
+  {
+    "id": 535,
+    "ownerName": "Amit Datta",
+    "phone": "9952014618",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB72OK3417",
+    "address": "Dum Dum, Durgapur, West Bengal",
+    "registrationDate": "2025-08-09",
+    "status": "Active"
+  },
+  {
+    "id": 536,
+    "ownerName": "Nisha Mandal",
+    "phone": "9118611162",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB40WA2152",
+    "address": "Kasba, Bardhaman, West Bengal",
+    "registrationDate": "2025-02-14",
+    "status": "Active"
+  },
+  {
+    "id": 537,
+    "ownerName": "Aman Das",
+    "phone": "9185087820",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB92HX9472",
+    "address": "Baguiati, Asansol, West Bengal",
+    "registrationDate": "2022-10-22",
+    "status": "Active"
+  },
+  {
+    "id": 538,
+    "ownerName": "Ananya Paul",
+    "phone": "9499422773",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB46VK3852",
+    "address": "Shyambazar, Bardhaman, West Bengal",
+    "registrationDate": "2024-10-07",
+    "status": "Active"
+  },
+  {
+    "id": 539,
+    "ownerName": "Aditya Kumari",
+    "phone": "9339429803",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB80HP7262",
+    "address": "Tollygunge, Kharagpur, West Bengal",
+    "registrationDate": "2024-02-13",
+    "status": "Active"
+  },
+  {
+    "id": 540,
+    "ownerName": "Moumita Sarkar",
+    "phone": "9164165630",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB45QT4558",
+    "address": "Shyambazar, Barrackpore, West Bengal",
+    "registrationDate": "2025-03-03",
+    "status": "Active"
+  },
+  {
+    "id": 541,
+    "ownerName": "Rahul Sen",
+    "phone": "9148390163",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB19VG1136",
+    "address": "Baguiati, Salt Lake, West Bengal",
+    "registrationDate": "2022-03-08",
+    "status": "Inactive"
+  },
+  {
+    "id": 542,
+    "ownerName": "Swati Das",
+    "phone": "9154551762",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB87OO9424",
+    "address": "Kasba, Serampore, West Bengal",
+    "registrationDate": "2022-09-30",
+    "status": "Active"
+  },
+  {
+    "id": 543,
+    "ownerName": "Neha Roy",
+    "phone": "9060628353",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB40IC6849",
+    "address": "Behala, Salt Lake, West Bengal",
+    "registrationDate": "2025-03-15",
+    "status": "Active"
+  },
+  {
+    "id": 544,
+    "ownerName": "Kritika Dutta",
+    "phone": "9400286256",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB19VO7686",
+    "address": "Tollygunge, Siliguri, West Bengal",
+    "registrationDate": "2023-02-08",
+    "status": "Active"
+  },
+  {
+    "id": 545,
+    "ownerName": "Piyali Ghosh",
+    "phone": "9358021884",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB74JV8569",
+    "address": "Lake Town, Salt Lake, West Bengal",
+    "registrationDate": "2023-11-01",
+    "status": "Active"
+  },
+  {
+    "id": 546,
+    "ownerName": "Nisha Ganguly",
+    "phone": "9918542834",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB81HQ7753",
+    "address": "Park Street, Salt Lake, West Bengal",
+    "registrationDate": "2022-11-12",
+    "status": "Active"
+  },
+  {
+    "id": 547,
+    "ownerName": "Tanya Barman",
+    "phone": "9674017728",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB67MM5038",
+    "address": "Park Street, Howrah, West Bengal",
+    "registrationDate": "2026-04-14",
+    "status": "Active"
+  },
+  {
+    "id": 548,
+    "ownerName": "Swati Sarkar",
+    "phone": "9980714807",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB49JT7587",
+    "address": "Rajarhat, Durgapur, West Bengal",
+    "registrationDate": "2026-01-31",
+    "status": "Active"
+  },
+  {
+    "id": 549,
+    "ownerName": "Nisha Chatterjee",
+    "phone": "9582261719",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB77VX6616",
+    "address": "Park Street, Bardhaman, West Bengal",
+    "registrationDate": "2022-06-02",
+    "status": "Active"
+  },
+  {
+    "id": 550,
+    "ownerName": "Riddhika Bose",
+    "phone": "9680884207",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB06TX4345",
+    "address": "Garia, Serampore, West Bengal",
+    "registrationDate": "2024-06-04",
+    "status": "Active"
+  },
+  {
+    "id": 551,
+    "ownerName": "Priya Mitra",
+    "phone": "9829052220",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB34GE7739",
+    "address": "Rajarhat, Barrackpore, West Bengal",
+    "registrationDate": "2026-03-09",
+    "status": "Active"
+  },
+  {
+    "id": 552,
+    "ownerName": "Nisha Banerjee",
+    "phone": "9558120610",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB44VC8806",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2024-03-09",
+    "status": "Active"
+  },
+  {
+    "id": 553,
+    "ownerName": "Rohit Bose",
+    "phone": "9994006635",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB38RX1456",
+    "address": "Garia, Kharagpur, West Bengal",
+    "registrationDate": "2023-05-11",
+    "status": "Active"
+  },
+  {
+    "id": 554,
+    "ownerName": "Siddharth Barman",
+    "phone": "9639052315",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB65CV1463",
+    "address": "Tollygunge, Bardhaman, West Bengal",
+    "registrationDate": "2025-12-26",
+    "status": "Active"
+  },
+  {
+    "id": 555,
+    "ownerName": "Riya Sarkar",
+    "phone": "9770243891",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB50DX2780",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2022-10-23",
+    "status": "Active"
+  },
+  {
+    "id": 556,
+    "ownerName": "Aniket Datta",
+    "phone": "9177408057",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB10UU1456",
+    "address": "Dum Dum, Siliguri, West Bengal",
+    "registrationDate": "2024-11-09",
+    "status": "Active"
+  },
+  {
+    "id": 557,
+    "ownerName": "Rohit Chatterjee",
+    "phone": "9617403615",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB42QR9391",
+    "address": "Garia, Siliguri, West Bengal",
+    "registrationDate": "2025-11-08",
+    "status": "Active"
+  },
+  {
+    "id": 558,
+    "ownerName": "Akash Chatterjee",
+    "phone": "9588303122",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB21EP1598",
+    "address": "Tollygunge, Bardhaman, West Bengal",
+    "registrationDate": "2023-05-17",
+    "status": "Active"
+  },
+  {
+    "id": 559,
+    "ownerName": "Tanya Mandal",
+    "phone": "9387279495",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB91NQ5090",
+    "address": "New Town, Kolkata, West Bengal",
+    "registrationDate": "2024-05-27",
+    "status": "Inactive"
+  },
+  {
+    "id": 560,
+    "ownerName": "Sourav Chatterjee",
+    "phone": "9080687322",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB19EG3490",
+    "address": "Behala, Kolkata, West Bengal",
+    "registrationDate": "2023-04-17",
+    "status": "Active"
+  },
+  {
+    "id": 561,
+    "ownerName": "Debashis Chatterjee",
+    "phone": "9380649779",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB22KR6215",
+    "address": "Kasba, Barrackpore, West Bengal",
+    "registrationDate": "2026-04-17",
+    "status": "Active"
+  },
+  {
+    "id": 562,
+    "ownerName": "Debashis Sen",
+    "phone": "9437181602",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB07PB1278",
+    "address": "Park Street, Asansol, West Bengal",
+    "registrationDate": "2024-08-12",
+    "status": "Active"
+  },
+  {
+    "id": 563,
+    "ownerName": "Akash Mandal",
+    "phone": "9339806888",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB64TH8780",
+    "address": "Lake Town, Serampore, West Bengal",
+    "registrationDate": "2022-08-07",
+    "status": "Active"
+  },
+  {
+    "id": 564,
+    "ownerName": "Akash Mandal",
+    "phone": "9826019060",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB28KH5958",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2024-11-09",
+    "status": "Active"
+  },
+  {
+    "id": 565,
+    "ownerName": "Riya Roy",
+    "phone": "9904014891",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB33HU9896",
+    "address": "Kasba, Howrah, West Bengal",
+    "registrationDate": "2026-08-15",
+    "status": "Active"
+  },
+  {
+    "id": 566,
+    "ownerName": "Karan Mandal",
+    "phone": "9634042744",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB33IW6531",
+    "address": "Kasba, Serampore, West Bengal",
+    "registrationDate": "2024-12-01",
+    "status": "Active"
+  },
+  {
+    "id": 567,
+    "ownerName": "Abhishek Dutta",
+    "phone": "9196416381",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB87IC5455",
+    "address": "New Town, Kharagpur, West Bengal",
+    "registrationDate": "2022-03-08",
+    "status": "Inactive"
+  },
+  {
+    "id": 568,
+    "ownerName": "Akash Saha",
+    "phone": "9728750984",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB77IO8173",
+    "address": "New Town, Barrackpore, West Bengal",
+    "registrationDate": "2022-11-20",
+    "status": "Active"
+  },
+  {
+    "id": 569,
+    "ownerName": "Arjun Roy",
+    "phone": "9766453827",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB11AJ6179",
+    "address": "Shyambazar, Durgapur, West Bengal",
+    "registrationDate": "2025-05-16",
+    "status": "Active"
+  },
+  {
+    "id": 570,
+    "ownerName": "Siddharth Barman",
+    "phone": "9639052315",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB91WY7708",
+    "address": "Tollygunge, Bardhaman, West Bengal",
+    "registrationDate": "2025-04-26",
+    "status": "Active"
+  },
+  {
+    "id": 571,
+    "ownerName": "Swati Das",
+    "phone": "9154551762",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB50AL6928",
+    "address": "Kasba, Serampore, West Bengal",
+    "registrationDate": "2023-09-29",
+    "status": "Active"
+  },
+  {
+    "id": 572,
+    "ownerName": "Aniket Kumari",
+    "phone": "9447339020",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB48WO9577",
+    "address": "Jadavpur, Salt Lake, West Bengal",
+    "registrationDate": "2023-01-25",
+    "status": "Active"
+  },
+  {
+    "id": 573,
+    "ownerName": "Arjun Saha",
+    "phone": "9257291918",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB70DM3191",
+    "address": "Behala, Serampore, West Bengal",
+    "registrationDate": "2022-05-19",
+    "status": "Inactive"
+  },
+  {
+    "id": 574,
+    "ownerName": "Siddharth Ganguly",
+    "phone": "9433269225",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB08ZZ6207",
+    "address": "Tollygunge, Salt Lake, West Bengal",
+    "registrationDate": "2022-05-13",
+    "status": "Active"
+  },
+  {
+    "id": 575,
+    "ownerName": "Piyali Dutta",
+    "phone": "9953209101",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB03KI8062",
+    "address": "New Town, Asansol, West Bengal",
+    "registrationDate": "2022-09-19",
+    "status": "Active"
+  },
+  {
+    "id": 576,
+    "ownerName": "Aman Das",
+    "phone": "9185087820",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB18CG7109",
+    "address": "Baguiati, Asansol, West Bengal",
+    "registrationDate": "2024-10-23",
+    "status": "Active"
+  },
+  {
+    "id": 577,
+    "ownerName": "Ishani Barman",
+    "phone": "9507337598",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB70YX9652",
+    "address": "Dum Dum, Salt Lake, West Bengal",
+    "registrationDate": "2024-11-29",
+    "status": "Active"
+  },
+  {
+    "id": 578,
+    "ownerName": "Ananya Barman",
+    "phone": "9683659336",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB07IE7495",
+    "address": "Garia, Durgapur, West Bengal",
+    "registrationDate": "2022-06-08",
+    "status": "Active"
+  },
+  {
+    "id": 579,
+    "ownerName": "Siddharth Roy",
+    "phone": "9475172926",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB65NX9289",
+    "address": "Dum Dum, Kharagpur, West Bengal",
+    "registrationDate": "2026-07-07",
+    "status": "Active"
+  },
+  {
+    "id": 580,
+    "ownerName": "Piyali Banerjee",
+    "phone": "9989046350",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB74PZ3564",
+    "address": "Lake Town, Barrackpore, West Bengal",
+    "registrationDate": "2025-04-10",
+    "status": "Active"
+  },
+  {
+    "id": 581,
+    "ownerName": "Nisha Datta",
+    "phone": "9650714392",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB99WO6583",
+    "address": "Shyambazar, Salt Lake, West Bengal",
+    "registrationDate": "2025-03-31",
+    "status": "Active"
+  },
+  {
+    "id": 582,
+    "ownerName": "Amit Chatterjee",
+    "phone": "9649901023",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB04BI3650",
+    "address": "Lake Town, Asansol, West Bengal",
+    "registrationDate": "2026-05-18",
+    "status": "Inactive"
+  },
+  {
+    "id": 583,
+    "ownerName": "Aniket Sarkar",
+    "phone": "9774793730",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB74ZK7655",
+    "address": "Garia, Howrah, West Bengal",
+    "registrationDate": "2026-01-22",
+    "status": "Active"
+  },
+  {
+    "id": 584,
+    "ownerName": "Nisha Ganguly",
+    "phone": "9918542834",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB32DE8909",
+    "address": "Park Street, Salt Lake, West Bengal",
+    "registrationDate": "2022-06-06",
+    "status": "Active"
+  },
+  {
+    "id": 585,
+    "ownerName": "Shreya Bose",
+    "phone": "9583378208",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB29RD5082",
+    "address": "Tollygunge, Durgapur, West Bengal",
+    "registrationDate": "2025-10-27",
+    "status": "Inactive"
+  },
+  {
+    "id": 586,
+    "ownerName": "Debashis Bose",
+    "phone": "9985516225",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB18RQ7363",
+    "address": "Behala, Kolkata, West Bengal",
+    "registrationDate": "2026-01-29",
+    "status": "Inactive"
+  },
+  {
+    "id": 587,
+    "ownerName": "Payel Bose",
+    "phone": "9012618196",
+    "vehicleType": "Bus",
+    "vehicleNumber": "WB43FY7040",
+    "address": "Lake Town, Bardhaman, West Bengal",
+    "registrationDate": "2023-07-24",
+    "status": "Active"
+  },
+  {
+    "id": 588,
+    "ownerName": "Aniket Chatterjee",
+    "phone": "9278025749",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB05AQ3315",
+    "address": "Park Street, Durgapur, West Bengal",
+    "registrationDate": "2025-02-19",
+    "status": "Active"
+  },
+  {
+    "id": 589,
+    "ownerName": "Rohan Barman",
+    "phone": "9471369071",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB86UA8402",
+    "address": "Rajarhat, Kharagpur, West Bengal",
+    "registrationDate": "2025-05-31",
+    "status": "Active"
+  },
+  {
+    "id": 590,
+    "ownerName": "Raj Ghosh",
+    "phone": "9437198868",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB74HM6752",
+    "address": "Lake Town, Siliguri, West Bengal",
+    "registrationDate": "2024-09-15",
+    "status": "Active"
+  },
+  {
+    "id": 591,
+    "ownerName": "Debashis Sarkar",
+    "phone": "9134164518",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB65KG6124",
+    "address": "Tollygunge, Serampore, West Bengal",
+    "registrationDate": "2022-09-03",
+    "status": "Active"
+  },
+  {
+    "id": 592,
+    "ownerName": "Debashis Bose",
+    "phone": "9075559682",
+    "vehicleType": "Truck",
+    "vehicleNumber": "WB53QG1691",
+    "address": "Lake Town, Salt Lake, West Bengal",
+    "registrationDate": "2022-04-15",
+    "status": "Active"
+  },
+  {
+    "id": 593,
+    "ownerName": "Karan Sarkar",
+    "phone": "9476881967",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB41CK7067",
+    "address": "Behala, Bardhaman, West Bengal",
+    "registrationDate": "2024-02-08",
+    "status": "Active"
+  },
+  {
+    "id": 594,
+    "ownerName": "Shreya Dutta",
+    "phone": "9298361072",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB76EK2779",
+    "address": "Park Street, Bardhaman, West Bengal",
+    "registrationDate": "2026-02-13",
+    "status": "Active"
+  },
+  {
+    "id": 595,
+    "ownerName": "Amit Ghosh",
+    "phone": "9116852258",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB18IS6942",
+    "address": "Jadavpur, Durgapur, West Bengal",
+    "registrationDate": "2026-06-24",
+    "status": "Active"
+  },
+  {
+    "id": 596,
+    "ownerName": "Shreya Mandal",
+    "phone": "9677633591",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB08PK6379",
+    "address": "Rajarhat, Barrackpore, West Bengal",
+    "registrationDate": "2022-02-05",
+    "status": "Active"
+  },
+  {
+    "id": 597,
+    "ownerName": "Priya Sarkar",
+    "phone": "9554511668",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB63FM3246",
+    "address": "New Town, Durgapur, West Bengal",
+    "registrationDate": "2024-06-08",
+    "status": "Active"
+  },
+  {
+    "id": 598,
+    "ownerName": "Aniket Ganguly",
+    "phone": "9313331651",
+    "vehicleType": "Scooter",
+    "vehicleNumber": "WB04KY9570",
+    "address": "Dum Dum, Bardhaman, West Bengal",
+    "registrationDate": "2025-03-04",
+    "status": "Active"
+  },
+  {
+    "id": 599,
+    "ownerName": "Riddhika Bose",
+    "phone": "9680884207",
+    "vehicleType": "Bike",
+    "vehicleNumber": "WB01SW5317",
+    "address": "Garia, Serampore, West Bengal",
+    "registrationDate": "2022-03-19",
+    "status": "Active"
+  },
+  {
+    "id": 600,
+    "ownerName": "Abhishek Chatterjee",
+    "phone": "9649737311",
+    "vehicleType": "Van",
+    "vehicleNumber": "WB06MS1904",
+    "address": "Kasba, Kharagpur, West Bengal",
+    "registrationDate": "2026-07-31",
+    "status": "Active"
+  },
+  {
+    "id": 1787576613117,
+    "ownerName": "test user",
+    "phone": "9220280977",
+    "vehicleType": "Car",
+    "vehicleNumber": "WB78LE2970",
+    "address": "newtown",
+    "registrationDate": "2026-08-24",
+    "status": "Active"
+  },
+  {
+    "id": 1787580896701,
+    "ownerName": "kirty",
+    "phone": "9999999999",
+    "vehicleType": "Auto",
+    "vehicleNumber": "WB06RV8881",
+    "address": "delulu",
+    "registrationDate": "2026-08-28",
+    "status": "Active"
+  },
+  {
+    "id": 1787650660104,
+    "ownerName": "kirtykumari",
+    "phone": "8888888888",
+    "vehicleType": "truck",
+    "vehicleNumber": "WB09GH8989",
+    "address": "helll",
+    "registrationDate": "9/5/2025",
+    "status": "inactive"
+  }
+]
