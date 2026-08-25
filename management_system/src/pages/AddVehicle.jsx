@@ -1,6 +1,10 @@
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { ArrowLeft, Save } from "lucide-react";
+
+import {
+  ArrowLeft,
+  Save
+} from "lucide-react";
 
 import {
   getVehicles,
@@ -11,51 +15,70 @@ import {
 function AddVehicle({ onVehicleAdded }) {
 
   const location = useLocation();
+
   const navigate = useNavigate();
 
-  const ownerData = location.state || {};
+  const ownerData =
+    location.state || {};
 
 
   // =========================================================
-  // FORM DATA
+  // FORM
   // =========================================================
 
   const [formData, setFormData] = useState({
 
-    ownerName: ownerData.ownerName || "",
+    ownerName:
+      ownerData.ownerName || "",
 
-    phone: ownerData.phone || "",
+    phone:
+      ownerData.phone || "",
 
-    vehicleType: "Car",
+    vehicleType:
+      "Car",
 
-    vehicleNumber: "",
+    vehicleNumber:
+      "",
 
-    address: ownerData.address || "",
+    address:
+      ownerData.address || "",
 
-    registrationDate: "",
+    registrationDate:
+      "",
 
-    status: "Active"
+    status:
+      "Active"
 
   });
 
 
-  const [error, setError] = useState("");
+  const [error, setError] =
+    useState("");
+
+  const [saving, setSaving] =
+    useState(false);
 
 
   // =========================================================
-  // HANDLE INPUT CHANGE
+  // HANDLE CHANGE
   // =========================================================
 
   const handleChange = (e) => {
 
-    const { name, value } = e.target;
+    const {
+      name,
+      value
+    } = e.target;
 
-    setFormData((previous) => ({
-      ...previous,
-      [name]: value
-    }));
 
-    // Remove error while typing
+    setFormData(
+      (previous) => ({
+        ...previous,
+        [name]: value
+      })
+    );
+
+
     if (error) {
       setError("");
     }
@@ -67,18 +90,16 @@ function AddVehicle({ onVehicleAdded }) {
   // SUBMIT
   // =========================================================
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
 
-    // VERY IMPORTANT
     e.preventDefault();
-
 
     setError("");
 
 
-    // =======================================================
+    // -------------------------------------------------------
     // CLEAN VALUES
-    // =======================================================
+    // -------------------------------------------------------
 
     const ownerName =
       formData.ownerName.trim();
@@ -95,9 +116,9 @@ function AddVehicle({ onVehicleAdded }) {
       formData.address.trim();
 
 
-    // =======================================================
+    // -------------------------------------------------------
     // VALIDATION
-    // =======================================================
+    // -------------------------------------------------------
 
     if (!ownerName) {
 
@@ -165,106 +186,134 @@ function AddVehicle({ onVehicleAdded }) {
     }
 
 
-    // =======================================================
-    // DUPLICATE VEHICLE CHECK
-    // =======================================================
+    // -------------------------------------------------------
+    // DUPLICATE CHECK
+    // -------------------------------------------------------
 
-    const existingVehicles =
-      getVehicles();
+    try {
+
+      setSaving(true);
 
 
-    const duplicateVehicle =
-      existingVehicles.find(
-        (vehicle) => {
+      const existingVehicles =
+        await getVehicles();
 
-          const existingNumber =
-            String(
-              vehicle.vehicleNumber || ""
-            )
-              .trim()
-              .toUpperCase();
 
-          return (
-            existingNumber ===
-            vehicleNumber
-          );
+      const duplicateVehicle =
+        existingVehicles.find(
+          (vehicle) => {
 
-        }
+            const existingNumber =
+              String(
+                vehicle.vehicleNumber || ""
+              )
+                .trim()
+                .toUpperCase();
+
+
+            return (
+              existingNumber ===
+              vehicleNumber
+            );
+
+          }
+        );
+
+
+      if (duplicateVehicle) {
+
+        setError(
+          `Vehicle number "${vehicleNumber}" is already registered.`
+        );
+
+        setSaving(false);
+
+        return;
+
+      }
+
+
+      // -----------------------------------------------------
+      // CREATE VEHICLE
+      // -----------------------------------------------------
+
+      const newVehicle = {
+
+        ownerName,
+
+        phone,
+
+        vehicleType:
+          formData.vehicleType,
+
+        vehicleNumber,
+
+        address,
+
+        registrationDate:
+          formData.registrationDate,
+
+        status:
+          formData.status
+
+      };
+
+
+      // -----------------------------------------------------
+      // SEND TO BACKEND
+      // -----------------------------------------------------
+
+      const savedVehicle =
+        await addVehicle(
+          newVehicle
+        );
+
+
+      // -----------------------------------------------------
+      // UPDATE APP STATE
+      // -----------------------------------------------------
+
+      if (onVehicleAdded) {
+
+        onVehicleAdded(
+          (previousVehicles) => [
+            ...previousVehicles,
+            savedVehicle
+          ]
+        );
+
+      }
+
+
+      alert(
+        `Vehicle ${savedVehicle.vehicleNumber} registered successfully!`
       );
 
 
-    if (duplicateVehicle) {
+      navigate("/vehicles");
+
+    }
+
+    catch (error) {
+
+      console.error(
+        "Add vehicle error:",
+        error
+      );
+
 
       setError(
-        `Vehicle number "${vehicleNumber}" is already registered.`
-      );
-
-      return;
-
-    }
-
-
-    // =======================================================
-    // CREATE NEW VEHICLE
-    // =======================================================
-
-    const newVehicle = {
-
-      ownerName,
-
-      phone,
-
-      vehicleType:
-        formData.vehicleType,
-
-      vehicleNumber,
-
-      address,
-
-      registrationDate:
-        formData.registrationDate,
-
-      status:
-        formData.status
-
-    };
-
-
-    // =======================================================
-    // SAVE VEHICLE
-    // =======================================================
-
-    const savedVehicle =
-      addVehicle(newVehicle);
-
-
-    // =======================================================
-    // UPDATE APP STATE
-    // =======================================================
-
-    if (onVehicleAdded) {
-
-      onVehicleAdded(
-        getVehicles()
+        error.message ||
+        "Unable to add vehicle."
       );
 
     }
 
+    finally {
 
-    // =======================================================
-    // SUCCESS MESSAGE
-    // =======================================================
+      setSaving(false);
 
-    alert(
-      `Vehicle ${savedVehicle.vehicleNumber} registered successfully!`
-    );
-
-
-    // =======================================================
-    // GO TO VEHICLES PAGE
-    // =======================================================
-
-    navigate("/vehicles");
+    }
 
   };
 
@@ -349,7 +398,7 @@ function AddVehicle({ onVehicleAdded }) {
           <div className="form-grid">
 
 
-            {/* OWNER NAME */}
+            {/* OWNER */}
 
             <div className="form-group">
 
@@ -425,7 +474,7 @@ function AddVehicle({ onVehicleAdded }) {
           <div className="form-grid">
 
 
-            {/* VEHICLE TYPE */}
+            {/* TYPE */}
 
             <div className="form-group">
 
@@ -472,7 +521,7 @@ function AddVehicle({ onVehicleAdded }) {
             </div>
 
 
-            {/* VEHICLE NUMBER */}
+            {/* NUMBER */}
 
             <div className="form-group">
 
@@ -491,7 +540,7 @@ function AddVehicle({ onVehicleAdded }) {
             </div>
 
 
-            {/* REGISTRATION DATE */}
+            {/* DATE */}
 
             <div className="form-group">
 
@@ -547,14 +596,13 @@ function AddVehicle({ onVehicleAdded }) {
         <div className="form-actions">
 
 
-          {/* CANCEL */}
-
           <button
             type="button"
             className="cancel-button"
             onClick={() =>
               navigate("/vehicles")
             }
+            disabled={saving}
           >
 
             Cancel
@@ -562,16 +610,18 @@ function AddVehicle({ onVehicleAdded }) {
           </button>
 
 
-          {/* SAVE */}
-
           <button
             type="submit"
             className="save-button"
+            disabled={saving}
           >
 
             <Save size={18} />
 
-            Save Vehicle
+            {saving
+              ? "Saving..."
+              : "Save Vehicle"
+            }
 
           </button>
 

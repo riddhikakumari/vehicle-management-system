@@ -1,4 +1,7 @@
 import ProtectedRoute from "./routes/ProtectedRoute";
+import {
+  getVehicles
+} from "./services/vehicleService";
 
 import { useEffect, useState } from "react";
 
@@ -21,16 +24,16 @@ import EditVehicle from "./pages/EditVehicle";
 import OwnerProfile from "./pages/OwnerProfile";
 import Login from "./pages/Login";
 
-import initialVehicles from "./data/vehicles.json";
 
-import {
-  initializeVehicles
-} from "./services/vehicleService";
+// =========================================================
+// BACKEND API URL
+// =========================================================
+
+const API_URL = "http://localhost:5000/api";
 
 
 // =========================================================
 // APP LAYOUT
-// Controls Sidebar + Navbar visibility
 // =========================================================
 
 function AppLayout({ children }) {
@@ -55,7 +58,7 @@ function AppLayout({ children }) {
 
 
   // =======================================================
-  // NORMAL APPLICATION LAYOUT
+  // NORMAL APPLICATION
   // Sidebar + Navbar
   // =======================================================
 
@@ -100,21 +103,145 @@ function AppLayout({ children }) {
 
 function App() {
 
-  const [vehicles, setVehicles] = useState([]);
+  const [vehicles, setVehicles] =
+    useState([]);
+
+
+  const [loadingVehicles, setLoadingVehicles] =
+    useState(true);
+
+
+  const [vehicleError, setVehicleError] =
+    useState("");
 
 
   // =======================================================
-  // INITIALIZE VEHICLE DATA
+  // LOAD VEHICLES FROM BACKEND
+  // =======================================================
+
+  const loadVehicles = async () => {
+
+  try {
+
+    setLoadingVehicles(true);
+    setVehicleError("");
+
+    const data =
+      await getVehicles();
+
+    setVehicles(
+      Array.isArray(data)
+        ? data
+        : []
+    );
+
+  }
+
+  catch (error) {
+
+    console.error(
+      "Vehicle API error:",
+      error
+    );
+
+    setVehicleError(
+      error.message ||
+      "Unable to connect to backend."
+    );
+
+  }
+
+  finally {
+
+    setLoadingVehicles(false);
+
+  }
+
+};
+
+  // =======================================================
+  // LOAD DATA WHEN APP STARTS
   // =======================================================
 
   useEffect(() => {
 
-    const data =
-      initializeVehicles(initialVehicles);
-
-    setVehicles(data);
+    loadVehicles();
 
   }, []);
+
+
+  // =======================================================
+  // VEHICLE ADDED
+  // =======================================================
+
+  const handleVehicleAdded = (
+    updatedVehicles
+  ) => {
+
+    // -----------------------------------------------------
+    // If a component sends a function
+    // -----------------------------------------------------
+
+    if (
+      typeof updatedVehicles ===
+      "function"
+    ) {
+
+      setVehicles(
+        updatedVehicles
+      );
+
+      return;
+
+    }
+
+
+    // -----------------------------------------------------
+    // If a component sends an array
+    // -----------------------------------------------------
+
+    if (
+      Array.isArray(updatedVehicles)
+    ) {
+
+      setVehicles(
+        updatedVehicles
+      );
+
+      return;
+
+    }
+
+
+    // -----------------------------------------------------
+    // Otherwise reload from backend
+    // -----------------------------------------------------
+
+    loadVehicles();
+
+  };
+
+
+  // =======================================================
+  // VEHICLE UPDATED
+  // =======================================================
+
+  const handleVehicleUpdated = () => {
+
+    loadVehicles();
+
+  };
+
+
+  // =======================================================
+  // VEHICLE DELETED
+  // =======================================================
+
+  const handleVehicleDeleted = () => {
+
+    loadVehicles();
+
+  };
 
 
   // =======================================================
@@ -127,12 +254,11 @@ function App() {
 
       <AppLayout>
 
+        {/* =================================================
+            LOGIN
+        ================================================= */}
+
         <Routes>
-
-
-          {/* =================================================
-              LOGIN
-          ================================================= */}
 
           <Route
             path="/login"
@@ -143,182 +269,297 @@ function App() {
 
 
           {/* =================================================
-              ADMIN DASHBOARD
-              ADMIN ONLY
+              BACKEND LOADING / ERROR
+              
+              IMPORTANT:
+              Login is kept outside this condition.
           ================================================= */}
 
           <Route
-            path="/"
+            path="*"
             element={
 
-              <ProtectedRoute
-                allowedRoles={["admin"]}
-              >
+              loadingVehicles ? (
 
-                <Dashboard
+                <div className="loading-page">
+
+                  <h2>
+                    Loading vehicle data...
+                  </h2>
+
+                  <p>
+                    Connecting to backend server.
+                  </p>
+
+                </div>
+
+              ) : vehicleError ? (
+
+                <div className="loading-page">
+
+                  <h2>
+                    Unable to connect to backend
+                  </h2>
+
+                  <p>
+                    {vehicleError}
+                  </p>
+
+
+                  <button
+                    onClick={loadVehicles}
+                    className="view-button"
+                  >
+
+                    Retry
+
+                  </button>
+
+                </div>
+
+              ) : (
+
+                <ApplicationRoutes
                   vehicles={vehicles}
-                />
-
-              </ProtectedRoute>
-
-            }
-          />
-
-
-          {/* =================================================
-              USER DASHBOARD
-              USER ONLY
-          ================================================= */}
-
-          <Route
-            path="/user"
-            element={
-
-              <ProtectedRoute
-                allowedRoles={["user"]}
-              >
-
-                <UserDashboard
-                  vehicles={vehicles}
-                />
-
-              </ProtectedRoute>
-
-            }
-          />
-
-
-          {/* =================================================
-              VEHICLES
-              ADMIN + USER
-          ================================================= */}
-
-          <Route
-            path="/vehicles"
-            element={
-
-              <ProtectedRoute
-                allowedRoles={[
-                  "admin",
-                  "user"
-                ]}
-              >
-
-                <Vehicles
-                  vehicles={vehicles}
-                />
-
-              </ProtectedRoute>
-
-            }
-          />
-
-
-          {/* =================================================
-              ADD VEHICLE
-              ADMIN ONLY
-          ================================================= */}
-
-          <Route
-            path="/add-vehicle"
-            element={
-
-              <ProtectedRoute
-                allowedRoles={["admin"]}
-              >
-
-                <AddVehicle
-                  onVehicleAdded={
-                    setVehicles
+                  setVehicles={setVehicles}
+                  handleVehicleAdded={
+                    handleVehicleAdded
+                  }
+                  handleVehicleUpdated={
+                    handleVehicleUpdated
+                  }
+                  handleVehicleDeleted={
+                    handleVehicleDeleted
                   }
                 />
 
-              </ProtectedRoute>
+              )
 
             }
           />
-
-
-          {/* =================================================
-              VEHICLE DETAILS
-              ADMIN + USER
-          ================================================= */}
-
-          <Route
-            path="/vehicle/:id"
-            element={
-
-              <ProtectedRoute
-                allowedRoles={[
-                  "admin",
-                  "user"
-                ]}
-              >
-
-                <VehicleDetails
-                  vehicles={vehicles}
-                />
-
-              </ProtectedRoute>
-
-            }
-          />
-
-
-          {/* =================================================
-              EDIT VEHICLE
-              ADMIN ONLY
-          ================================================= */}
-
-          <Route
-            path="/edit-vehicle/:id"
-            element={
-
-              <ProtectedRoute
-                allowedRoles={["admin"]}
-              >
-
-                <EditVehicle
-                  vehicles={vehicles}
-                />
-
-              </ProtectedRoute>
-
-            }
-          />
-
-
-          {/* =================================================
-              OWNER PROFILE
-              ADMIN + USER
-          ================================================= */}
-
-          <Route
-            path="/owner/:owner"
-            element={
-
-              <ProtectedRoute
-                allowedRoles={[
-                  "admin",
-                  "user"
-                ]}
-              >
-
-                <OwnerProfile
-                  vehicles={vehicles}
-                />
-
-              </ProtectedRoute>
-
-            }
-          />
-
 
         </Routes>
 
       </AppLayout>
 
     </BrowserRouter>
+
+  );
+
+}
+
+
+// =========================================================
+// APPLICATION ROUTES
+// =========================================================
+
+function ApplicationRoutes({
+
+  vehicles,
+
+  handleVehicleAdded,
+
+  handleVehicleUpdated,
+
+  handleVehicleDeleted,
+
+  setVehicles
+
+}) {
+
+  return (
+
+    <Routes>
+
+
+      {/* ===================================================
+          ADMIN DASHBOARD
+      =================================================== */}
+
+      <Route
+        path="/"
+        element={
+
+          <ProtectedRoute
+            allowedRoles={[
+              "admin"
+            ]}
+          >
+
+            <Dashboard
+              vehicles={vehicles}
+            />
+
+          </ProtectedRoute>
+
+        }
+      />
+
+
+      {/* ===================================================
+          USER DASHBOARD
+      =================================================== */}
+
+      <Route
+        path="/user"
+        element={
+
+          <ProtectedRoute
+            allowedRoles={[
+              "user"
+            ]}
+          >
+
+            <UserDashboard
+              vehicles={vehicles}
+            />
+
+          </ProtectedRoute>
+
+        }
+      />
+
+
+      {/* ===================================================
+          VEHICLES
+          ADMIN + USER
+      =================================================== */}
+
+      <Route
+        path="/vehicles"
+        element={
+
+          <ProtectedRoute
+            allowedRoles={[
+              "admin",
+              "user"
+            ]}
+          >
+
+            <Vehicles
+              vehicles={vehicles}
+              onVehiclesChange={setVehicles}
+            />
+
+          </ProtectedRoute>
+
+        }
+      />
+
+
+      {/* ===================================================
+          ADD VEHICLE
+          ADMIN ONLY
+      =================================================== */}
+
+      <Route
+        path="/add-vehicle"
+        element={
+
+          <ProtectedRoute
+            allowedRoles={[
+              "admin"
+            ]}
+          >
+
+            <AddVehicle
+              onVehicleAdded={
+                handleVehicleAdded
+              }
+            />
+
+          </ProtectedRoute>
+
+        }
+      />
+
+
+      {/* ===================================================
+          VEHICLE DETAILS
+          ADMIN + USER
+      =================================================== */}
+
+      <Route
+        path="/vehicle/:id"
+        element={
+
+          <ProtectedRoute
+            allowedRoles={[
+              "admin",
+              "user"
+            ]}
+          >
+
+            <VehicleDetails
+              vehicles={vehicles}
+              setVehicles={setVehicles}
+              onVehicleDeleted={
+                handleVehicleDeleted
+              }
+            />
+
+          </ProtectedRoute>
+
+        }
+      />
+
+
+      {/* ===================================================
+          EDIT VEHICLE
+          ADMIN ONLY
+      =================================================== */}
+
+      <Route
+        path="/edit-vehicle/:id"
+        element={
+
+          <ProtectedRoute
+            allowedRoles={[
+              "admin"
+            ]}
+          >
+
+            <EditVehicle
+              vehicles={vehicles}
+              setVehicles={setVehicles}
+              onVehicleUpdated={
+                handleVehicleUpdated
+              }
+            />
+
+          </ProtectedRoute>
+
+        }
+      />
+
+
+      {/* ===================================================
+          OWNER PROFILE
+          ADMIN + USER
+      =================================================== */}
+
+      <Route
+        path="/owner/:owner"
+        element={
+
+          <ProtectedRoute
+            allowedRoles={[
+              "admin",
+              "user"
+            ]}
+          >
+
+            <OwnerProfile
+              vehicles={vehicles}
+            />
+
+          </ProtectedRoute>
+
+        }
+      />
+
+
+    </Routes>
 
   );
 

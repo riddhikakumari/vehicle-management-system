@@ -11,36 +11,56 @@ import {
   Upload
 } from "lucide-react";
 
-import {
-  exportVehiclesToCSV,
-  importVehiclesFromCSV
-} from "../utils/csvUtils";
 
-import {
-  saveVehicles
-} from "../services/vehicleService";
+// =========================================================
+// API URL
+// =========================================================
+
+const API_URL = "http://localhost:5000/api";
 
 
-function Vehicles({ vehicles }) {
+// =========================================================
+// VEHICLES PAGE
+// =========================================================
+
+function Vehicles({ vehicles, onVehiclesUpdated }) {
 
   const navigate = useNavigate();
+
   const { user } = useAuth();
 
-  const isAdmin = user?.role === "admin";
+  const isAdmin =
+    user?.role === "admin";
 
 
-  // =========================================================
+  // =======================================================
   // STATE
-  // =========================================================
+  // =======================================================
 
-  const [search, setSearch] = useState("");
-  const [vehicleType, setVehicleType] = useState("All");
-  const [status, setStatus] = useState("All");
+  const [search, setSearch] =
+    useState("");
 
-  const [dateFrom, setDateFrom] = useState("");
-  const [dateTo, setDateTo] = useState("");
+  const [vehicleType, setVehicleType] =
+    useState("All");
 
-  const [currentPage, setCurrentPage] = useState(1);
+  const [status, setStatus] =
+    useState("All");
+
+  const [dateFrom, setDateFrom] =
+    useState("");
+
+  const [dateTo, setDateTo] =
+    useState("");
+
+  const [currentPage, setCurrentPage] =
+    useState(1);
+
+  const [importing, setImporting] =
+    useState(false);
+
+  const [exporting, setExporting] =
+    useState(false);
+
 
   const recordsPerPage = 20;
 
@@ -51,108 +71,139 @@ function Vehicles({ vehicles }) {
 
   const filteredVehicles = useMemo(() => {
 
-    /*
-      ADMIN:
-      Admin can see all vehicles normally.
+    // -------------------------------------------------------
+    // USER MUST SEARCH
+    // -------------------------------------------------------
 
-      USER:
-      User must type at least 4 characters before
-      vehicle records are displayed.
-    */
+    if (
+      !isAdmin &&
+      search.trim().length < 4
+    ) {
 
-    if (!isAdmin && search.trim().length < 4) {
       return [];
+
     }
 
 
-    return vehicles.filter((vehicle) => {
+    return vehicles.filter(
+      (vehicle) => {
 
-      const searchText =
-        search.toLowerCase().trim();
-
-
-      // =====================================================
-      // UNIVERSAL SEARCH
-      // =====================================================
-
-      const searchableFields = [
-
-        vehicle.ownerName,
-        vehicle.phone,
-        vehicle.vehicleNumber,
-        vehicle.vehicleType,
-        vehicle.address,
-        vehicle.registrationDate,
-        vehicle.status
-
-      ];
-
-
-      const matchesSearch =
-        searchText === "" ||
-        searchableFields.some((field) =>
-
-          String(field || "")
+        const searchText =
+          search
             .toLowerCase()
-            .includes(searchText)
+            .trim();
+
+
+        // ---------------------------------------------------
+        // SEARCHABLE FIELDS
+        // ---------------------------------------------------
+
+        const searchableFields = [
+
+          vehicle.ownerName,
+
+          vehicle.phone,
+
+          vehicle.vehicleNumber,
+
+          vehicle.vehicleType,
+
+          vehicle.address,
+
+          vehicle.registrationDate,
+
+          vehicle.status
+
+        ];
+
+
+        const matchesSearch =
+          searchText === "" ||
+          searchableFields.some(
+            (field) =>
+
+              String(field || "")
+                .toLowerCase()
+                .includes(searchText)
+
+          );
+
+
+        // ---------------------------------------------------
+        // VEHICLE TYPE
+        // ---------------------------------------------------
+
+        const matchesType =
+          vehicleType === "All" ||
+          vehicle.vehicleType ===
+            vehicleType;
+
+
+        // ---------------------------------------------------
+        // STATUS
+        // ---------------------------------------------------
+
+        const matchesStatus =
+          status === "All" ||
+          vehicle.status ===
+            status;
+
+
+        // ---------------------------------------------------
+        // DATE FROM
+        // ---------------------------------------------------
+
+        const registrationDate =
+          vehicle.registrationDate || "";
+
+
+        const matchesDateFrom =
+          !dateFrom ||
+          registrationDate >= dateFrom;
+
+
+        // ---------------------------------------------------
+        // DATE TO
+        // ---------------------------------------------------
+
+        const matchesDateTo =
+          !dateTo ||
+          registrationDate <= dateTo;
+
+
+        return (
+
+          matchesSearch &&
+
+          matchesType &&
+
+          matchesStatus &&
+
+          matchesDateFrom &&
+
+          matchesDateTo
 
         );
 
-
-      // =====================================================
-      // VEHICLE TYPE FILTER
-      // =====================================================
-
-      const matchesType =
-        vehicleType === "All" ||
-        vehicle.vehicleType === vehicleType;
-
-
-      // =====================================================
-      // STATUS FILTER
-      // =====================================================
-
-      const matchesStatus =
-        status === "All" ||
-        vehicle.status === status;
-
-
-      // =====================================================
-      // DATE FILTER
-      // =====================================================
-
-      const registrationDate =
-        vehicle.registrationDate || "";
-
-
-      const matchesDateFrom =
-        !dateFrom ||
-        registrationDate >= dateFrom;
-
-
-      const matchesDateTo =
-        !dateTo ||
-        registrationDate <= dateTo;
-
-
-      return (
-        matchesSearch &&
-        matchesType &&
-        matchesStatus &&
-        matchesDateFrom &&
-        matchesDateTo
-      );
-
-    });
+      }
+    );
 
   }, [
+
     vehicles,
+
     search,
+
     vehicleType,
+
     status,
+
     dateFrom,
+
     dateTo,
+
     isAdmin
+
   ]);
 
 
@@ -160,29 +211,35 @@ function Vehicles({ vehicles }) {
   // PAGINATION
   // =========================================================
 
-  const totalPages = Math.ceil(
-    filteredVehicles.length / recordsPerPage
-  );
+  const totalPages =
+    Math.ceil(
+      filteredVehicles.length /
+      recordsPerPage
+    );
 
 
   const startIndex =
-    (currentPage - 1) * recordsPerPage;
+    (currentPage - 1) *
+    recordsPerPage;
 
 
   const currentVehicles =
     filteredVehicles.slice(
       startIndex,
-      startIndex + recordsPerPage
+      startIndex +
+        recordsPerPage
     );
 
 
   // =========================================================
-  // SEARCH HANDLER
+  // SEARCH
   // =========================================================
 
   const handleSearch = (e) => {
 
-    setSearch(e.target.value);
+    setSearch(
+      e.target.value
+    );
 
     setCurrentPage(1);
 
@@ -199,8 +256,11 @@ function Vehicles({ vehicles }) {
       page < 1 ||
       page > totalPages
     ) {
+
       return;
+
     }
+
 
     setCurrentPage(page);
 
@@ -211,19 +271,26 @@ function Vehicles({ vehicles }) {
   // PAGE NUMBERS
   // =========================================================
 
-  const pageNumbers = Array.from(
-    { length: totalPages },
-    (_, index) => index + 1
-  ).slice(
-    Math.max(
-      0,
-      currentPage - 3
-    ),
-    Math.min(
-      totalPages,
-      currentPage + 2
-    )
-  );
+  const pageNumbers =
+    Array.from(
+      {
+        length: totalPages
+      },
+      (_, index) =>
+        index + 1
+    ).slice(
+
+      Math.max(
+        0,
+        currentPage - 3
+      ),
+
+      Math.min(
+        totalPages,
+        currentPage + 2
+      )
+
+    );
 
 
   // =========================================================
@@ -240,41 +307,217 @@ function Vehicles({ vehicles }) {
 
 
   // =========================================================
-  // IMPORT CSV
+  // RELOAD VEHICLES FROM BACKEND
   // =========================================================
 
-  const handleImportCSV = async (event) => {
-
-    const file =
-      event.target.files[0];
-
-
-    if (!file) {
-      return;
-    }
-
+  const reloadVehicles = async () => {
 
     try {
 
-      const result =
-        await importVehiclesFromCSV(
-          file,
-          vehicles
+      const response =
+        await fetch(
+          `${API_URL}/vehicles`
         );
 
 
-      // =====================================================
-      // NO NEW RECORDS
-      // =====================================================
+      const data =
+        await response.json();
+
+
+      if (!response.ok) {
+
+        throw new Error(
+          data.message ||
+          "Unable to reload vehicles."
+        );
+
+      }
+
+
+      const updatedVehicles =
+        Array.isArray(
+          data.vehicles
+        )
+          ? data.vehicles
+          : [];
+
 
       if (
-        result.imported.length === 0
+        onVehiclesUpdated
+      ) {
+
+        onVehiclesUpdated(
+          updatedVehicles
+        );
+
+      }
+
+
+    } catch (error) {
+
+      console.error(
+        "Reload vehicles error:",
+        error
+      );
+
+      throw error;
+
+    }
+
+  };
+
+
+  // =========================================================
+  // EXPORT CSV
+  // =========================================================
+
+  const handleExportCSV =
+    async () => {
+
+      if (!isAdmin) {
+
+        return;
+
+      }
+
+
+      try {
+
+        setExporting(true);
+
+
+        const response =
+          await fetch(
+            `${API_URL}/vehicles/export`
+          );
+
+
+        if (!response.ok) {
+
+          let message =
+            "Unable to export vehicles.";
+
+          try {
+
+            const data =
+              await response.json();
+
+            message =
+              data.message ||
+              message;
+
+          } catch {
+
+            // Ignore JSON parsing error
+
+          }
+
+
+          throw new Error(
+            message
+          );
+
+        }
+
+
+        const blob =
+          await response.blob();
+
+
+        const url =
+          window.URL.createObjectURL(
+            blob
+          );
+
+
+        const link =
+          document.createElement(
+            "a"
+          );
+
+
+        link.href = url;
+
+        link.download =
+          "vehicles.csv";
+
+
+        document.body.appendChild(
+          link
+        );
+
+
+        link.click();
+
+
+        link.remove();
+
+
+        window.URL.revokeObjectURL(
+          url
+        );
+
+
+      } catch (error) {
+
+        console.error(
+          "CSV export error:",
+          error
+        );
+
+
+        alert(
+          `Export failed.\n\n${error.message}`
+        );
+
+      } finally {
+
+        setExporting(false);
+
+      }
+
+    };
+
+
+  // =========================================================
+  // IMPORT CSV
+  // =========================================================
+
+  const handleImportCSV =
+    async (event) => {
+
+      const file =
+        event.target.files?.[0];
+
+
+      if (!file) {
+
+        return;
+
+      }
+
+
+      if (!isAdmin) {
+
+        event.target.value = "";
+
+        return;
+
+      }
+
+
+      // -----------------------------------------------------
+      // FILE TYPE CHECK
+      // -----------------------------------------------------
+
+      if (
+        !file.name
+          .toLowerCase()
+          .endsWith(".csv")
       ) {
 
         alert(
-          `No new vehicles were imported.\n\n` +
-          `Total records in file: ${result.total}\n` +
-          `Skipped: ${result.skipped}`
+          "Please select a CSV file."
         );
 
         event.target.value = "";
@@ -284,69 +527,120 @@ function Vehicles({ vehicles }) {
       }
 
 
-      // =====================================================
-      // COMBINE OLD + NEW VEHICLES
-      // =====================================================
+      try {
 
-      const updatedVehicles = [
-        ...vehicles,
-        ...result.imported
-      ];
+        setImporting(true);
 
 
-      // =====================================================
-      // SAVE TO LOCAL STORAGE
-      // =====================================================
+        // ---------------------------------------------------
+        // READ FILE
+        // ---------------------------------------------------
 
-      const saved =
-        saveVehicles(
-          updatedVehicles
+        const csvText =
+          await file.text();
+
+
+        if (
+          !csvText.trim()
+        ) {
+
+          throw new Error(
+            "The CSV file is empty."
+          );
+
+        }
+
+
+        // ---------------------------------------------------
+        // SEND CSV TO BACKEND
+        // ---------------------------------------------------
+
+        const response =
+          await fetch(
+            `${API_URL}/vehicles/import`,
+            {
+
+              method: "POST",
+
+              headers: {
+
+                "Content-Type":
+                  "text/csv"
+
+              },
+
+              body:
+                csvText
+
+            }
+          );
+
+
+        const data =
+          await response.json();
+
+
+        if (!response.ok) {
+
+          throw new Error(
+            data.message ||
+            "Unable to import CSV."
+          );
+
+        }
+
+
+        // ---------------------------------------------------
+        // RELOAD DATA FROM BACKEND
+        // ---------------------------------------------------
+
+        await reloadVehicles();
+
+
+        // ---------------------------------------------------
+        // SUCCESS MESSAGE
+        // ---------------------------------------------------
+
+        alert(
+
+          `CSV import completed!\n\n` +
+
+          `Total records: ${
+            data.total || 0
+          }\n` +
+
+          `Imported: ${
+            data.imported || 0
+          }\n` +
+
+          `Skipped: ${
+            data.skipped || 0
+          }`
+
         );
 
 
-      if (!saved) {
+      } catch (error) {
 
-        throw new Error(
-          "Unable to save imported vehicles."
+        console.error(
+          "CSV import error:",
+          error
         );
+
+
+        alert(
+          `Import failed.\n\n${error.message}`
+        );
+
+      } finally {
+
+        setImporting(false);
+
+        event.target.value = "";
 
       }
 
-
-      // =====================================================
-      // SUCCESS MESSAGE
-      // =====================================================
-
-      alert(
-        `Import successful!\n\n` +
-        `Imported: ${result.imported.length}\n` +
-        `Skipped: ${result.skipped}\n\n` +
-        `The page will now refresh.`
-      );
-
-
-      window.location.reload();
-
-    }
-
-    catch (error) {
-
-      console.error(
-        "CSV import error:",
-        error
-      );
-
-
-      alert(
-        `Import failed.\n\n${error.message}`
-      );
-
-    }
-
-
-    event.target.value = "";
-
-  };
+    };
 
 
   // =========================================================
@@ -380,79 +674,112 @@ function Vehicles({ vehicles }) {
           </h1>
 
           <p>
+
             {isAdmin
+
               ? "Manage all registered vehicles"
+
               : "Search vehicles by entering at least 4 characters"
+
             }
+
           </p>
 
         </div>
 
 
         {/* =================================================
-            ADMIN DATA ACTIONS
+            ADMIN ACTIONS
         ================================================= */}
 
-        <div className="vehicle-data-actions">
+        {isAdmin && (
 
-          {isAdmin && (
+          <div className="vehicle-data-actions">
 
-            <>
 
-              {/* EXPORT */}
+            {/* EXPORT */}
 
-              <button
-                className="export-button"
-                onClick={() =>
-                  exportVehiclesToCSV(vehicles)
+            <button
+              className="export-button"
+              onClick={
+                handleExportCSV
+              }
+              disabled={
+                exporting
+              }
+            >
+
+              <Download
+                size={17}
+              />
+
+              {exporting
+                ? "Exporting..."
+                : "Export CSV"
+              }
+
+            </button>
+
+
+            {/* IMPORT */}
+
+            <label
+              className={
+                `import-button ${
+                  importing
+                    ? "disabled"
+                    : ""
+                }`
+              }
+            >
+
+              <Upload
+                size={17}
+              />
+
+              {importing
+                ? "Importing..."
+                : "Import CSV"
+              }
+
+
+              <input
+                type="file"
+                accept=".csv"
+                hidden
+                disabled={
+                  importing
                 }
-              >
-
-                <Download size={17} />
-
-                Export CSV
-
-              </button>
-
-
-              {/* IMPORT */}
-
-              <label className="import-button">
-
-                <Upload size={17} />
-
-                Import CSV
-
-                <input
-                  type="file"
-                  accept=".csv"
-                  hidden
-                  onChange={handleImportCSV}
-                />
-
-              </label>
-
-
-              {/* ADD VEHICLE */}
-
-              <button
-                className="add-vehicle-button"
-                onClick={() =>
-                  navigate("/add-vehicle")
+                onChange={
+                  handleImportCSV
                 }
-              >
+              />
 
-                <Plus size={17} />
+            </label>
 
-                Add Vehicle
 
-              </button>
+            {/* ADD VEHICLE */}
 
-            </>
+            <button
+              className="add-vehicle-button"
+              onClick={() =>
+                navigate(
+                  "/add-vehicle"
+                )
+              }
+            >
 
-          )}
+              <Plus
+                size={17}
+              />
 
-        </div>
+              Add Vehicle
+
+            </button>
+
+          </div>
+
+        )}
 
       </div>
 
@@ -468,17 +795,25 @@ function Vehicles({ vehicles }) {
 
         <div className="search-box">
 
-          <Search size={20} />
+          <Search
+            size={20}
+          />
 
           <input
             type="text"
             placeholder={
+
               isAdmin
+
                 ? "Search by name, phone, vehicle number, address..."
+
                 : "Enter at least 4 characters to search..."
+
             }
             value={search}
-            onChange={handleSearch}
+            onChange={
+              handleSearch
+            }
           />
 
 
@@ -486,7 +821,9 @@ function Vehicles({ vehicles }) {
 
             <button
               className="clear-search"
-              onClick={clearSearch}
+              onClick={
+                clearSearch
+              }
             >
 
               ×
@@ -585,7 +922,9 @@ function Vehicles({ vehicles }) {
           value={dateFrom}
           onChange={(e) => {
 
-            setDateFrom(e.target.value);
+            setDateFrom(
+              e.target.value
+            );
 
             setCurrentPage(1);
 
@@ -600,7 +939,9 @@ function Vehicles({ vehicles }) {
           value={dateTo}
           onChange={(e) => {
 
-            setDateTo(e.target.value);
+            setDateTo(
+              e.target.value
+            );
 
             setCurrentPage(1);
 
@@ -615,10 +956,19 @@ function Vehicles({ vehicles }) {
           onClick={() => {
 
             setSearch("");
-            setVehicleType("All");
-            setStatus("All");
+
+            setVehicleType(
+              "All"
+            );
+
+            setStatus(
+              "All"
+            );
+
             setDateFrom("");
+
             setDateTo("");
+
             setCurrentPage(1);
 
           }}
@@ -632,7 +982,7 @@ function Vehicles({ vehicles }) {
 
 
       {/* =====================================================
-          USER MINIMUM SEARCH MESSAGE
+          USER SEARCH REQUIRED
       ===================================================== */}
 
       {userNeedsSearch && (
@@ -646,9 +996,15 @@ function Vehicles({ vehicles }) {
             </h3>
 
             <p>
+
               Please enter at least{" "}
-              <strong>4 characters</strong>{" "}
-              to view vehicle records.
+
+              <strong>
+                4 characters
+              </strong>
+
+              {" "}to view vehicle records.
+
             </p>
 
           </div>
@@ -659,47 +1015,49 @@ function Vehicles({ vehicles }) {
 
 
       {/* =====================================================
-          SEARCH RESULT SUMMARY
+          SEARCH RESULTS
       ===================================================== */}
 
-      {!userNeedsSearch && search.trim() && (
+      {!userNeedsSearch &&
+        search.trim() && (
 
-        <div className="search-result-summary">
+          <div className="search-result-summary">
 
-          <div>
+            <div>
 
-            <h3>
-              Search Results
-            </h3>
+              <h3>
+                Search Results
+              </h3>
 
-            <p>
+              <p>
 
-              Showing results for{" "}
+                Showing results for{" "}
 
-              <strong>
-                "{search}"
-              </strong>
+                <strong>
+                  "{search}"
+                </strong>
 
-            </p>
+              </p>
+
+            </div>
+
+
+            <span>
+
+              {filteredVehicles.length}{" "}
+
+              {filteredVehicles.length === 1
+                ? "vehicle"
+                : "vehicles"
+              }{" "}
+
+              found
+
+            </span>
 
           </div>
 
-
-          <span>
-
-            {filteredVehicles.length}{" "}
-
-            {filteredVehicles.length === 1
-              ? "vehicle"
-              : "vehicles"}{" "}
-
-            found
-
-          </span>
-
-        </div>
-
-      )}
+        )}
 
 
       {/* =====================================================
@@ -714,21 +1072,37 @@ function Vehicles({ vehicles }) {
 
             <tr>
 
-              <th>#</th>
+              <th>
+                #
+              </th>
 
-              <th>Owner</th>
+              <th>
+                Owner
+              </th>
 
-              <th>Phone</th>
+              <th>
+                Phone
+              </th>
 
-              <th>Vehicle Number</th>
+              <th>
+                Vehicle Number
+              </th>
 
-              <th>Type</th>
+              <th>
+                Type
+              </th>
 
-              <th>Registration Date</th>
+              <th>
+                Registration Date
+              </th>
 
-              <th>Status</th>
+              <th>
+                Status
+              </th>
 
-              <th>Action</th>
+              <th>
+                Action
+              </th>
 
             </tr>
 
@@ -743,11 +1117,17 @@ function Vehicles({ vehicles }) {
                 (vehicle, index) => (
 
                   <tr
-                    key={vehicle.id}
+                    key={
+                      vehicle.id
+                    }
                   >
 
                     <td>
-                      {startIndex + index + 1}
+                      {
+                        startIndex +
+                        index +
+                        1
+                      }
                     </td>
 
 
@@ -764,7 +1144,9 @@ function Vehicles({ vehicles }) {
                         }
                       >
 
-                        {vehicle.ownerName}
+                        {
+                          vehicle.ownerName
+                        }
 
                       </button>
 
@@ -772,38 +1154,53 @@ function Vehicles({ vehicles }) {
 
 
                     <td>
-                      {vehicle.phone}
+                      {
+                        vehicle.phone
+                      }
                     </td>
 
 
-                    <td className="vehicle-number">
+                    <td
+                      className="vehicle-number"
+                    >
 
-                      {vehicle.vehicleNumber}
+                      {
+                        vehicle.vehicleNumber
+                      }
 
                     </td>
 
 
                     <td>
-                      {vehicle.vehicleType}
+                      {
+                        vehicle.vehicleType
+                      }
                     </td>
 
 
                     <td>
-                      {vehicle.registrationDate}
+                      {
+                        vehicle.registrationDate
+                      }
                     </td>
 
 
                     <td>
 
                       <span
-                        className={`status ${
-                          String(
-                            vehicle.status || ""
-                          ).toLowerCase()
-                        }`}
+                        className={
+                          `status ${
+                            String(
+                              vehicle.status ||
+                              ""
+                            ).toLowerCase()
+                          }`
+                        }
                       >
 
-                        {vehicle.status}
+                        {
+                          vehicle.status
+                        }
 
                       </span>
 
@@ -830,6 +1227,7 @@ function Vehicles({ vehicles }) {
                   </tr>
 
                 )
+
               )
 
             ) : (
@@ -841,27 +1239,38 @@ function Vehicles({ vehicles }) {
                   className="no-results"
                 >
 
-                  <div className="no-results-content">
+                  <div
+                    className="no-results-content"
+                  >
 
                     {!userNeedsSearch && (
 
                       <>
 
-                        <div className="no-results-icon">
+                        <div
+                          className="no-results-icon"
+                        >
                           🔍
                         </div>
+
 
                         <h3>
                           No vehicles found
                         </h3>
 
+
                         <p>
+
                           We couldn't find any
                           vehicle matching your
                           search.
+
                         </p>
 
-                        <div className="search-suggestions">
+
+                        <div
+                          className="search-suggestions"
+                        >
 
                           <span>
                             Try searching by:
@@ -885,11 +1294,14 @@ function Vehicles({ vehicles }) {
 
                         </div>
 
+
                         {search && (
 
                           <button
                             className="clear-results-button"
-                            onClick={clearSearch}
+                            onClick={
+                              clearSearch
+                            }
                           >
 
                             Clear Search
@@ -931,23 +1343,29 @@ function Vehicles({ vehicles }) {
 
             {filteredVehicles.length === 0
               ? 0
-              : startIndex + 1}
+              : startIndex + 1
+            }
 
             {" "}–{" "}
 
             {Math.min(
-              startIndex + recordsPerPage,
+              startIndex +
+                recordsPerPage,
               filteredVehicles.length
             )}
 
             {" "}of{" "}
 
-            {filteredVehicles.length}
+            {
+              filteredVehicles.length
+            }
 
           </p>
 
 
-          <div className="pagination-buttons">
+          <div
+            className="pagination-buttons"
+          >
 
 
             {/* PREVIOUS */}
@@ -963,7 +1381,9 @@ function Vehicles({ vehicles }) {
               }
             >
 
-              <ChevronLeft size={18} />
+              <ChevronLeft
+                size={18}
+              />
 
             </button>
 
@@ -976,12 +1396,15 @@ function Vehicles({ vehicles }) {
                 <button
                   key={page}
                   className={
-                    page === currentPage
+                    page ===
+                    currentPage
                       ? "active-page"
                       : ""
                   }
                   onClick={() =>
-                    changePage(page)
+                    changePage(
+                      page
+                    )
                   }
                 >
 
@@ -1002,12 +1425,15 @@ function Vehicles({ vehicles }) {
                 )
               }
               disabled={
-                currentPage === totalPages ||
+                currentPage ===
+                  totalPages ||
                 totalPages === 0
               }
             >
 
-              <ChevronRight size={18} />
+              <ChevronRight
+                size={18}
+              />
 
             </button>
 

@@ -1,458 +1,350 @@
 // =========================================================
 // VEHICLE SERVICE
+// Backend API + JWT Authentication
 // =========================================================
 
-const STORAGE_KEY = "vehicle_management_data";
+import {
+  getAuthToken
+} from "./authService";
+
+
+// =========================================================
+// API URL
+// =========================================================
+
+const API_URL =
+  "http://localhost:5000/api/vehicles";
+
+
+// =========================================================
+// AUTH HEADERS
+// =========================================================
+
+const getHeaders = () => {
+
+  const token =
+    getAuthToken();
+
+  console.log(
+    "VEHICLE API TOKEN:",
+    token
+      ? "TOKEN FOUND"
+      : "NO TOKEN FOUND"
+  );
+
+  return {
+
+    "Content-Type":
+      "application/json",
+
+    ...(token
+      ? {
+          Authorization:
+            `Bearer ${token}`
+        }
+      : {})
+
+  };
+
+};
+
+
+// =========================================================
+// HANDLE API RESPONSE
+// =========================================================
+
+const handleResponse = async (
+  response
+) => {
+
+  const contentType =
+    response.headers.get(
+      "content-type"
+    );
+
+
+  let data;
+
+
+  if (
+    contentType &&
+    contentType.includes(
+      "application/json"
+    )
+  ) {
+
+    data =
+      await response.json();
+
+  }
+
+  else {
+
+    throw new Error(
+      `Server returned ${response.status} instead of JSON.`
+    );
+
+  }
+
+
+  if (!response.ok) {
+
+    throw new Error(
+      data.message ||
+      "Vehicle API request failed."
+    );
+
+  }
+
+
+  return data;
+
+};
 
 
 // =========================================================
 // GET ALL VEHICLES
+// ADMIN + USER
 // =========================================================
 
-export const getVehicles = () => {
+export const getVehicles =
+  async () => {
 
-  try {
+    try {
 
-    const data = localStorage.getItem(
-      STORAGE_KEY
-    );
+      const response =
+        await fetch(
+          API_URL,
+          {
+            method: "GET",
 
-    if (!data) {
-      return [];
+            headers:
+              getHeaders()
+          }
+        );
+
+
+      const data =
+        await handleResponse(
+          response
+        );
+
+
+      return Array.isArray(
+        data.vehicles
+      )
+        ? data.vehicles
+        : [];
+
     }
 
-    return JSON.parse(data);
+    catch (error) {
 
-  } catch (error) {
+      console.error(
+        "Error fetching vehicles:",
+        error
+      );
 
-    console.error(
-      "Error reading vehicle data:",
-      error
-    );
+      throw error;
 
-    return [];
-
-  }
-
-};
-
-
-// =========================================================
-// SAVE ALL VEHICLES
-// =========================================================
-
-export const saveVehicles = (vehicles) => {
-
-  try {
-
-    localStorage.setItem(
-      STORAGE_KEY,
-      JSON.stringify(vehicles)
-    );
-
-    return true;
-
-  } catch (error) {
-
-    console.error(
-      "Error saving vehicle data:",
-      error
-    );
-
-    return false;
-
-  }
-
-};
-
-
-// =========================================================
-// INITIALIZE VEHICLES
-// =========================================================
-
-export const initializeVehicles = (
-  initialVehicles = []
-) => {
-
-  const existingVehicles =
-    getVehicles();
-
-
-  // -----------------------------------------------
-  // If LocalStorage already contains data,
-  // keep that data.
-  // -----------------------------------------------
-
-  if (
-    existingVehicles.length > 0
-  ) {
-
-    return existingVehicles;
-
-  }
-
-
-  // -----------------------------------------------
-  // If LocalStorage is empty,
-  // save the initial JSON data.
-  // -----------------------------------------------
-
-  if (
-    Array.isArray(initialVehicles) &&
-    initialVehicles.length > 0
-  ) {
-
-    saveVehicles(
-      initialVehicles
-    );
-
-    return initialVehicles;
-
-  }
-
-
-  return [];
-
-};
-
-
-// =========================================================
-// ADD NEW VEHICLE
-// =========================================================
-
-export const addVehicle = (
-  vehicle
-) => {
-
-  const vehicles =
-    getVehicles();
-
-
-  const newVehicle = {
-
-    ...vehicle,
-
-    id: Date.now()
+    }
 
   };
 
 
-  const updatedVehicles = [
+// =========================================================
+// ADD VEHICLE
+// ADMIN ONLY
+// =========================================================
 
-    ...vehicles,
+export const addVehicle =
+  async (vehicle) => {
 
-    newVehicle
+    try {
 
-  ];
+      const response =
+        await fetch(
+          API_URL,
+          {
+            method: "POST",
+
+            headers:
+              getHeaders(),
+
+            body:
+              JSON.stringify(
+                vehicle
+              )
+
+          }
+        );
 
 
-  saveVehicles(
-    updatedVehicles
-  );
+      const data =
+        await handleResponse(
+          response
+        );
 
 
-  return newVehicle;
+      return data.vehicle;
 
-};
+    }
+
+    catch (error) {
+
+      console.error(
+        "Error adding vehicle:",
+        error
+      );
+
+      throw error;
+
+    }
+
+  };
 
 
 // =========================================================
 // UPDATE VEHICLE
+// ADMIN ONLY
 // =========================================================
 
-export const updateVehicle = (
-  id,
-  updatedVehicle
-) => {
+export const updateVehicle =
+  async (
+    id,
+    updatedVehicle
+  ) => {
 
-  const vehicles =
-    getVehicles();
+    try {
 
+      const response =
+        await fetch(
+          `${API_URL}/${id}`,
+          {
+            method: "PUT",
 
-  const updatedVehicles =
-    vehicles.map(
-      (vehicle) => {
+            headers:
+              getHeaders(),
 
-        if (
-          String(vehicle.id) ===
-          String(id)
-        ) {
+            body:
+              JSON.stringify(
+                updatedVehicle
+              )
 
-          return {
-            ...vehicle,
-            ...updatedVehicle
-          };
-
-        }
-
-        return vehicle;
-
-      }
-    );
+          }
+        );
 
 
-  saveVehicles(
-    updatedVehicles
-  );
+      const data =
+        await handleResponse(
+          response
+        );
 
 
-  return updatedVehicles;
+      return data.vehicle;
 
-};
+    }
+
+    catch (error) {
+
+      console.error(
+        "Error updating vehicle:",
+        error
+      );
+
+      throw error;
+
+    }
+
+  };
 
 
 // =========================================================
 // DELETE VEHICLE
+// ADMIN ONLY
 // =========================================================
 
-export const deleteVehicle = (
-  id
-) => {
+export const deleteVehicle =
+  async (id) => {
 
-  const vehicles =
-    getVehicles();
+    try {
 
+      const response =
+        await fetch(
+          `${API_URL}/${id}`,
+          {
+            method: "DELETE",
 
-  const updatedVehicles =
-    vehicles.filter(
-      (vehicle) =>
-        String(vehicle.id) !==
-        String(id)
-    );
+            headers:
+              getHeaders()
+          }
+        );
 
 
-  saveVehicles(
-    updatedVehicles
-  );
+      const data =
+        await handleResponse(
+          response
+        );
 
 
-  return updatedVehicles;
+      return data.vehicle;
 
-};
+    }
 
+    catch (error) {
 
-// =========================================================
-// DELETE ALL VEHICLES
-// =========================================================
+      console.error(
+        "Error deleting vehicle:",
+        error
+      );
 
-export const clearVehicles = () => {
+      throw error;
 
-  try {
-
-    localStorage.removeItem(
-      STORAGE_KEY
-    );
-
-    return true;
-
-  } catch (error) {
-
-    console.error(
-      "Error clearing vehicle data:",
-      error
-    );
-
-    return false;
-
-  }
-
-};
-
-
-// =========================================================
-// VEHICLE STATISTICS
-// =========================================================
-
-export const getVehicleStatistics = (
-  vehicles = []
-) => {
-
-
-  // -----------------------------------------------
-  // TOTAL VEHICLES
-  // -----------------------------------------------
-
-  const totalVehicles =
-    vehicles.length;
-
-
-  // -----------------------------------------------
-  // TOTAL UNIQUE OWNERS
-  // -----------------------------------------------
-
-  const ownerNames =
-    vehicles
-      .map(
-        (vehicle) =>
-          String(
-            vehicle.ownerName || ""
-          )
-            .trim()
-            .toLowerCase()
-      )
-      .filter(Boolean);
-
-
-  const uniqueOwners =
-    new Set(ownerNames);
-
-
-  const totalOwners =
-    uniqueOwners.size;
-
-
-  // -----------------------------------------------
-  // TOTAL CARS
-  // -----------------------------------------------
-
-  const cars =
-    vehicles.filter(
-      (vehicle) =>
-        String(
-          vehicle.vehicleType || ""
-        )
-          .trim()
-          .toLowerCase() ===
-        "car"
-    ).length;
-
-
-  // -----------------------------------------------
-  // ACTIVE VEHICLES
-  // -----------------------------------------------
-
-  const activeVehicles =
-    vehicles.filter(
-      (vehicle) =>
-        String(
-          vehicle.status || ""
-        )
-          .trim()
-          .toLowerCase() ===
-        "active"
-    ).length;
-
-
-  // -----------------------------------------------
-  // INACTIVE VEHICLES
-  // -----------------------------------------------
-
-  const inactiveVehicles =
-    vehicles.filter(
-      (vehicle) =>
-        String(
-          vehicle.status || ""
-        )
-          .trim()
-          .toLowerCase() ===
-        "inactive"
-    ).length;
-
-
-  // -----------------------------------------------
-  // VEHICLE TYPE COUNTS
-  // -----------------------------------------------
-
-  const bikes =
-    vehicles.filter(
-      (vehicle) =>
-        String(
-          vehicle.vehicleType || ""
-        )
-          .trim()
-          .toLowerCase() ===
-        "bike"
-    ).length;
-
-
-  const scooters =
-    vehicles.filter(
-      (vehicle) =>
-        String(
-          vehicle.vehicleType || ""
-        )
-          .trim()
-          .toLowerCase() ===
-        "scooter"
-    ).length;
-
-
-  const autos =
-    vehicles.filter(
-      (vehicle) =>
-        String(
-          vehicle.vehicleType || ""
-        )
-          .trim()
-          .toLowerCase() ===
-        "auto"
-    ).length;
-
-
-  const trucks =
-    vehicles.filter(
-      (vehicle) =>
-        String(
-          vehicle.vehicleType || ""
-        )
-          .trim()
-          .toLowerCase() ===
-        "truck"
-    ).length;
-
-
-  const buses =
-    vehicles.filter(
-      (vehicle) =>
-        String(
-          vehicle.vehicleType || ""
-        )
-          .trim()
-          .toLowerCase() ===
-        "bus"
-    ).length;
-
-
-  const vans =
-    vehicles.filter(
-      (vehicle) =>
-        String(
-          vehicle.vehicleType || ""
-        )
-          .trim()
-          .toLowerCase() ===
-        "van"
-    ).length;
-
-
-  // -----------------------------------------------
-  // RETURN ALL STATISTICS
-  // -----------------------------------------------
-
-  return {
-
-    totalVehicles,
-
-    totalOwners,
-
-    cars,
-
-    bikes,
-
-    scooters,
-
-    autos,
-
-    trucks,
-
-    buses,
-
-    vans,
-
-    activeVehicles,
-
-    inactiveVehicles
+    }
 
   };
 
-};
+
+// =========================================================
+// CLEAR ALL VEHICLES
+// =========================================================
+
+export const clearVehicles =
+  async () => {
+
+    try {
+
+      const response =
+        await fetch(
+          API_URL,
+          {
+            method: "DELETE",
+
+            headers:
+              getHeaders()
+          }
+        );
+
+
+      await handleResponse(
+        response
+      );
+
+
+      return true;
+
+    }
+
+    catch (error) {
+
+      console.error(
+        "Error clearing vehicles:",
+        error
+      );
+
+      throw error;
+
+    }
+
+  };
+  

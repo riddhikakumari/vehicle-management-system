@@ -1,108 +1,219 @@
+import { useMemo } from "react";
+import { useNavigate } from "react-router-dom";
+
 import {
   Car,
   Users,
   Activity,
-  XCircle,
-  Bike,
-  Bus,
-  Truck,
   Plus,
+  Search,
   ArrowRight
 } from "lucide-react";
 
-import { useNavigate } from "react-router-dom";
 
-import {
-  BarChart,
-  Bar,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  ResponsiveContainer
-} from "recharts";
+// =========================================================
+// ADMIN DASHBOARD
+// =========================================================
 
-import StatCard from "../components/StatCard";
-
-import { getVehicleStatistics } from "../services/vehicleService";
-
-
-function Dashboard({ vehicles }) {
+function Dashboard({ vehicles = [] }) {
 
   const navigate = useNavigate();
 
-  const statistics = getVehicleStatistics(vehicles);
-
 
   // =========================================================
-  // VEHICLE TYPE STATISTICS
+  // CALCULATE STATISTICS FROM BACKEND VEHICLES
   // =========================================================
 
-  const vehicleTypes = [
-    "Car",
-    "Bike",
-    "Scooter",
-    "Auto",
-    "Truck",
-    "Bus",
-    "Van"
-  ];
+  const statistics = useMemo(() => {
+
+    const totalVehicles =
+      vehicles.length;
 
 
-  const vehicleTypeCounts = vehicleTypes.map(
-    (type) => {
+    // -------------------------------------------------------
+    // UNIQUE OWNERS
+    // -------------------------------------------------------
 
-      const count = vehicles.filter(
+    const ownerNames =
+      vehicles
+        .map(
+          (vehicle) =>
+            String(
+              vehicle.ownerName || ""
+            )
+              .trim()
+              .toLowerCase()
+        )
+        .filter(Boolean);
+
+
+    const totalOwners =
+      new Set(ownerNames).size;
+
+
+    // -------------------------------------------------------
+    // VEHICLE TYPES
+    // -------------------------------------------------------
+
+    const cars =
+      vehicles.filter(
         (vehicle) =>
-          vehicle.vehicleType === type
+          String(
+            vehicle.vehicleType || ""
+          )
+            .trim()
+            .toLowerCase() === "car"
       ).length;
 
-      return {
-        type,
-        count
-      };
 
-    }
-  );
-
-
-  // Remove types that have 0 vehicles
-
-  const activeVehicleTypes =
-    vehicleTypeCounts.filter(
-      (item) => item.count > 0
-    );
+    const bikes =
+      vehicles.filter(
+        (vehicle) =>
+          String(
+            vehicle.vehicleType || ""
+          )
+            .trim()
+            .toLowerCase() === "bike"
+      ).length;
 
 
-  // =========================================================
-  // MAXIMUM VALUE
-  // Used to calculate progress bar width
-  // =========================================================
+    const scooters =
+      vehicles.filter(
+        (vehicle) =>
+          String(
+            vehicle.vehicleType || ""
+          )
+            .trim()
+            .toLowerCase() === "scooter"
+      ).length;
+
+
+    const autos =
+      vehicles.filter(
+        (vehicle) =>
+          String(
+            vehicle.vehicleType || ""
+          )
+            .trim()
+            .toLowerCase() === "auto"
+      ).length;
+
+
+    const trucks =
+      vehicles.filter(
+        (vehicle) =>
+          String(
+            vehicle.vehicleType || ""
+          )
+            .trim()
+            .toLowerCase() === "truck"
+      ).length;
+
+
+    const buses =
+      vehicles.filter(
+        (vehicle) =>
+          String(
+            vehicle.vehicleType || ""
+          )
+            .trim()
+            .toLowerCase() === "bus"
+      ).length;
+
+
+    const vans =
+      vehicles.filter(
+        (vehicle) =>
+          String(
+            vehicle.vehicleType || ""
+          )
+            .trim()
+            .toLowerCase() === "van"
+      ).length;
+
+
+    // -------------------------------------------------------
+    // STATUS
+    // -------------------------------------------------------
+
+    const activeVehicles =
+      vehicles.filter(
+        (vehicle) =>
+          String(
+            vehicle.status || ""
+          )
+            .trim()
+            .toLowerCase() === "active"
+      ).length;
+
+
+    const inactiveVehicles =
+      vehicles.filter(
+        (vehicle) =>
+          String(
+            vehicle.status || ""
+          )
+            .trim()
+            .toLowerCase() === "inactive"
+      ).length;
+
+
+    return {
+
+      totalVehicles,
+
+      totalOwners,
+
+      cars,
+
+      bikes,
+
+      scooters,
+
+      autos,
+
+      trucks,
+
+      buses,
+
+      vans,
+
+      activeVehicles,
+
+      inactiveVehicles
+
+    };
+
+  }, [vehicles]);
 
 
   // =========================================================
   // RECENT VEHICLES
   // =========================================================
 
-  const recentVehicles = [...vehicles]
-    .sort(
-      (a, b) =>
-        new Date(b.registrationDate) -
-        new Date(a.registrationDate)
-    )
-    .slice(0, 5);
+  const recentVehicles =
+    [...vehicles]
+      .sort((a, b) => {
+
+        const dateA =
+          new Date(
+            a.registrationDate || 0
+          ).getTime();
+
+        const dateB =
+          new Date(
+            b.registrationDate || 0
+          ).getTime();
+
+        return dateB - dateA;
+
+      })
+      .slice(0, 5);
 
 
   // =========================================================
-  // INACTIVE VEHICLES
+  // UI
   // =========================================================
-
-  const inactiveVehicles =
-    vehicles.filter(
-      (vehicle) =>
-        vehicle.status === "Inactive"
-    ).length;
-
 
   return (
 
@@ -128,269 +239,37 @@ function Dashboard({ vehicles }) {
         </div>
 
 
-        {/* QUICK ACTIONS */}
+        <button
+          className="add-vehicle-button"
+          onClick={() =>
+            navigate("/add-vehicle")
+          }
+        >
 
-        <div className="dashboard-actions">
+          <Plus size={17} />
 
-          <button
-            className="dashboard-secondary-button"
-            onClick={() =>
-              navigate("/vehicles")
-            }
-          >
+          Add Vehicle
 
-            View Vehicles
-
-            <ArrowRight size={17} />
-
-          </button>
-
-
-          <button
-            className="dashboard-primary-button"
-            onClick={() =>
-              navigate("/add-vehicle")
-            }
-          >
-
-            <Plus size={17} />
-
-            Add Vehicle
-
-          </button>
-
-        </div>
+        </button>
 
       </div>
 
 
-
       {/* =====================================================
-          STAT CARDS
+          STATISTICS
       ===================================================== */}
 
       <div className="stats-grid">
 
 
-        <StatCard
-          title="Total Vehicles"
-          value={statistics.totalVehicles}
-          icon={Car}
-        />
+        {/* TOTAL VEHICLES */}
 
+        <div className="stat-card">
 
-        <StatCard
-          title="Total Owners"
-          value={statistics.totalOwners}
-          icon={Users}
-        />
-
-
-        <StatCard
-          title="Cars"
-          value={statistics.cars}
-          icon={Car}
-        />
-
-
-        <StatCard
-          title="Active Vehicles"
-          value={statistics.activeVehicles}
-          icon={Activity}
-        />
-
-
-        {/* INACTIVE */}
-
-        <StatCard
-          title="Inactive Vehicles"
-          value={inactiveVehicles}
-          icon={XCircle}
-        />
-
-      </div>
-
-
-
-      {/* =====================================================
-          DASHBOARD CONTENT
-      ===================================================== */}
-
-      <div className="dashboard-content">
-
-
-        {/* ===================================================
-            VEHICLE TYPE STATISTICS
-        =================================================== */}
-
-        <div className="dashboard-card vehicle-statistics-card">
-
-  <div className="dashboard-card-header">
-
-    <div>
-
-      <h2>
-        Vehicle Statistics
-      </h2>
-
-      <p>
-        Number of vehicles by type
-      </p>
-
-    </div>
-
-  </div>
-
-
-  {activeVehicleTypes.length > 0 ? (
-
-    <div className="vehicle-chart">
-
-      <ResponsiveContainer
-        width="100%"
-        height={320}
-      >
-
-        <BarChart
-          data={activeVehicleTypes}
-          margin={{
-            top: 10,
-            right: 20,
-            left: 0,
-            bottom: 10
-          }}
-        >
-
-          <CartesianGrid
-            strokeDasharray="3 3"
-          />
-
-          <XAxis
-            dataKey="type"
-          />
-
-          <YAxis
-            allowDecimals={false}
-          />
-
-          <Tooltip
-            formatter={(value) => [
-              value,
-              "Vehicles"
-            ]}
-          />
-
-          <Bar
-            dataKey="count"
-            name="Vehicles"
-            fill="#4f46e5"
-            radius={[6, 6, 0, 0]}
-          />
-
-        </BarChart>
-
-      </ResponsiveContainer>
-
-    </div>
-
-  ) : (
-
-    <div className="dashboard-empty">
-
-      No vehicle data available.
-
-    </div>
-
-  )}
-
-</div>
-
-
-
-        {/* ===================================================
-            STATUS OVERVIEW
-        =================================================== */}
-
-        <div className="dashboard-card">
-
-          <div className="dashboard-card-header">
-
-            <div>
-
-              <h2>
-                Vehicle Status
-              </h2>
-
-              <p>
-                Current registration status
-              </p>
-
-            </div>
-
-          </div>
-
-
-          <div className="status-overview">
-
-
-            {/* ACTIVE */}
-
-            <div className="status-overview-item">
-
-              <div className="status-icon active-icon">
-
-                <Activity size={20} />
-
-              </div>
-
-              <div>
-
-                <span>
-                  Active
-                </span>
-
-                <strong>
-                  {statistics.activeVehicles}
-                </strong>
-
-              </div>
-
-            </div>
-
-
-            {/* INACTIVE */}
-
-            <div className="status-overview-item">
-
-              <div className="status-icon inactive-icon">
-
-                <XCircle size={20} />
-
-              </div>
-
-              <div>
-
-                <span>
-                  Inactive
-                </span>
-
-                <strong>
-                  {inactiveVehicles}
-                </strong>
-
-              </div>
-
-            </div>
-
-          </div>
-
-
-          {/* TOTAL */}
-
-          <div className="status-total">
+          <div>
 
             <span>
-              Total Registered
+              Total Vehicles
             </span>
 
             <strong>
@@ -399,43 +278,312 @@ function Dashboard({ vehicles }) {
 
           </div>
 
+          <Car size={25} />
+
+        </div>
+
+
+        {/* TOTAL OWNERS */}
+
+        <div className="stat-card">
+
+          <div>
+
+            <span>
+              Total Owners
+            </span>
+
+            <strong>
+              {statistics.totalOwners}
+            </strong>
+
+          </div>
+
+          <Users size={25} />
+
+        </div>
+
+
+        {/* CARS */}
+
+        <div className="stat-card">
+
+          <div>
+
+            <span>
+              Cars
+            </span>
+
+            <strong>
+              {statistics.cars}
+            </strong>
+
+          </div>
+
+          <Car size={25} />
+
+        </div>
+
+
+        {/* ACTIVE VEHICLES */}
+
+        <div className="stat-card">
+
+          <div>
+
+            <span>
+              Active Vehicles
+            </span>
+
+            <strong>
+              {statistics.activeVehicles}
+            </strong>
+
+          </div>
+
+          <Activity size={25} />
+
         </div>
 
       </div>
 
 
-
       {/* =====================================================
-          RECENT VEHICLES
+          VEHICLE TYPE SUMMARY
       ===================================================== */}
 
-      <div className="dashboard-card recent-vehicles-card">
+      <div className="dashboard-card">
 
         <div className="dashboard-card-header">
 
           <div>
 
             <h2>
-              Recent Vehicles
+              Vehicle Overview
             </h2>
 
             <p>
-              Recently registered vehicles
+              Vehicle distribution by type
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div className="dashboard-quick-actions">
+
+
+          <div>
+
+            <strong>
+              Cars
+            </strong>
+
+            <span>
+              {statistics.cars}
+            </span>
+
+          </div>
+
+
+          <div>
+
+            <strong>
+              Bikes
+            </strong>
+
+            <span>
+              {statistics.bikes}
+            </span>
+
+          </div>
+
+
+          <div>
+
+            <strong>
+              Scooters
+            </strong>
+
+            <span>
+              {statistics.scooters}
+            </span>
+
+          </div>
+
+
+          <div>
+
+            <strong>
+              Auto
+            </strong>
+
+            <span>
+              {statistics.autos}
+            </span>
+
+          </div>
+
+
+          <div>
+
+            <strong>
+              Trucks
+            </strong>
+
+            <span>
+              {statistics.trucks}
+            </span>
+
+          </div>
+
+
+          <div>
+
+            <strong>
+              Buses
+            </strong>
+
+            <span>
+              {statistics.buses}
+            </span>
+
+          </div>
+
+
+          <div>
+
+            <strong>
+              Vans
+            </strong>
+
+            <span>
+              {statistics.vans}
+            </span>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+
+      {/* =====================================================
+          VEHICLE INFORMATION
+      ===================================================== */}
+
+      <div className="dashboard-card">
+
+        <div className="dashboard-card-header">
+
+          <div>
+
+            <h2>
+              Vehicle Management
+            </h2>
+
+            <p>
+              Manage and search registered vehicles
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div className="dashboard-quick-actions">
+
+
+          {/* SEARCH */}
+
+          <button
+            onClick={() =>
+              navigate("/vehicles")
+            }
+          >
+
+            <Search size={20} />
+
+            <div>
+
+              <strong>
+                Search Vehicles
+              </strong>
+
+              <span>
+                Find registered vehicle information
+              </span>
+
+            </div>
+
+            <ArrowRight size={18} />
+
+          </button>
+
+
+          {/* ADD */}
+
+          <button
+            onClick={() =>
+              navigate("/add-vehicle")
+            }
+          >
+
+            <Plus size={20} />
+
+            <div>
+
+              <strong>
+                Add Vehicle
+              </strong>
+
+              <span>
+                Register a new vehicle
+              </span>
+
+            </div>
+
+            <ArrowRight size={18} />
+
+          </button>
+
+
+        </div>
+
+      </div>
+
+
+      {/* =====================================================
+          RECENT VEHICLES
+      ===================================================== */}
+
+      <div className="dashboard-card">
+
+        <div className="dashboard-card-header">
+
+          <div>
+
+            <h2>
+              Recently Registered Vehicles
+            </h2>
+
+            <p>
+              Latest vehicle records
             </p>
 
           </div>
 
 
           <button
-            className="view-all-button"
+            className="view-button"
             onClick={() =>
               navigate("/vehicles")
             }
           >
 
             View All
-
-            <ArrowRight size={16} />
 
           </button>
 
@@ -462,10 +610,6 @@ function Dashboard({ vehicles }) {
 
                   <th>
                     Type
-                  </th>
-
-                  <th>
-                    Registration Date
                   </th>
 
                   <th>
@@ -496,9 +640,7 @@ function Dashboard({ vehicles }) {
 
 
                       <td className="vehicle-number">
-
                         {vehicle.vehicleNumber}
-
                       </td>
 
 
@@ -508,14 +650,13 @@ function Dashboard({ vehicles }) {
 
 
                       <td>
-                        {vehicle.registrationDate}
-                      </td>
-
-
-                      <td>
 
                         <span
-                          className={`status ${vehicle.status.toLowerCase()}`}
+                          className={`status ${
+                            String(
+                              vehicle.status || ""
+                            ).toLowerCase()
+                          }`}
                         >
 
                           {vehicle.status}
@@ -566,63 +707,66 @@ function Dashboard({ vehicles }) {
       </div>
 
 
-
       {/* =====================================================
-          QUICK ACTIONS
+          STATUS SUMMARY
       ===================================================== */}
 
-      <div className="dashboard-quick-actions">
+      <div className="dashboard-card">
 
-        <button
-          onClick={() =>
-            navigate("/add-vehicle")
-          }
-        >
+        <div className="dashboard-card-header">
 
-          <Plus size={20} />
+          <div>
+
+            <h2>
+              Vehicle Status
+            </h2>
+
+            <p>
+              Current vehicle status summary
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div className="dashboard-quick-actions">
 
           <div>
 
             <strong>
-              Register New Vehicle
+              Active
             </strong>
 
             <span>
-              Add a new vehicle to the system
+              {statistics.activeVehicles}
             </span>
 
           </div>
 
-        </button>
-
-
-        <button
-          onClick={() =>
-            navigate("/vehicles")
-          }
-        >
-
-          <Car size={20} />
 
           <div>
 
             <strong>
-              Manage Vehicles
+              Inactive
             </strong>
 
             <span>
-              Search, edit and manage records
+              {statistics.inactiveVehicles}
             </span>
 
           </div>
 
-        </button>
+
+        </div>
 
       </div>
+
 
     </div>
 
   );
+
 }
 
 

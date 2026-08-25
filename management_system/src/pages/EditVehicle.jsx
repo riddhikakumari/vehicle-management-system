@@ -1,158 +1,231 @@
-import { useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
-import { ArrowLeft, Save } from "lucide-react";
+import { useEffect, useState } from "react";
+import {
+  useNavigate,
+  useParams
+} from "react-router-dom";
 
-import { updateVehicle } from "../services/storageService";
+import {
+  ArrowLeft,
+  Save
+} from "lucide-react";
 
-function EditVehicle({ vehicles }) {
-
-  const navigate = useNavigate();
-  const { id } = useParams();
-
-  // Find the vehicle we want to edit
-  const vehicle = vehicles.find(
-    (item) => String(item.id) === String(id)
-  );
+import {
+  updateVehicle
+} from "../services/vehicleService";
 
 
-  // ---------------------------------------------------------
-  // VEHICLE NOT FOUND
-  // ---------------------------------------------------------
+function EditVehicle({
+  vehicles,
+  setVehicles
+}) {
 
-  if (!vehicle) {
+  const navigate =
+    useNavigate();
 
-    return (
-      <div className="add-vehicle-page">
+  const { id } =
+    useParams();
 
-        <button
-          className="back-button"
-          onClick={() => navigate("/vehicles")}
-        >
-          <ArrowLeft size={18} />
-          Back to Vehicles
-        </button>
 
-        <div className="not-found">
+  // =========================================================
+  // FIND VEHICLE
+  // =========================================================
 
-          <h2>Vehicle Not Found</h2>
-
-          <p>
-            The vehicle you are trying to edit does not exist.
-          </p>
-
-        </div>
-
-      </div>
+  const vehicle =
+    vehicles.find(
+      (item) =>
+        String(item.id) ===
+        String(id)
     );
-  }
 
 
-  return (
-    <EditVehicleForm
-      vehicle={vehicle}
-      navigate={navigate}
-    />
-  );
-}
+  // =========================================================
+  // FORM
+  // =========================================================
+
+  const [formData, setFormData] =
+    useState({
+
+      ownerName: "",
+      phone: "",
+      vehicleType: "Car",
+      vehicleNumber: "",
+      address: "",
+      registrationDate: "",
+      status: "Active"
+
+    });
 
 
-// ============================================================
-// EDIT FORM
-// ============================================================
+  const [error, setError] =
+    useState("");
 
-function EditVehicleForm({ vehicle, navigate }) {
-
-  const [formData, setFormData] = useState({
-
-    ownerName: vehicle.ownerName || "",
-
-    phone: vehicle.phone || "",
-
-    vehicleType: vehicle.vehicleType || "Car",
-
-    vehicleNumber: vehicle.vehicleNumber || "",
-
-    address: vehicle.address || "",
-
-    registrationDate:
-      vehicle.registrationDate || "",
-
-    status: vehicle.status || "Active"
-
-  });
+  const [saving, setSaving] =
+    useState(false);
 
 
-  const [error, setError] = useState("");
+  // =========================================================
+  // LOAD VEHICLE INTO FORM
+  // =========================================================
+
+  useEffect(() => {
+
+    if (!vehicle) {
+      return;
+    }
 
 
-  // ---------------------------------------------------------
-  // HANDLE INPUT
-  // ---------------------------------------------------------
+    setFormData({
+
+      ownerName:
+        vehicle.ownerName || "",
+
+      phone:
+        vehicle.phone || "",
+
+      vehicleType:
+        vehicle.vehicleType || "Car",
+
+      vehicleNumber:
+        vehicle.vehicleNumber || "",
+
+      address:
+        vehicle.address || "",
+
+      registrationDate:
+        vehicle.registrationDate || "",
+
+      status:
+        vehicle.status || "Active"
+
+    });
+
+  }, [vehicle]);
+
+
+  // =========================================================
+  // HANDLE CHANGE
+  // =========================================================
 
   const handleChange = (e) => {
 
-    const { name, value } = e.target;
+    const {
+      name,
+      value
+    } = e.target;
 
-    setFormData((previous) => ({
-      ...previous,
-      [name]: value
-    }));
+
+    setFormData(
+      (previous) => ({
+        ...previous,
+        [name]: value
+      })
+    );
+
+
+    if (error) {
+      setError("");
+    }
 
   };
 
 
-  // ---------------------------------------------------------
-  // SUBMIT
-  // ---------------------------------------------------------
+  // =========================================================
+  // SAVE CHANGES
+  // =========================================================
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
 
     e.preventDefault();
 
     setError("");
 
 
+    if (!vehicle) {
+
+      setError(
+        "Vehicle not found."
+      );
+
+      return;
+
+    }
+
+
+    // -------------------------------------------------------
+    // CLEAN VALUES
+    // -------------------------------------------------------
+
+    const ownerName =
+      formData.ownerName.trim();
+
+    const phone =
+      formData.phone.trim();
+
+    const vehicleNumber =
+      formData.vehicleNumber
+        .trim()
+        .toUpperCase();
+
+    const address =
+      formData.address.trim();
+
+
     // -------------------------------------------------------
     // VALIDATION
     // -------------------------------------------------------
 
-    if (!formData.ownerName.trim()) {
+    if (!ownerName) {
 
       setError(
         "Please enter the owner's name."
       );
 
       return;
+
     }
 
 
-    if (!/^[0-9]{10}$/.test(formData.phone)) {
+    if (!/^[0-9]{10}$/.test(phone)) {
 
       setError(
         "Please enter a valid 10-digit phone number."
       );
 
       return;
+
     }
 
 
-    if (!formData.vehicleNumber.trim()) {
+    if (!formData.vehicleType) {
+
+      setError(
+        "Please select a vehicle type."
+      );
+
+      return;
+
+    }
+
+
+    if (!vehicleNumber) {
 
       setError(
         "Please enter the vehicle number."
       );
 
       return;
+
     }
 
 
-    if (!formData.address.trim()) {
+    if (!address) {
 
       setError(
         "Please enter the owner's address."
       );
 
       return;
+
     }
 
 
@@ -163,67 +236,153 @@ function EditVehicleForm({ vehicle, navigate }) {
       );
 
       return;
+
     }
 
 
-    // -------------------------------------------------------
-    // UPDATED VEHICLE
-    // -------------------------------------------------------
+    try {
 
-    const updatedVehicle = {
-
-  ...formData,
-
-  id: vehicle.id,
-
-  ownerName:
-    formData.ownerName.trim(),
-
-  phone:
-    formData.phone.trim(),
-
-  vehicleNumber:
-    formData.vehicleNumber
-      .trim()
-      .toUpperCase(),
-
-  address:
-    formData.address.trim()
-
-};
+      setSaving(true);
 
 
-// Update LocalStorage
+      // -----------------------------------------------------
+      // PREPARE UPDATED DATA
+      // -----------------------------------------------------
 
-updateVehicle(
-  vehicle.id,
-  updatedVehicle
-);
+      const updatedData = {
+
+        ownerName,
+
+        phone,
+
+        vehicleType:
+          formData.vehicleType,
+
+        vehicleNumber,
+
+        address,
+
+        registrationDate:
+          formData.registrationDate,
+
+        status:
+          formData.status
+
+      };
 
 
-// Go back to details
+      // -----------------------------------------------------
+      // UPDATE BACKEND
+      // -----------------------------------------------------
 
-navigate(
-  `/vehicle/${vehicle.id}`
-);
-
-
-    // -------------------------------------------------------
-    // UPDATE LOCAL STORAGE
-    // -------------------------------------------------------
-
-    updateVehicle(vehicle.id, updatedVehicle);
+      const updatedVehicle =
+        await updateVehicle(
+          vehicle.id,
+          updatedData
+        );
 
 
-    // -------------------------------------------------------
-    // RETURN TO DETAILS PAGE
-    // -------------------------------------------------------
+      // -----------------------------------------------------
+      // UPDATE FRONTEND STATE
+      // -----------------------------------------------------
 
-    navigate(
-      `/vehicle/${vehicle.id}`
-    );
+      if (setVehicles) {
+
+        setVehicles(
+          (previousVehicles) =>
+            previousVehicles.map(
+              (item) =>
+                String(item.id) ===
+                String(vehicle.id)
+                  ? updatedVehicle
+                  : item
+            )
+        );
+
+      }
+
+
+      // -----------------------------------------------------
+      // SUCCESS
+      // -----------------------------------------------------
+
+      alert(
+        `Vehicle ${updatedVehicle.vehicleNumber} updated successfully!`
+      );
+
+
+      navigate(
+        `/vehicle/${updatedVehicle.id}`
+      );
+
+    }
+
+    catch (error) {
+
+      console.error(
+        "Update vehicle error:",
+        error
+      );
+
+
+      setError(
+        error.message ||
+        "Unable to update vehicle."
+      );
+
+    }
+
+    finally {
+
+      setSaving(false);
+
+    }
 
   };
+
+
+  // =========================================================
+  // VEHICLE NOT FOUND
+  // =========================================================
+
+  if (!vehicle) {
+
+    return (
+
+      <div className="details-page">
+
+        <button
+          className="back-button"
+          onClick={() =>
+            navigate("/vehicles")
+          }
+        >
+
+          <ArrowLeft size={18} />
+
+          Back to Vehicles
+
+        </button>
+
+
+        <div className="not-found">
+
+          <h2>
+            Vehicle Not Found
+          </h2>
+
+          <p>
+            The vehicle you're trying to edit
+            doesn't exist.
+          </p>
+
+        </div>
+
+      </div>
+
+    );
+
+  }
 
 
   // =========================================================
@@ -235,7 +394,9 @@ navigate(
     <div className="add-vehicle-page">
 
 
-      {/* HEADER */}
+      {/* =====================================================
+          HEADER
+      ===================================================== */}
 
       <div className="page-header">
 
@@ -246,11 +407,12 @@ navigate(
               `/vehicle/${vehicle.id}`
             )
           }
+          disabled={saving}
         >
 
           <ArrowLeft size={18} />
 
-          Back to Vehicle Details
+          Back to Vehicle
 
         </button>
 
@@ -259,14 +421,17 @@ navigate(
           Edit Vehicle
         </h1>
 
+
         <p>
-          Update vehicle and owner information
+          Update vehicle information
         </p>
 
       </div>
 
 
-      {/* ERROR */}
+      {/* =====================================================
+          ERROR
+      ===================================================== */}
 
       {error && (
 
@@ -279,7 +444,9 @@ navigate(
       )}
 
 
-      {/* FORM */}
+      {/* =====================================================
+          FORM
+      ===================================================== */}
 
       <form
         className="vehicle-form"
@@ -287,9 +454,9 @@ navigate(
       >
 
 
-        {/* =================================================
+        {/* ===================================================
             OWNER INFORMATION
-        ================================================= */}
+        =================================================== */}
 
         <div className="form-section">
 
@@ -301,7 +468,7 @@ navigate(
           <div className="form-grid">
 
 
-            {/* OWNER NAME */}
+            {/* OWNER */}
 
             <div className="form-group">
 
@@ -363,9 +530,9 @@ navigate(
         </div>
 
 
-        {/* =================================================
+        {/* ===================================================
             VEHICLE INFORMATION
-        ================================================= */}
+        =================================================== */}
 
         <div className="form-section">
 
@@ -377,7 +544,7 @@ navigate(
           <div className="form-grid">
 
 
-            {/* VEHICLE TYPE */}
+            {/* TYPE */}
 
             <div className="form-group">
 
@@ -424,7 +591,7 @@ navigate(
             </div>
 
 
-            {/* VEHICLE NUMBER */}
+            {/* NUMBER */}
 
             <div className="form-group">
 
@@ -443,7 +610,7 @@ navigate(
             </div>
 
 
-            {/* REGISTRATION DATE */}
+            {/* DATE */}
 
             <div className="form-group">
 
@@ -492,14 +659,12 @@ navigate(
         </div>
 
 
-        {/* =================================================
+        {/* ===================================================
             BUTTONS
-        ================================================= */}
+        =================================================== */}
 
         <div className="form-actions">
 
-
-          {/* CANCEL */}
 
           <button
             type="button"
@@ -509,6 +674,7 @@ navigate(
                 `/vehicle/${vehicle.id}`
               )
             }
+            disabled={saving}
           >
 
             Cancel
@@ -516,16 +682,18 @@ navigate(
           </button>
 
 
-          {/* SAVE */}
-
           <button
             type="submit"
             className="save-button"
+            disabled={saving}
           >
 
             <Save size={18} />
 
-            Save Changes
+            {saving
+              ? "Saving..."
+              : "Save Changes"
+            }
 
           </button>
 
@@ -536,6 +704,7 @@ navigate(
     </div>
 
   );
+
 }
 
 

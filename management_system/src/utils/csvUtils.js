@@ -1,110 +1,89 @@
+const API_URL =
+  "http://localhost:5000/api";
+
+
 // =========================================================
-// CSV EXPORT
+// EXPORT VEHICLES TO CSV
 // =========================================================
 
-export const exportVehiclesToCSV = (vehicles) => {
+export const exportVehiclesToCSV = (
+  vehicles = []
+) => {
 
-  try {
+  if (!vehicles.length) {
 
-    // Check data
-    if (!Array.isArray(vehicles)) {
-      alert("Vehicle data is not available.");
-      return;
+    alert(
+      "There are no vehicles to export."
+    );
+
+    return;
+
+  }
+
+
+  const headers = [
+
+    "id",
+    "ownerName",
+    "phone",
+    "vehicleType",
+    "vehicleNumber",
+    "address",
+    "registrationDate",
+    "status"
+
+  ];
+
+
+  const escapeCSV = (value) => {
+
+    const stringValue =
+      String(value ?? "");
+
+
+    if (
+      stringValue.includes(",") ||
+      stringValue.includes('"') ||
+      stringValue.includes("\n")
+    ) {
+
+      return `"${stringValue.replace(
+        /"/g,
+        '""'
+      )}"`;
+
     }
 
-    if (vehicles.length === 0) {
-      alert("There are no vehicles to export.");
-      return;
-    }
+    return stringValue;
+
+  };
 
 
-    // CSV headers
-    const headers = [
-      "Owner Name",
-      "Phone",
-      "Address",
-      "Vehicle Type",
-      "Vehicle Number",
-      "Registration Date",
-      "Status"
-    ];
+  const rows =
+    vehicles.map(
+      (vehicle) =>
 
+        headers.map(
+          (header) =>
+            escapeCSV(
+              vehicle[header]
+            )
+        ).join(",")
 
-    // Escape CSV values
-    const escapeCSV = (value) => {
-
-      if (
-        value === null ||
-        value === undefined
-      ) {
-        return "";
-      }
-
-      const text = String(value);
-
-      if (
-        text.includes(",") ||
-        text.includes('"') ||
-        text.includes("\n") ||
-        text.includes("\r")
-      ) {
-
-        return `"${text.replace(
-          /"/g,
-          '""'
-        )}"`;
-
-      }
-
-      return text;
-    };
-
-
-    // Create rows
-    const rows = vehicles.map(
-      (vehicle) => [
-
-        escapeCSV(
-          vehicle.ownerName
-        ),
-
-        escapeCSV(
-          vehicle.phone
-        ),
-
-        escapeCSV(
-          vehicle.address
-        ),
-
-        escapeCSV(
-          vehicle.vehicleType
-        ),
-
-        escapeCSV(
-          vehicle.vehicleNumber
-        ),
-
-        escapeCSV(
-          vehicle.registrationDate
-        ),
-
-        escapeCSV(
-          vehicle.status
-        )
-
-      ].join(",")
     );
 
 
-    // Create CSV
-    const csvContent =
-      headers.join(",") +
-      "\n" +
-      rows.join("\n");
+  const csvContent = [
+
+    headers.join(","),
+
+    ...rows
+
+  ].join("\n");
 
 
-    // Create file
-    const blob = new Blob(
+  const blob =
+    new Blob(
       [csvContent],
       {
         type:
@@ -113,434 +92,473 @@ export const exportVehiclesToCSV = (vehicles) => {
     );
 
 
-    // Create download URL
-    const url =
-      window.URL.createObjectURL(
-        blob
-      );
+  const url =
+    URL.createObjectURL(blob);
 
 
-    // Create temporary link
-    const link =
-      document.createElement("a");
+  const link =
+    document.createElement("a");
 
 
-    link.href = url;
+  link.href = url;
 
-    link.download =
-      "vehicle_management_data.csv";
-
-
-    // Add link to page
-    document.body.appendChild(
-      link
-    );
+  link.download =
+    `vehicles_${new Date()
+      .toISOString()
+      .slice(0, 10)}.csv`;
 
 
-    // Trigger download
-    link.click();
+  document.body.appendChild(
+    link
+  );
+
+  link.click();
+
+  document.body.removeChild(
+    link
+  );
 
 
-    // Remove link
-    document.body.removeChild(
-      link
-    );
-
-
-    // Clean URL
-    window.URL.revokeObjectURL(
-      url
-    );
-
-
-    console.log(
-      "CSV exported successfully:",
-      vehicles.length,
-      "vehicles"
-    );
-
-  }
-
-  catch (error) {
-
-    console.error(
-      "CSV export error:",
-      error
-    );
-
-    alert(
-      "Export failed. Check the browser console for details."
-    );
-
-  }
+  URL.revokeObjectURL(
+    url
+  );
 
 };
 
 
+// =========================================================
+// PARSE CSV LINE
+// =========================================================
+
+const parseCSVLine = (line) => {
+
+  const values = [];
+
+  let current = "";
+
+  let insideQuotes = false;
+
+
+  for (
+    let i = 0;
+    i < line.length;
+    i++
+  ) {
+
+    const char =
+      line[i];
+
+
+    if (char === '"') {
+
+      if (
+        insideQuotes &&
+        line[i + 1] === '"'
+      ) {
+
+        current += '"';
+
+        i++;
+
+      }
+
+      else {
+
+        insideQuotes =
+          !insideQuotes;
+
+      }
+
+    }
+
+    else if (
+      char === "," &&
+      !insideQuotes
+    ) {
+
+      values.push(
+        current.trim()
+      );
+
+      current = "";
+
+    }
+
+    else {
+
+      current += char;
+
+    }
+
+  }
+
+
+  values.push(
+    current.trim()
+  );
+
+
+  return values;
+
+};
+
 
 // =========================================================
-// CSV IMPORT
+// IMPORT CSV
 // =========================================================
 
-export const importVehiclesFromCSV = (
+export const importVehiclesFromCSV = async (
   file,
   existingVehicles = []
 ) => {
 
-  return new Promise(
-    (resolve, reject) => {
+  if (!file) {
 
-      if (!file) {
+    throw new Error(
+      "Please select a CSV file."
+    );
 
-        reject(
-          new Error(
-            "No file selected."
+  }
+
+
+  const text =
+    await file.text();
+
+
+  const lines =
+    text
+      .split(/\r?\n/)
+      .filter(
+        (line) =>
+          line.trim() !== ""
+      );
+
+
+  if (lines.length < 2) {
+
+    throw new Error(
+      "CSV file is empty or contains no vehicle records."
+    );
+
+  }
+
+
+  const headers =
+    parseCSVLine(
+      lines[0]
+    ).map(
+      (header) =>
+        header
+          .trim()
+          .replace(/^"|"$/g, "")
+    );
+
+
+  const requiredHeaders = [
+
+    "ownerName",
+    "phone",
+    "vehicleType",
+    "vehicleNumber",
+    "address",
+    "registrationDate",
+    "status"
+
+  ];
+
+
+  const missingHeaders =
+    requiredHeaders.filter(
+      (header) =>
+        !headers.includes(header)
+    );
+
+
+  if (missingHeaders.length > 0) {
+
+    throw new Error(
+
+      `Missing CSV columns: ${missingHeaders.join(
+        ", "
+      )}`
+
+    );
+
+  }
+
+
+  const importedVehicles = [];
+
+  let skipped = 0;
+
+
+  // Existing vehicle numbers
+
+  const existingNumbers =
+    new Set(
+
+      existingVehicles.map(
+        (vehicle) =>
+
+          String(
+            vehicle.vehicleNumber || ""
           )
+            .trim()
+            .toUpperCase()
+
+      )
+
+    );
+
+
+  // =======================================================
+  // PROCESS ROWS
+  // =======================================================
+
+  for (
+    let i = 1;
+    i < lines.length;
+    i++
+  ) {
+
+    const values =
+      parseCSVLine(
+        lines[i]
+      );
+
+
+    const row = {};
+
+
+    headers.forEach(
+      (header, index) => {
+
+        row[header] =
+          values[index] || "";
+
+      }
+    );
+
+
+    const ownerName =
+      String(
+        row.ownerName || ""
+      ).trim();
+
+
+    const phone =
+      String(
+        row.phone || ""
+      ).trim();
+
+
+    const vehicleNumber =
+      String(
+        row.vehicleNumber || ""
+      )
+        .trim()
+        .toUpperCase();
+
+
+    const address =
+      String(
+        row.address || ""
+      ).trim();
+
+
+    if (
+      !ownerName ||
+      !phone ||
+      !vehicleNumber ||
+      !address
+    ) {
+
+      skipped++;
+
+      continue;
+
+    }
+
+
+    if (
+      !/^[0-9]{10}$/.test(phone)
+    ) {
+
+      skipped++;
+
+      continue;
+
+    }
+
+
+    // Duplicate inside existing backend data
+
+    if (
+      existingNumbers.has(
+        vehicleNumber
+      )
+    ) {
+
+      skipped++;
+
+      continue;
+
+    }
+
+
+    // Duplicate inside CSV
+
+    const duplicateInImport =
+      importedVehicles.some(
+        (vehicle) =>
+
+          String(
+            vehicle.vehicleNumber
+          )
+            .trim()
+            .toUpperCase() ===
+          vehicleNumber
+
+      );
+
+
+    if (duplicateInImport) {
+
+      skipped++;
+
+      continue;
+
+    }
+
+
+    importedVehicles.push({
+
+      ownerName,
+
+      phone,
+
+      vehicleType:
+        row.vehicleType || "Car",
+
+      vehicleNumber,
+
+      address,
+
+      registrationDate:
+        row.registrationDate || "",
+
+      status:
+        row.status || "Active"
+
+    });
+
+  }
+
+
+  // =======================================================
+  // NO NEW VEHICLES
+  // =======================================================
+
+  if (
+    importedVehicles.length === 0
+  ) {
+
+    return {
+
+      imported: [],
+
+      skipped,
+
+      total:
+        lines.length - 1
+
+    };
+
+  }
+
+
+  // =======================================================
+  // SEND EACH VEHICLE TO BACKEND
+  // =======================================================
+
+  const successfullyImported = [];
+
+
+  for (
+    const vehicle of importedVehicles
+  ) {
+
+    try {
+
+      const response =
+        await fetch(
+          `${API_URL}/vehicles`,
+          {
+
+            method: "POST",
+
+            headers: {
+
+              "Content-Type":
+                "application/json"
+
+            },
+
+            body:
+              JSON.stringify(
+                vehicle
+              )
+
+          }
         );
 
-        return;
+
+      const data =
+        await response.json();
+
+
+      if (
+        !response.ok ||
+        !data.success
+      ) {
+
+        skipped++;
+
+        continue;
 
       }
 
 
-      const reader =
-        new FileReader();
-
-
-      reader.onload = (event) => {
-
-        try {
-
-          let text =
-            event.target.result;
-
-
-          // Remove Excel BOM
-          text =
-            text.replace(
-              /^\uFEFF/,
-              ""
-            );
-
-
-          const lines =
-            text
-              .split(/\r?\n/)
-              .filter(
-                (line) =>
-                  line.trim() !== ""
-              );
-
-
-          if (lines.length < 2) {
-
-            reject(
-              new Error(
-                "CSV file contains no vehicle records."
-              )
-            );
-
-            return;
-
-          }
-
-
-          // Parse CSV line
-          const parseCSVLine =
-            (line) => {
-
-              const result = [];
-
-              let current = "";
-
-              let insideQuotes =
-                false;
-
-
-              for (
-                let i = 0;
-                i < line.length;
-                i++
-              ) {
-
-                const char =
-                  line[i];
-
-
-                if (
-                  char === '"'
-                ) {
-
-                  if (
-                    insideQuotes &&
-                    line[i + 1] === '"'
-                  ) {
-
-                    current += '"';
-
-                    i++;
-
-                  }
-
-                  else {
-
-                    insideQuotes =
-                      !insideQuotes;
-
-                  }
-
-                }
-
-                else if (
-                  char === "," &&
-                  !insideQuotes
-                ) {
-
-                  result.push(
-                    current.trim()
-                  );
-
-                  current = "";
-
-                }
-
-                else {
-
-                  current += char;
-
-                }
-
-              }
-
-
-              result.push(
-                current.trim()
-              );
-
-
-              return result;
-
-            };
-
-
-          // Headers
-          const headers =
-            parseCSVLine(
-              lines[0]
-            );
-
-
-          const requiredHeaders = [
-
-            "Owner Name",
-            "Phone",
-            "Address",
-            "Vehicle Type",
-            "Vehicle Number",
-            "Registration Date",
-            "Status"
-
-          ];
-
-
-          const missingHeaders =
-            requiredHeaders.filter(
-              (header) =>
-                !headers.includes(
-                  header
-                )
-            );
-
-
-          if (
-            missingHeaders.length > 0
-          ) {
-
-            reject(
-              new Error(
-                "Missing CSV columns: " +
-                missingHeaders.join(", ")
-              )
-            );
-
-            return;
-
-          }
-
-
-          // Convert rows
-          const importedVehicles =
-            lines
-              .slice(1)
-              .map(
-                (line, index) => {
-
-                  const values =
-                    parseCSVLine(line);
-
-
-                  const row = {};
-
-
-                  headers.forEach(
-                    (header, i) => {
-
-                      row[header] =
-                        values[i] || "";
-
-                    }
-                  );
-
-
-                  return {
-
-                    id:
-                      Date.now() +
-                      index +
-                      Math.random(),
-
-                    ownerName:
-                      row[
-                        "Owner Name"
-                      ],
-
-                    phone:
-                      row["Phone"],
-
-                    address:
-                      row["Address"],
-
-                    vehicleType:
-                      row[
-                        "Vehicle Type"
-                      ],
-
-                    vehicleNumber:
-                      row[
-                        "Vehicle Number"
-                      ],
-
-                    registrationDate:
-                      row[
-                        "Registration Date"
-                      ],
-
-                    status:
-                      row["Status"] ||
-                      "Active"
-
-                  };
-
-                }
-              );
-
-
-          // Existing vehicle numbers
-          const existingNumbers =
-            new Set(
-
-              existingVehicles.map(
-                (vehicle) =>
-                  String(
-                    vehicle.vehicleNumber ||
-                    ""
-                  )
-                    .toLowerCase()
-                    .trim()
-              )
-
-            );
-
-
-          const newVehicles = [];
-
-          let skipped = 0;
-
-
-          importedVehicles.forEach(
-            (vehicle) => {
-
-              const number =
-                String(
-                  vehicle.vehicleNumber ||
-                  ""
-                )
-                  .toLowerCase()
-                  .trim();
-
-
-              if (
-                !number ||
-                existingNumbers.has(
-                  number
-                )
-              ) {
-
-                skipped++;
-
-                return;
-
-              }
-
-
-              existingNumbers.add(
-                number
-              );
-
-
-              newVehicles.push(
-                vehicle
-              );
-
-            }
-          );
-
-
-          resolve({
-
-            imported:
-              newVehicles,
-
-            skipped,
-
-            total:
-              importedVehicles.length
-
-          });
-
-        }
-
-        catch (error) {
-
-          console.error(
-            error
-          );
-
-          reject(
-            new Error(
-              "Unable to process CSV file."
-            )
-          );
-
-        }
-
-      };
-
-
-      reader.onerror = () => {
-
-        reject(
-          new Error(
-            "Unable to read CSV file."
-          )
-        );
-
-      };
-
-
-      reader.readAsText(file);
+      successfullyImported.push(
+        data.vehicle
+      );
 
     }
-  );
+
+    catch (error) {
+
+      console.error(
+        "CSV vehicle import error:",
+        error
+      );
+
+      skipped++;
+
+    }
+
+  }
+
+
+  return {
+
+    imported:
+      successfullyImported,
+
+    skipped,
+
+    total:
+      lines.length - 1
+
+  };
 
 };

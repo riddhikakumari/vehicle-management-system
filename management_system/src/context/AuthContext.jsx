@@ -1,85 +1,166 @@
-import { createContext, useContext, useState } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useState
+} from "react";
 
-const AuthContext = createContext(null);
+import {
+  loginUser,
+  logoutUser,
+  getCurrentUser
+} from "../services/authService";
 
-export function AuthProvider({ children }) {
 
-  const [user, setUser] = useState(null);
+// =========================================================
+// AUTH CONTEXT
+// =========================================================
 
-  const login = async (email, password) => {
+const AuthContext =
+  createContext(null);
 
-    // Temporary frontend authentication
-    // This will later be replaced by a backend API request.
 
-    if (
-      email === "admin@gmail.com" &&
-      password === "admin123"
-    ) {
+// =========================================================
+// PROVIDER
+// =========================================================
 
-      const adminUser = {
-        id: 1,
-        name: "Admin",
-        email: email,
-        role: "admin"
-      };
+export function AuthProvider({
+  children
+}) {
 
-      setUser(adminUser);
+  const [user, setUser] =
+    useState(null);
 
-      return {
-        success: true,
-        user: adminUser
-      };
+  const [loading, setLoading] =
+    useState(true);
+
+
+  // =======================================================
+  // CHECK EXISTING LOGIN
+  // =======================================================
+
+  useEffect(() => {
+
+    const savedUser =
+      getCurrentUser();
+
+
+    if (savedUser) {
+
+      setUser(
+        savedUser
+      );
+
     }
 
+
+    setLoading(false);
+
+  }, []);
+
+
+  // =======================================================
+  // LOGIN
+  // =======================================================
+
+  const login = async (
+    email,
+    password
+  ) => {
+
+    const result =
+      await loginUser(
+        email,
+        password
+      );
+
+
     if (
-      email === "user@gmail.com" &&
-      password === "user123"
+      result.success &&
+      result.user
     ) {
 
-      const normalUser = {
-        id: 2,
-        name: "User",
-        email: email,
-        role: "user"
-      };
+      setUser(
+        result.user
+      );
 
-      setUser(normalUser);
-
-      return {
-        success: true,
-        user: normalUser
-      };
     }
 
-    return {
-      success: false,
-      message: "Invalid email or password"
-    };
+
+    return result;
+
   };
 
 
+  // =======================================================
+  // LOGOUT
+  // =======================================================
+
   const logout = () => {
+
+    logoutUser();
+
     setUser(null);
+
+  };
+
+
+  // =======================================================
+  // CONTEXT VALUE
+  // =======================================================
+
+  const value = {
+
+    user,
+
+    loading,
+
+    login,
+
+    logout,
+
+    isAuthenticated:
+      Boolean(user)
+
   };
 
 
   return (
+
     <AuthContext.Provider
-      value={{
-        user,
-        login,
-        logout,
-        isAuthenticated: !!user
-      }}
+      value={value}
     >
+
       {children}
+
     </AuthContext.Provider>
+
   );
-}
-
-
-export function useAuth() {
-
-  return useContext(AuthContext);
 
 }
+
+
+// =========================================================
+// USE AUTH
+// =========================================================
+
+export const useAuth = () => {
+
+  const context =
+    useContext(
+      AuthContext
+    );
+
+
+  if (!context) {
+
+    throw new Error(
+      "useAuth must be used inside AuthProvider"
+    );
+
+  }
+
+
+  return context;
+
+};
